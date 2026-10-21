@@ -51,3 +51,22 @@
 
 
 
+    <!-- Card Contato / Fundo cinza / Barra preta / 50 / 14 -->
+	<tr style="height: 20px; background-color: #dfede4;">
+      <td style="height: 20px; vertical-align: middle; width: 59.5674%;">
+        <span style="font-family: arial, helvetica, sans-serif; font-size: 12pt;">Coord. de Biblioteca - CBI</span>
+      </td>
+      <td style="height: 20px; vertical-align: middle; width: 16.4326%; text-align: center;">
+        <span style="font-family: arial, helvetica, sans-serif; font-size: 12pt;">6906</span>
+      </td>
+      <td style="height: 20px; vertical-align: middle; width: 15%; text-align: center;">
+        <span style="font-family: arial, helvetica, sans-serif; font-size: 14pt;">cbi.btv@ifsp.edu.br</span>
+      </td>
+      <td style="height: 20px; vertical-align: middle; width: 13%; text-align: center;">
+        <span style="font-family: arial, helvetica, sans-serif; font-size: 12pt;">
+          <a title="Whatsapp" href="https://wa.me/551534146906" target="_blank" rel="noopener noreferrer">
+            <img style="display: block; margin-left: auto; margin-right: auto;" title="Whatsapp" src="images/icones/v1/32px-WhatsApp.png" alt="Whatsapp" width="32" height="33" />
+          </a>
+        </span>
+      </td>
+    </tr>
