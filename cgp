@@ -44,7 +44,16 @@
     <span style="display: inline-block; color: #2e8b57; font-size: 16px; font-weight: bold; padding-left: 10px;">➜</span>
   </a>
 
-  <!-- 6. PROCESSOS SELETIVOS -->
+  <!-- 6. SERVIDORES -->
+  <a style="display: flex; align-items: center; justify-content: space-between; width: 100%; min-width: 280px; max-width: 48%; padding: 14px 18px; background-color: #ffffff; border: 1px solid #e0e0e0; border-left: 5px solid #2E8B57; border-radius: 8px; box-shadow: 0 2px 5px rgba(0,0,0,0.04); text-decoration: none; box-sizing: border-box; flex: 1 1 280px;" href="index.php/component/content/article/131-gestao-de-pessoas/1711-servidores">
+    <span style="display: inline-block;">
+      <span style="display: block; font-family: Arial, sans-serif; font-size: 14px; font-weight: bold; color: #2e8b57; text-transform: uppercase;">SERVIDORES</span>
+      <span style="display: block; font-family: Arial, sans-serif; font-size: 14px; color: #000000; line-height: 1.3;">Servidores que atuam no campus.</span>
+    </span>
+    <span style="display: inline-block; color: #2e8b57; font-size: 16px; font-weight: bold; padding-left: 10px;">➜</span>
+  </a>
+
+  <!-- 7. PROCESSOS SELETIVOS -->
   <a style="display: flex; align-items: center; justify-content: space-between; width: 100%; min-width: 280px; max-width: 48%; padding: 14px 18px; background-color: #ffffff; border: 1px solid #e0e0e0; border-left: 5px solid #FF8C00; border-radius: 8px; box-shadow: 0 2px 5px rgba(0,0,0,0.04); text-decoration: none; box-sizing: border-box; flex: 1 1 280px;" href="index.php/processos-seletivos/selecao-de-professor-substituto">
     <span style="display: inline-block;">
       <span style="display: block; font-family: Arial, sans-serif; font-size: 14px; font-weight: bold; color: #ff8c00; text-transform: uppercase;">PROCESSOS SELETIVOS</span>
