@@ -1,8 +1,63 @@
-<p><span style="font-size: 12pt; font-family: arial, helvetica, sans-serif;">Vagas abertas:</span></p>
-<p> </p>
-<p><span style="font-size: 12pt; font-family: arial, helvetica, sans-serif;"><strong>► <a href="https://tarken.inhire.app/vagas" target="_blank" rel="noopener noreferrer">PROGRAMA DE ESTÁGIO | TARKEN - AGO/2026 - BOITUVA</a></strong></span> </p>
-<p><span style="font-size: 12pt; font-family: arial, helvetica, sans-serif;"><strong>► <a href="https://drive.google.com/file/d/1OpYA_4eXwh8TnxLydAnOsM2XjsAg_E0M/view?usp=sharing" target="_blank" rel="noopener noreferrer">PROGRAMA DE ESTÁGIO | RARO CORRETORA - AGO/2026 - BOITUVA</a></strong></span> </p>
-<p><span style="font-size: 12pt; font-family: arial, helvetica, sans-serif;"><strong>► <a href="https://drive.google.com/file/d/1iATdx_vVCTMvHtTf47XHEKoZLh-4fhJv/view?usp=sharing" target="_blank" rel="noopener noreferrer">PROGRAMA DE ESTÁGIO | ELEKTRO - AGO/2026 - BOITUVA</a></strong></span> </p>
-<p><span style="font-size: 12pt; font-family: arial, helvetica, sans-serif;"><strong>► <a href="https://drive.google.com/file/d/1ojHeSPza5io9-VTO3aLVXXGsq4muaJKI/view?usp=sharing" target="_blank" rel="noopener noreferrer">PROGRAMA DE ESTÁGIO | R-TORK - SET/2026 - BOITUVA</a></strong></span> </p>
-<p><span style="font-size: 12pt; font-family: arial, helvetica, sans-serif;"><strong>► <a href="https://drive.google.com/file/d/1pkmOI0Km1FCgk_K4n9g4RIRMZh_aZxt-/view?usp=sharing" target="_blank" rel="noopener noreferrer">PROGRAMA DE ESTÁGIO | NUBE - SET/2026 - BOITUVA</a></strong></span> </p>
-<p><span style="font-size: 12pt; font-family: arial, helvetica, sans-serif;"><strong>► <a href="https://drive.google.com/file/d/12tLWGAnutTd8Oqus9YwC28jhL0AFKrM0/view?usp=sharing" target="_blank" rel="noopener noreferrer">PROGRAMA DE ESTÁGIO | NUBE 2 - SET/2026 - BOITUVA</a></strong></span></p>
+<div style="display: flex; flex-wrap: wrap; gap: 14px; justify-content: space-between; width: 100%; box-sizing: border-box; background-color: transparent; padding: 10px; font-family: Arial, sans-serif; font-size: 12pt;">
+
+  <!-- Vaga 1: TARKEN -->
+  <a href="https://tarken.inhire.app/vagas" target="_blank" rel="noopener noreferrer" style="display: flex; align-items: center; justify-content: space-between; width: 100%; min-width: 280px; max-width: 48%; padding: 14px 18px; background-color: #ffffff; border: 1px solid #e0e0e0; border-left: 5px solid #FF8C00; border-radius: 8px; box-shadow: 0 2px 5px rgba(0,0,0,0.04); text-decoration: none; box-sizing: border-box; flex: 1 1 280px;">
+      <span style="display: flex; align-items: center; gap: 14px;">
+          <span style="display: inline-block;">
+              <span style="display: block; font-family: Arial, sans-serif; font-size: 12pt; font-weight: bold; color: #1a1a1a; line-height: 1.3;">PROGRAMA DE ESTÁGIO | TARKEN - AGO/2026 - BOITUVA</span>
+          </span>
+      </span>
+      <span style="display: inline-block; color: #FF8C00; font-size: 16px; font-weight: bold; padding-left: 10px;">&#10140;</span>
+  </a>
+
+  <!-- Vaga 2: RARO CORRETORA -->
+  <a href="https://drive.google.com/file/d/1OpYA_4eXwh8TnxLydAnOsM2XjsAg_E0M/view?usp=sharing" target="_blank" rel="noopener noreferrer" style="display: flex; align-items: center; justify-content: space-between; width: 100%; min-width: 280px; max-width: 48%; padding: 14px 18px; background-color: #ffffff; border: 1px solid #e0e0e0; border-left: 5px solid #FF8C00; border-radius: 8px; box-shadow: 0 2px 5px rgba(0,0,0,0.04); text-decoration: none; box-sizing: border-box; flex: 1 1 280px;">
+      <span style="display: flex; align-items: center; gap: 14px;">
+          <span style="display: inline-block;">
+              <span style="display: block; font-family: Arial, sans-serif; font-size: 12pt; font-weight: bold; color: #1a1a1a; line-height: 1.3;">PROGRAMA DE ESTÁGIO | RARO CORRETORA - AGO/2026 - BOITUVA</span>
+          </span>
+      </span>
+      <span style="display: inline-block; color: #FF8C00; font-size: 16px; font-weight: bold; padding-left: 10px;">&#10140;</span>
+  </a>
+
+  <!-- Vaga 3: ELEKTRO -->
+  <a href="https://drive.google.com/file/d/1iATdx_vVCTMvHtTf47XHEKoZLh-4fhJv/view?usp=sharing" target="_blank" rel="noopener noreferrer" style="display: flex; align-items: center; justify-content: space-between; width: 100%; min-width: 280px; max-width: 48%; padding: 14px 18px; background-color: #ffffff; border: 1px solid #e0e0e0; border-left: 5px solid #FF8C00; border-radius: 8px; box-shadow: 0 2px 5px rgba(0,0,0,0.04); text-decoration: none; box-sizing: border-box; flex: 1 1 280px;">
+      <span style="display: flex; align-items: center; gap: 14px;">
+          <span style="display: inline-block;">
+              <span style="display: block; font-family: Arial, sans-serif; font-size: 12pt; font-weight: bold; color: #1a1a1a; line-height: 1.3;">PROGRAMA DE ESTÁGIO | ELEKTRO - AGO/2026 - BOITUVA</span>
+          </span>
+      </span>
+      <span style="display: inline-block; color: #FF8C00; font-size: 16px; font-weight: bold; padding-left: 10px;">&#10140;</span>
+  </a>
+
+  <!-- Vaga 4: R-TORK -->
+  <a href="https://drive.google.com/file/d/1ojHeSPza5io9-VTO3aLVXXGsq4muaJKI/view?usp=sharing" target="_blank" rel="noopener noreferrer" style="display: flex; align-items: center; justify-content: space-between; width: 100%; min-width: 280px; max-width: 48%; padding: 14px 18px; background-color: #ffffff; border: 1px solid #e0e0e0; border-left: 5px solid #FF8C00; border-radius: 8px; box-shadow: 0 2px 5px rgba(0,0,0,0.04); text-decoration: none; box-sizing: border-box; flex: 1 1 280px;">
+      <span style="display: flex; align-items: center; gap: 14px;">
+          <span style="display: inline-block;">
+              <span style="display: block; font-family: Arial, sans-serif; font-size: 12pt; font-weight: bold; color: #1a1a1a; line-height: 1.3;">PROGRAMA DE ESTÁGIO | R-TORK - SET/2026 - BOITUVA</span>
+          </span>
+      </span>
+      <span style="display: inline-block; color: #FF8C00; font-size: 16px; font-weight: bold; padding-left: 10px;">&#10140;</span>
+  </a>
+
+  <!-- Vaga 5: NUBE -->
+  <a href="https://drive.google.com/file/d/1pkmOI0Km1FCgk_K4n9g4RIRMZh_aZxt-/view?usp=sharing" target="_blank" rel="noopener noreferrer" style="display: flex; align-items: center; justify-content: space-between; width: 100%; min-width: 280px; max-width: 48%; padding: 14px 18px; background-color: #ffffff; border: 1px solid #e0e0e0; border-left: 5px solid #FF8C00; border-radius: 8px; box-shadow: 0 2px 5px rgba(0,0,0,0.04); text-decoration: none; box-sizing: border-box; flex: 1 1 280px;">
+      <span style="display: flex; align-items: center; gap: 14px;">
+          <span style="display: inline-block;">
+              <span style="display: block; font-family: Arial, sans-serif; font-size: 12pt; font-weight: bold; color: #1a1a1a; line-height: 1.3;">PROGRAMA DE ESTÁGIO | NUBE - SET/2026 - BOITUVA</span>
+          </span>
+      </span>
+      <span style="display: inline-block; color: #FF8C00; font-size: 16px; font-weight: bold; padding-left: 10px;">&#10140;</span>
+  </a>
+
+  <!-- Vaga 6: NUBE 2 -->
+  <a href="https://drive.google.com/file/d/12tLWGAnutTd8Oqus9YwC28jhL0AFKrM0/view?usp=sharing" target="_blank" rel="noopener noreferrer" style="display: flex; align-items: center; justify-content: space-between; width: 100%; min-width: 280px; max-width: 48%; padding: 14px 18px; background-color: #ffffff; border: 1px solid #e0e0e0; border-left: 5px solid #FF8C00; border-radius: 8px; box-shadow: 0 2px 5px rgba(0,0,0,0.04); text-decoration: none; box-sizing: border-box; flex: 1 1 280px;">
+      <span style="display: flex; align-items: center; gap: 14px;">
+          <span style="display: inline-block;">
+              <span style="display: block; font-family: Arial, sans-serif; font-size: 12pt; font-weight: bold; color: #1a1a1a; line-height: 1.3;">PROGRAMA DE ESTÁGIO | NUBE 2 - SET/2026 - BOITUVA</span>
+          </span>
+      </span>
+      <span style="display: inline-block; color: #FF8C00; font-size: 16px; font-weight: bold; padding-left: 10px;">&#10140;</span>
+  </a>
+
+</div>
