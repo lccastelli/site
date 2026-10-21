@@ -1,0 +1,160 @@
+<div style="display: flex; flex-wrap: wrap; gap: 14px; justify-content: space-between; width: 100%; box-sizing: border-box; background-color: transparent; padding: 10px; font-family: Arial, sans-serif; font-size: 14px;">
+  <!-- Card do Coordenador e Contato -->
+  <div style="display: flex; align-items: center; width: 100%; padding: 14px 18px; background-color: #f5f5f5; border: 1px solid #e0e0e0; border-left: 5px solid #757575; border-radius: 8px; box-shadow: 0 2px 5px rgba(0,0,0,0.04); box-sizing: border-box; font-family: Arial, sans-serif; font-size: 14px;">
+    <span style="display: flex; flex-direction: column; gap: 4px; font-family: Arial, sans-serif; font-size: 14px;">
+      <span style="display: block; font-family: Arial, sans-serif; font-size: 14px; font-weight: bold; color: #616161; text-transform: uppercase;">
+        Coordenador: 
+        <span style="color: #000000; text-transform: none; font-weight: normal; font-family: Arial, sans-serif; font-size: 14px;">Prof. Antonio Miguel Batista Dourado</span>
+      </span>
+      <br />
+      <span style="display: block; font-family: Arial, sans-serif; font-size: 14px; font-weight: bold; color: #616161; text-transform: uppercase;">
+        CONTATO: 
+        <a style="color: #000000; text-transform: none; font-weight: normal; text-decoration: underline; font-family: Arial, sans-serif; font-size: 14px;" href="mailto:cpi.btv@ifsp.edu.br" target="_blank" rel="noopener noreferrer">cpi.btv@ifsp.edu.br</a>
+      </span>
+    </span>
+  </div>
+
+  <!-- 1. Apresentação -->
+  <a style="display: flex; align-items: center; justify-content: space-between; width: 100%; min-width: 280px; max-width: 48%; padding: 14px 18px; background-color: #ffffff; border: 1px solid #e0e0e0; border-left: 5px solid #2E8B57; border-radius: 8px; box-shadow: 0 2px 5px rgba(0,0,0,0.04); text-decoration: none; box-sizing: border-box; flex: 1 1 280px; font-family: Arial, sans-serif; font-size: 14px;" href="index.php/pesquisa/apresentacao">
+    <span style="display: inline-block; font-family: Arial, sans-serif; font-size: 14px;">
+      <span style="display: block; font-family: Arial, sans-serif; font-size: 14px; font-weight: bold; color: #2e8b57; text-transform: uppercase;">Apresentação</span>
+      <span style="display: block; font-family: Arial, sans-serif; font-size: 14px; color: #555555; margin-top: 4px;">Informações gerais e objetivos do setor de pesquisa.</span>
+    </span>
+    <span style="display: inline-block; color: #2e8b57; font-family: Arial, sans-serif; font-size: 14px; font-weight: bold; padding-left: 10px;">➜</span>
+  </a>
+
+  <!-- 2. Base de Dados -->
+  <a style="display: flex; align-items: center; justify-content: space-between; width: 100%; min-width: 280px; max-width: 48%; padding: 14px 18px; background-color: #ffffff; border: 1px solid #e0e0e0; border-left: 5px solid #2E8B57; border-radius: 8px; box-shadow: 0 2px 5px rgba(0,0,0,0.04); text-decoration: none; box-sizing: border-box; flex: 1 1 280px; font-family: Arial, sans-serif; font-size: 14px;" href="index.php/pesquisa/base-de-dados">
+    <span style="display: inline-block; font-family: Arial, sans-serif; font-size: 14px;">
+      <span style="display: block; font-family: Arial, sans-serif; font-size: 14px; font-weight: bold; color: #2e8b57; text-transform: uppercase;">Base de Dados</span>
+      <span style="display: block; font-family: Arial, sans-serif; font-size: 14px; color: #555555; margin-top: 4px;">Acesso aos acervos e repositórios digitais de pesquisa.</span>
+    </span>
+    <span style="display: inline-block; color: #2e8b57; font-family: Arial, sans-serif; font-size: 14px; font-weight: bold; padding-left: 10px;">➜</span>
+  </a>
+
+  <!-- 3. Comitê de Ética em Pesquisa -->
+  <a style="display: flex; align-items: center; justify-content: space-between; width: 100%; min-width: 280px; max-width: 48%; padding: 14px 18px; background-color: #ffffff; border: 1px solid #e0e0e0; border-left: 5px solid #2E8B57; border-radius: 8px; box-shadow: 0 2px 5px rgba(0,0,0,0.04); text-decoration: none; box-sizing: border-box; flex: 1 1 280px; font-family: Arial, sans-serif; font-size: 14px;" href="https://ifsp.edu.br/acoes-e-programas/106-reitoria/conselhos-e-nucleos/858-comite-de-etica-em-pesquisa-com-seres-humanos-cep" target="_blank" rel="noopener noreferrer">
+    <span style="display: inline-block; font-family: Arial, sans-serif; font-size: 14px;">
+      <span style="display: block; font-family: Arial, sans-serif; font-size: 14px; font-weight: bold; color: #2e8b57; text-transform: uppercase;">Comitê de Ética em Pesquisa</span>
+      <span style="display: block; font-family: Arial, sans-serif; font-size: 14px; color: #555555; margin-top: 4px;">Orientações e submissão de projetos no CEP.</span>
+    </span>
+    <span style="display: inline-block; color: #2e8b57; font-family: Arial, sans-serif; font-size: 14px; font-weight: bold; padding-left: 10px;">➜</span>
+  </a>
+
+  <!-- 4. Compesq -->
+  <a style="display: flex; align-items: center; justify-content: space-between; width: 100%; min-width: 280px; max-width: 48%; padding: 14px 18px; background-color: #ffffff; border: 1px solid #e0e0e0; border-left: 5px solid #2E8B57; border-radius: 8px; box-shadow: 0 2px 5px rgba(0,0,0,0.04); text-decoration: none; box-sizing: border-box; flex: 1 1 280px; font-family: Arial, sans-serif; font-size: 14px;" href="index.php/component/content/article/69-pesquisa/3119-compesq">
+    <span style="display: inline-block; font-family: Arial, sans-serif; font-size: 14px;">
+      <span style="display: block; font-family: Arial, sans-serif; font-size: 14px; font-weight: bold; color: #2e8b57; text-transform: uppercase;">Compesq</span>
+      <span style="display: block; font-family: Arial, sans-serif; font-size: 14px; color: #555555; margin-top: 4px;">Comissão de Pesquisa, Inovação e Pós-Graduação.</span>
+    </span>
+    <span style="display: inline-block; color: #2e8b57; font-family: Arial, sans-serif; font-size: 14px; font-weight: bold; padding-left: 10px;">➜</span>
+  </a>
+
+  <!-- 5. Comunicados e Notícias -->
+  <a style="display: flex; align-items: center; justify-content: space-between; width: 100%; min-width: 280px; max-width: 48%; padding: 14px 18px; background-color: #ffffff; border: 1px solid #e0e0e0; border-left: 5px solid #2E8B57; border-radius: 8px; box-shadow: 0 2px 5px rgba(0,0,0,0.04); text-decoration: none; box-sizing: border-box; flex: 1 1 280px; font-family: Arial, sans-serif; font-size: 14px;" href="index.php/pesquisa/comunicados-e-noticias">
+    <span style="display: inline-block; font-family: Arial, sans-serif; font-size: 14px;">
+      <span style="display: block; font-family: Arial, sans-serif; font-size: 14px; font-weight: bold; color: #2e8b57; text-transform: uppercase;">Comunicados e Notícias</span>
+      <span style="display: block; font-family: Arial, sans-serif; font-size: 14px; color: #555555; margin-top: 4px;">Avisos, comunicados oficiais e atualizações recentes.</span>
+    </span>
+    <span style="display: inline-block; color: #2e8b57; font-family: Arial, sans-serif; font-size: 14px; font-weight: bold; padding-left: 10px;">➜</span>
+  </a>
+
+  <!-- 6. Congressos -->
+  <a style="display: flex; align-items: center; justify-content: space-between; width: 100%; min-width: 280px; max-width: 48%; padding: 14px 18px; background-color: #ffffff; border: 1px solid #e0e0e0; border-left: 5px solid #2E8B57; border-radius: 8px; box-shadow: 0 2px 5px rgba(0,0,0,0.04); text-decoration: none; box-sizing: border-box; flex: 1 1 280px; font-family: Arial, sans-serif; font-size: 14px;" href="index.php/pesquisa/congressos">
+    <span style="display: inline-block; font-family: Arial, sans-serif; font-size: 14px;">
+      <span style="display: block; font-family: Arial, sans-serif; font-size: 14px; font-weight: bold; color: #2e8b57; text-transform: uppercase;">Congressos</span>
+      <span style="display: block; font-family: Arial, sans-serif; font-size: 14px; color: #555555; margin-top: 4px;">Divulgação de congressos e encontros científicos.</span>
+    </span>
+    <span style="display: inline-block; color: #2e8b57; font-family: Arial, sans-serif; font-size: 14px; font-weight: bold; padding-left: 10px;">➜</span>
+  </a>
+
+  <!-- 7. Editais -->
+  <a style="display: flex; align-items: center; justify-content: space-between; width: 100%; min-width: 280px; max-width: 48%; padding: 14px 18px; background-color: #ffffff; border: 1px solid #e0e0e0; border-left: 5px solid #2E8B57; border-radius: 8px; box-shadow: 0 2px 5px rgba(0,0,0,0.04); text-decoration: none; box-sizing: border-box; flex: 1 1 280px; font-family: Arial, sans-serif; font-size: 14px;" href="index.php/pesquisa/editais">
+    <span style="display: inline-block; font-family: Arial, sans-serif; font-size: 14px;">
+      <span style="display: block; font-family: Arial, sans-serif; font-size: 14px; font-weight: bold; color: #2e8b57; text-transform: uppercase;">Editais</span>
+      <span style="display: block; font-family: Arial, sans-serif; font-size: 14px; color: #555555; margin-top: 4px;">Chamadas públicas e editais de fomento à pesquisa.</span>
+    </span>
+    <span style="display: inline-block; color: #2e8b57; font-family: Arial, sans-serif; font-size: 14px; font-weight: bold; padding-left: 10px;">➜</span>
+  </a>
+
+  <!-- 8. Escrita Científica -->
+  <a style="display: flex; align-items: center; justify-content: space-between; width: 100%; min-width: 280px; max-width: 48%; padding: 14px 18px; background-color: #ffffff; border: 1px solid #e0e0e0; border-left: 5px solid #2E8B57; border-radius: 8px; box-shadow: 0 2px 5px rgba(0,0,0,0.04); text-decoration: none; box-sizing: border-box; flex: 1 1 280px; font-family: Arial, sans-serif; font-size: 14px;" href="index.php/pesquisa/escrita-cientifica">
+    <span style="display: inline-block; font-family: Arial, sans-serif; font-size: 14px;">
+      <span style="display: block; font-family: Arial, sans-serif; font-size: 14px; font-weight: bold; color: #2e8b57; text-transform: uppercase;">Escrita Científica</span>
+      <span style="display: block; font-family: Arial, sans-serif; font-size: 14px; color: #555555; margin-top: 4px;">Recursos, diretrizes e suporte para produção acadêmica.</span>
+    </span>
+    <span style="display: inline-block; color: #2e8b57; font-family: Arial, sans-serif; font-size: 14px; font-weight: bold; padding-left: 10px;">➜</span>
+  </a>
+
+  <!-- 9. Eventos -->
+  <a style="display: flex; align-items: center; justify-content: space-between; width: 100%; min-width: 280px; max-width: 48%; padding: 14px 18px; background-color: #ffffff; border: 1px solid #e0e0e0; border-left: 5px solid #2E8B57; border-radius: 8px; box-shadow: 0 2px 5px rgba(0,0,0,0.04); text-decoration: none; box-sizing: border-box; flex: 1 1 280px; font-family: Arial, sans-serif; font-size: 14px;" href="index.php/pesquisa/eventos">
+    <span style="display: inline-block; font-family: Arial, sans-serif; font-size: 14px;">
+      <span style="display: block; font-family: Arial, sans-serif; font-size: 14px; font-weight: bold; color: #2e8b57; text-transform: uppercase;">Eventos</span>
+      <span style="display: block; font-family: Arial, sans-serif; font-size: 14px; color: #555555; margin-top: 4px;">Workshops, palestras, seminários e simpósios.</span>
+    </span>
+    <span style="display: inline-block; color: #2e8b57; font-family: Arial, sans-serif; font-size: 14px; font-weight: bold; padding-left: 10px;">➜</span>
+  </a>
+
+  <!-- 10. Grupos de Pesquisa -->
+  <a style="display: flex; align-items: center; justify-content: space-between; width: 100%; min-width: 280px; max-width: 48%; padding: 14px 18px; background-color: #ffffff; border: 1px solid #e0e0e0; border-left: 5px solid #2E8B57; border-radius: 8px; box-shadow: 0 2px 5px rgba(0,0,0,0.04); text-decoration: none; box-sizing: border-box; flex: 1 1 280px; font-family: Arial, sans-serif; font-size: 14px;" href="index.php/pesquisa/grupos-de-pesquisa">
+    <span style="display: inline-block; font-family: Arial, sans-serif; font-size: 14px;">
+      <span style="display: block; font-family: Arial, sans-serif; font-size: 14px; font-weight: bold; color: #2e8b57; text-transform: uppercase;">Grupos de Pesquisa</span>
+      <span style="display: block; font-family: Arial, sans-serif; font-size: 14px; color: #555555; margin-top: 4px;">Grupos certificados cadastrados no diretório do CNPq.</span>
+    </span>
+    <span style="display: inline-block; color: #2e8b57; font-family: Arial, sans-serif; font-size: 14px; font-weight: bold; padding-left: 10px;">➜</span>
+  </a>
+
+  <!-- 11. Iniciação Científica -->
+  <a style="display: flex; align-items: center; justify-content: space-between; width: 100%; min-width: 280px; max-width: 48%; padding: 14px 18px; background-color: #ffffff; border: 1px solid #e0e0e0; border-left: 5px solid #2E8B57; border-radius: 8px; box-shadow: 0 2px 5px rgba(0,0,0,0.04); text-decoration: none; box-sizing: border-box; flex: 1 1 280px; font-family: Arial, sans-serif; font-size: 14px;" href="index.php/pesquisa/iniciacao-cientifica-e-tecnologica">
+    <span style="display: inline-block; font-family: Arial, sans-serif; font-size: 14px;">
+      <span style="display: block; font-family: Arial, sans-serif; font-size: 14px; font-weight: bold; color: #2e8b57; text-transform: uppercase;">Iniciação Científica</span>
+      <span style="display: block; font-family: Arial, sans-serif; font-size: 14px; color: #555555; margin-top: 4px;">Programas e bolsas para estudantes pesquisadores.</span>
+    </span>
+    <span style="display: inline-block; color: #2e8b57; font-family: Arial, sans-serif; font-size: 14px; font-weight: bold; padding-left: 10px;">➜</span>
+  </a>
+
+  <!-- 12. Inovação Tecnológica -->
+  <a style="display: flex; align-items: center; justify-content: space-between; width: 100%; min-width: 280px; max-width: 48%; padding: 14px 18px; background-color: #ffffff; border: 1px solid #e0e0e0; border-left: 5px solid #2E8B57; border-radius: 8px; box-shadow: 0 2px 5px rgba(0,0,0,0.04); text-decoration: none; box-sizing: border-box; flex: 1 1 280px; font-family: Arial, sans-serif; font-size: 14px;" href="index.php/pesquisa/inovacao-tecnologica">
+    <span style="display: inline-block; font-family: Arial, sans-serif; font-size: 14px;">
+      <span style="display: block; font-family: Arial, sans-serif; font-size: 14px; font-weight: bold; color: #2e8b57; text-transform: uppercase;">Inovação Tecnológica</span>
+      <span style="display: block; font-family: Arial, sans-serif; font-size: 14px; color: #555555; margin-top: 4px;">Propriedade intelectual, patentes e transferência de tecnologia.</span>
+    </span>
+    <span style="display: inline-block; color: #2e8b57; font-family: Arial, sans-serif; font-size: 14px; font-weight: bold; padding-left: 10px;">➜</span>
+  </a>
+
+  <!-- 13. Periódicos do IFSP -->
+  <a style="display: flex; align-items: center; justify-content: space-between; width: 100%; min-width: 280px; max-width: 48%; padding: 14px 18px; background-color: #ffffff; border: 1px solid #e0e0e0; border-left: 5px solid #2E8B57; border-radius: 8px; box-shadow: 0 2px 5px rgba(0,0,0,0.04); text-decoration: none; box-sizing: border-box; flex: 1 1 280px; font-family: Arial, sans-serif; font-size: 14px;" href="https://ojs.ifsp.edu.br/" target="_blank" rel="noopener noreferrer">
+    <span style="display: inline-block; font-family: Arial, sans-serif; font-size: 14px;">
+      <span style="display: block; font-family: Arial, sans-serif; font-size: 14px; font-weight: bold; color: #2e8b57; text-transform: uppercase;">Periódicos do IFSP</span>
+      <span style="display: block; font-family: Arial, sans-serif; font-size: 14px; color: #555555; margin-top: 4px;">Revistas científicas e publicações acadêmicas institucionais.</span>
+    </span>
+    <span style="display: inline-block; color: #2e8b57; font-family: Arial, sans-serif; font-size: 14px; font-weight: bold; padding-left: 10px;">➜</span>
+  </a>
+
+  <!-- 14. Pós-Graduação -->
+  <a style="display: flex; align-items: center; justify-content: space-between; width: 100%; min-width: 280px; max-width: 48%; padding: 14px 18px; background-color: #ffffff; border: 1px solid #e0e0e0; border-left: 5px solid #2E8B57; border-radius: 8px; box-shadow: 0 2px 5px rgba(0,0,0,0.04); text-decoration: none; box-sizing: border-box; flex: 1 1 280px; font-family: Arial, sans-serif; font-size: 14px;" href="index.php/pesquisa/pos-graduacao">
+    <span style="display: inline-block; font-family: Arial, sans-serif; font-size: 14px;">
+      <span style="display: block; font-family: Arial, sans-serif; font-size: 14px; font-weight: bold; color: #2e8b57; text-transform: uppercase;">Pós-Graduação</span>
+      <span style="display: block; font-family: Arial, sans-serif; font-size: 14px; color: #555555; margin-top: 4px;">Cursos, especializações e programas de pós-graduação.</span>
+    </span>
+    <span style="display: inline-block; color: #2e8b57; font-family: Arial, sans-serif; font-size: 14px; font-weight: bold; padding-left: 10px;">➜</span>
+  </a>
+
+  <!-- 15. Manuais Currículo Lattes -->
+  <a style="display: flex; align-items: center; justify-content: space-between; width: 100%; min-width: 280px; max-width: 48%; padding: 14px 18px; background-color: #ffffff; border: 1px solid #e0e0e0; border-left: 5px solid #2E8B57; border-radius: 8px; box-shadow: 0 2px 5px rgba(0,0,0,0.04); text-decoration: none; box-sizing: border-box; flex: 1 1 280px; font-family: Arial, sans-serif; font-size: 14px;" href="index.php/component/content/article/69-pesquisa/346-manuais/3336-manuais">
+    <span style="display: inline-block; font-family: Arial, sans-serif; font-size: 14px;">
+      <span style="display: block; font-family: Arial, sans-serif; font-size: 14px; font-weight: bold; color: #2e8b57; text-transform: uppercase;">Manuais Currículo Lattes</span>
+      <span style="display: block; font-family: Arial, sans-serif; font-size: 14px; color: #555555; margin-top: 4px;">Guias de preenchimento e atualização da Plataforma Lattes.</span>
+    </span>
+    <span style="display: inline-block; color: #2e8b57; font-family: Arial, sans-serif; font-size: 14px; font-weight: bold; padding-left: 10px;">➜</span>
+  </a>
+
+  <!-- 16. Projetos -->
+  <a style="display: flex; align-items: center; justify-content: space-between; width: 100%; min-width: 280px; max-width: 48%; padding: 14px 18px; background-color: #ffffff; border: 1px solid #e0e0e0; border-left: 5px solid #2E8B57; border-radius: 8px; box-shadow: 0 2px 5px rgba(0,0,0,0.04); text-decoration: none; box-sizing: border-box; flex: 1 1 280px; font-family: Arial, sans-serif; font-size: 14px;" href="index.php/component/content/article/69-pesquisa/347-projetos/4790-projetos">
+    <span style="display: inline-block; font-family: Arial, sans-serif; font-size: 14px;">
+      <span style="display: block; font-family: Arial, sans-serif; font-size: 14px; font-weight: bold; color: #2e8b57; text-transform: uppercase;">Projetos</span>
+      <span style="display: block; font-family: Arial, sans-serif; font-size: 14px; color: #555555; margin-top: 4px;">Consulta e acompanhamento de projetos institucionais.</span>
+    </span>
+    <span style="display: inline-block; color: #2e8b57; font-family: Arial, sans-serif; font-size: 14px; font-weight: bold; padding-left: 10px;">➜</span>
+  </a>
+</div>
