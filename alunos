@@ -1,0 +1,33 @@
+<p> </p>
+<div class="grid-icones">
+  <a title="Acesso ao Wi-Fi, SUAP e E-mail Acadêmico" href="index.php/component/content/article/290-diretoria-adjunta-educacional/secretaria/mural-de-avisos/4164-acesso-ao-suap-e-mail-academico-e-wi-fi">
+    <i class="material-icons">wifi</i> Acesso ao Wi-Fi, SUAP e E-mail Acadêmico
+  </a>
+  <a title="Sistemas do Campus" href="https://sistemas.btv.ifsp.edu.br/sistemas/" target="_blank" rel="noopener noreferrer">
+    <i class="material-icons">cloud</i> Sistemas do Campus
+  </a>
+  <a title="Calendário Escolar" href="https://drive.google.com/drive/folders/1uyTTRbP-4_WG8lXRMf8Xssr68vUzbkrc?usp=sharing" target="_blank" rel="noopener noreferrer">
+    <i class="material-icons">calendar_month</i> Calendário Escolar
+  </a>
+  <a title="Horário por Turma / Sala" href="https://drive.google.com/drive/folders/1mAZqPG56l_p7l7z-qI83rCQhGmyyJ-VU?usp=sharing" target="_blank" rel="noopener noreferrer">
+    <i class="material-icons">schedule</i> Horário por Turma / Sala
+  </a>
+  <a title="Como Chegar ao Campus" href="index.php?option=com_content&amp;view=article&amp;id=4609">
+    <i class="material-icons">directions_bus</i> Como Chegar ao Campus
+  </a>
+  <a title="Carteirinha de Transporte Escolar (EMTU)" href="index.php?option=com_content&amp;view=article&amp;id=1911">
+    <i class="material-icons">badge</i> Carteirinha de Transporte Escolar (EMTU)
+  </a>
+  <a title="Manual do Estudante" href="https://drive.google.com/file/d/1rMHt6H5kdopD78MlnIz6dmX5f1xLGuBP/view?usp=sharing" target="_blank" rel="noopener noreferrer">
+    <i class="material-icons">menu_book</i> Manual do Estudante
+  </a>
+  <a title="Normas de Convivência" href="https://drive.google.com/file/d/1_-DI9OcvdaOIeZI2FzJ8kKJ8Z6IJAQsa/view?usp=sharing" target="_blank" rel="noopener noreferrer">
+    <i class="material-icons">gavel</i> Normas de Convivência
+  </a>
+  <a title="Estatuto e Regimentos" href="index.php/transparencia?id=1889">
+    <i class="material-icons">bookmarks</i> Estatuto e Regimentos
+  </a>
+  <a title="Orientações para Estudo" href="https://drive.google.com/file/d/135H9kySaCVSaCce_gJ13UbxFO1Ukb1Fg/view?usp=sharing" target="_blank" rel="noopener noreferrer">
+    <i class="material-icons">school</i> Orientações para Estudo
+  </a>
+</div>
