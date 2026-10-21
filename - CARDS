@@ -1,4 +1,4 @@
-<!-- Card Coordenador -->
+<!-- Card Coordenador 100 -->
   <div style="display: flex; align-items: center; width: 100%; padding: 14px 18px; background-color: #f5f5f5; border: 1px solid #e0e0e0; border-left: 5px solid #757575; border-radius: 8px; box-shadow: 0 2px 5px rgba(0,0,0,0.04); box-sizing: border-box;">
       <span style="display: flex; align-items: center; gap: 14px;">
           <span style="display: inline-block; width: 40px; height: 40px; line-height: 40px; text-align: center; background-color: #e0e0e0; border-radius: 50%; color: #616161; flex-shrink: 0;">
@@ -14,7 +14,7 @@
 
 
 
-  <!-- Card fundo branco -->
+  <!-- Card fundo branco 50 -->
   <a href="https://docs.google.com/spreadsheets/d/16Yy67O-9qXMyhWp6pbuxA4ymHJ0Nhvbc/edit?usp=sharing&amp;ouid=112856488425781925239&amp;rtpof=true&amp;sd=true" target="_blank" rel="noopener noreferrer" style="display: flex; align-items: center; justify-content: space-between; width: 100%; min-width: 280px; max-width: 48%; padding: 14px 18px; background-color: #ffffff; border: 1px solid #e0e0e0; border-left: 5px solid #2E8B57; border-radius: 8px; box-shadow: 0 2px 5px rgba(0,0,0,0.04); text-decoration: none; box-sizing: border-box; flex: 1 1 280px;">
       <span style="display: flex; align-items: center; gap: 14px;">
           <span style="display: inline-block; width: 40px; height: 40px; line-height: 40px; text-align: center; background-color: #e8f5e9; border-radius: 50%; color: #2E8B57; flex-shrink: 0;">
@@ -30,7 +30,7 @@
 
 
 
-  <!-- Card fundo verde -->
+  <!-- Card fundo verde 50 -->
   <a href="index.php/component/content/article/123-diretoria-adjunta-educacional/secretaria/2851-apresentacao" style="display: flex; align-items: center; justify-content: space-between; width: 100%; min-width: 280px; max-width: 48%; padding: 14px 18px; background-color: #f4fbf6; border: 1px solid #dceede; border-left: 5px solid #2E8B57; border-radius: 8px; box-shadow: 0 2px 5px rgba(0,0,0,0.04); text-decoration: none; box-sizing: border-box; flex: 1 1 280px;">
       <span style="display: flex; align-items: center; gap: 14px;">
           <span style="display: inline-block; width: 40px; height: 40px; line-height: 40px; text-align: center; background-color: #e8f5e9; border-radius: 50%; color: #2E8B57; flex-shrink: 0;">
