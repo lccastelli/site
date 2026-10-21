@@ -1,139 +1,139 @@
-<div style="display: flex; flex-wrap: wrap; gap: 14px; justify-content: space-between; width: 100%; box-sizing: border-box; background-color: transparent; padding: 10px; font-family: Arial, sans-serif; font-size: 12px;">
+<div style="display: flex; flex-wrap: wrap; gap: 14px; justify-content: space-between; width: 100%; box-sizing: border-box; background-color: transparent; padding: 10px; font-family: Arial, sans-serif; font-size: 13px;">
 
   <!-- Card do Coordenador e Contato -->
   <div style="display: flex; align-items: center; width: 100%; padding: 14px 18px; background-color: #f5f5f5; border: 1px solid #e0e0e0; border-left: 5px solid #757575; border-radius: 8px; box-shadow: 0 2px 5px rgba(0,0,0,0.04); box-sizing: border-box;">
       <span style="display: flex; flex-direction: column; gap: 4px;">
-          <span style="display: block; font-family: Arial, sans-serif; font-size: 12px; font-weight: bold; color: #616161; text-transform: uppercase;">Coordenador: <span style="color: #000000; text-transform: none; font-weight: normal;">Antonio Miguel Batista Dourado</span></span>
-          <span style="display: block; font-family: Arial, sans-serif; font-size: 12px; font-weight: bold; color: #616161; text-transform: uppercase;">Contato: <a href="mailto:cpi.btv@ifsp.edu.br" target="_blank" rel="noopener noreferrer" style="color: #000000; text-transform: none; font-weight: normal; text-decoration: underline;">cpi.btv@ifsp.edu.br</a></span>
+          <span style="display: block; font-family: Arial, sans-serif; font-size: 13px; font-weight: bold; color: #616161; text-transform: uppercase;">Coordenador: <span style="color: #000000; text-transform: none; font-weight: normal;">Antonio Miguel Batista Dourado</span></span>
+          <span style="display: block; font-family: Arial, sans-serif; font-size: 13px; font-weight: bold; color: #616161; text-transform: uppercase;">Contato: <a href="mailto:cpi.btv@ifsp.edu.br" target="_blank" rel="noopener noreferrer" style="color: #000000; text-transform: none; font-weight: normal; text-decoration: underline;">cpi.btv@ifsp.edu.br</a></span>
       </span>
   </div>
 
   <!-- 1. Apresentação -->
   <a href="index.php/pesquisa/apresentacao" style="display: flex; align-items: center; justify-content: space-between; width: 100%; min-width: 280px; max-width: 48%; padding: 14px 18px; background-color: #ffffff; border: 1px solid #e0e0e0; border-left: 5px solid #2E8B57; border-radius: 8px; box-shadow: 0 2px 5px rgba(0,0,0,0.04); text-decoration: none; box-sizing: border-box; flex: 1 1 280px;">
       <span style="display: inline-block;">
-          <span style="display: block; font-family: Arial, sans-serif; font-size: 12px; font-weight: bold; color: #2E8B57; text-transform: uppercase;">Apresentação</span>
+          <span style="display: block; font-family: Arial, sans-serif; font-size: 13px; font-weight: bold; color: #2E8B57; text-transform: uppercase;">Apresentação</span>
       </span>
-      <span style="display: inline-block; color: #2E8B57; font-size: 12px; font-weight: bold; padding-left: 10px;">&#10140;</span>
+      <span style="display: inline-block; color: #2E8B57; font-size: 13px; font-weight: bold; padding-left: 10px;">&#10140;</span>
   </a>
 
   <!-- 2. Base de Dados -->
   <a href="index.php/pesquisa/base-de-dados" style="display: flex; align-items: center; justify-content: space-between; width: 100%; min-width: 280px; max-width: 48%; padding: 14px 18px; background-color: #ffffff; border: 1px solid #e0e0e0; border-left: 5px solid #2E8B57; border-radius: 8px; box-shadow: 0 2px 5px rgba(0,0,0,0.04); text-decoration: none; box-sizing: border-box; flex: 1 1 280px;">
       <span style="display: inline-block;">
-          <span style="display: block; font-family: Arial, sans-serif; font-size: 12px; font-weight: bold; color: #2E8B57; text-transform: uppercase;">Base de Dados</span>
+          <span style="display: block; font-family: Arial, sans-serif; font-size: 13px; font-weight: bold; color: #2E8B57; text-transform: uppercase;">Base de Dados</span>
       </span>
-      <span style="display: inline-block; color: #2E8B57; font-size: 12px; font-weight: bold; padding-left: 10px;">&#10140;</span>
+      <span style="display: inline-block; color: #2E8B57; font-size: 13px; font-weight: bold; padding-left: 10px;">&#10140;</span>
   </a>
 
   <!-- 3. Comitê de Ética em Pesquisa -->
   <a href="https://ifsp.edu.br/acoes-e-programas/106-reitoria/conselhos-e-nucleos/858-comite-de-etica-em-pesquisa-com-seres-humanos-cep" target="_blank" rel="noopener noreferrer" style="display: flex; align-items: center; justify-content: space-between; width: 100%; min-width: 280px; max-width: 48%; padding: 14px 18px; background-color: #ffffff; border: 1px solid #e0e0e0; border-left: 5px solid #2E8B57; border-radius: 8px; box-shadow: 0 2px 5px rgba(0,0,0,0.04); text-decoration: none; box-sizing: border-box; flex: 1 1 280px;">
       <span style="display: inline-block;">
-          <span style="display: block; font-family: Arial, sans-serif; font-size: 12px; font-weight: bold; color: #2E8B57; text-transform: uppercase;">Comitê de Ética em Pesquisa</span>
+          <span style="display: block; font-family: Arial, sans-serif; font-size: 13px; font-weight: bold; color: #2E8B57; text-transform: uppercase;">Comitê de Ética em Pesquisa</span>
       </span>
-      <span style="display: inline-block; color: #2E8B57; font-size: 12px; font-weight: bold; padding-left: 10px;">&#10140;</span>
+      <span style="display: inline-block; color: #2E8B57; font-size: 13px; font-weight: bold; padding-left: 10px;">&#10140;</span>
   </a>
 
   <!-- 4. Compesq -->
   <a href="index.php/component/content/article/69-pesquisa/3119-compesq" style="display: flex; align-items: center; justify-content: space-between; width: 100%; min-width: 280px; max-width: 48%; padding: 14px 18px; background-color: #ffffff; border: 1px solid #e0e0e0; border-left: 5px solid #2E8B57; border-radius: 8px; box-shadow: 0 2px 5px rgba(0,0,0,0.04); text-decoration: none; box-sizing: border-box; flex: 1 1 280px;">
       <span style="display: inline-block;">
-          <span style="display: block; font-family: Arial, sans-serif; font-size: 12px; font-weight: bold; color: #2E8B57; text-transform: uppercase;">Compesq</span>
+          <span style="display: block; font-family: Arial, sans-serif; font-size: 13px; font-weight: bold; color: #2E8B57; text-transform: uppercase;">Compesq</span>
       </span>
-      <span style="display: inline-block; color: #2E8B57; font-size: 12px; font-weight: bold; padding-left: 10px;">&#10140;</span>
+      <span style="display: inline-block; color: #2E8B57; font-size: 13px; font-weight: bold; padding-left: 10px;">&#10140;</span>
   </a>
 
   <!-- 5. Comunicados e Notícias -->
   <a href="index.php/pesquisa/comunicados-e-noticias" style="display: flex; align-items: center; justify-content: space-between; width: 100%; min-width: 280px; max-width: 48%; padding: 14px 18px; background-color: #ffffff; border: 1px solid #e0e0e0; border-left: 5px solid #2E8B57; border-radius: 8px; box-shadow: 0 2px 5px rgba(0,0,0,0.04); text-decoration: none; box-sizing: border-box; flex: 1 1 280px;">
       <span style="display: inline-block;">
-          <span style="display: block; font-family: Arial, sans-serif; font-size: 12px; font-weight: bold; color: #2E8B57; text-transform: uppercase;">Comunicados e Notícias</span>
+          <span style="display: block; font-family: Arial, sans-serif; font-size: 13px; font-weight: bold; color: #2E8B57; text-transform: uppercase;">Comunicados e Notícias</span>
       </span>
-      <span style="display: inline-block; color: #2E8B57; font-size: 12px; font-weight: bold; padding-left: 10px;">&#10140;</span>
+      <span style="display: inline-block; color: #2E8B57; font-size: 13px; font-weight: bold; padding-left: 10px;">&#10140;</span>
   </a>
 
   <!-- 6. Congressos -->
   <a href="index.php/pesquisa/congressos" style="display: flex; align-items: center; justify-content: space-between; width: 100%; min-width: 280px; max-width: 48%; padding: 14px 18px; background-color: #ffffff; border: 1px solid #e0e0e0; border-left: 5px solid #2E8B57; border-radius: 8px; box-shadow: 0 2px 5px rgba(0,0,0,0.04); text-decoration: none; box-sizing: border-box; flex: 1 1 280px;">
       <span style="display: inline-block;">
-          <span style="display: block; font-family: Arial, sans-serif; font-size: 12px; font-weight: bold; color: #2E8B57; text-transform: uppercase;">Congressos</span>
+          <span style="display: block; font-family: Arial, sans-serif; font-size: 13px; font-weight: bold; color: #2E8B57; text-transform: uppercase;">Congressos</span>
       </span>
-      <span style="display: inline-block; color: #2E8B57; font-size: 12px; font-weight: bold; padding-left: 10px;">&#10140;</span>
+      <span style="display: inline-block; color: #2E8B57; font-size: 13px; font-weight: bold; padding-left: 10px;">&#10140;</span>
   </a>
 
   <!-- 7. Editais -->
   <a href="index.php/pesquisa/editais" style="display: flex; align-items: center; justify-content: space-between; width: 100%; min-width: 280px; max-width: 48%; padding: 14px 18px; background-color: #ffffff; border: 1px solid #e0e0e0; border-left: 5px solid #2E8B57; border-radius: 8px; box-shadow: 0 2px 5px rgba(0,0,0,0.04); text-decoration: none; box-sizing: border-box; flex: 1 1 280px;">
       <span style="display: inline-block;">
-          <span style="display: block; font-family: Arial, sans-serif; font-size: 12px; font-weight: bold; color: #2E8B57; text-transform: uppercase;">Editais</span>
+          <span style="display: block; font-family: Arial, sans-serif; font-size: 13px; font-weight: bold; color: #2E8B57; text-transform: uppercase;">Editais</span>
       </span>
-      <span style="display: inline-block; color: #2E8B57; font-size: 12px; font-weight: bold; padding-left: 10px;">&#10140;</span>
+      <span style="display: inline-block; color: #2E8B57; font-size: 13px; font-weight: bold; padding-left: 10px;">&#10140;</span>
   </a>
 
   <!-- 8. Escrita Científica -->
   <a href="index.php/pesquisa/escrita-cientifica" style="display: flex; align-items: center; justify-content: space-between; width: 100%; min-width: 280px; max-width: 48%; padding: 14px 18px; background-color: #ffffff; border: 1px solid #e0e0e0; border-left: 5px solid #2E8B57; border-radius: 8px; box-shadow: 0 2px 5px rgba(0,0,0,0.04); text-decoration: none; box-sizing: border-box; flex: 1 1 280px;">
       <span style="display: inline-block;">
-          <span style="display: block; font-family: Arial, sans-serif; font-size: 12px; font-weight: bold; color: #2E8B57; text-transform: uppercase;">Escrita Científica</span>
+          <span style="display: block; font-family: Arial, sans-serif; font-size: 13px; font-weight: bold; color: #2E8B57; text-transform: uppercase;">Escrita Científica</span>
       </span>
-      <span style="display: inline-block; color: #2E8B57; font-size: 12px; font-weight: bold; padding-left: 10px;">&#10140;</span>
+      <span style="display: inline-block; color: #2E8B57; font-size: 13px; font-weight: bold; padding-left: 10px;">&#10140;</span>
   </a>
 
   <!-- 9. Eventos -->
   <a href="index.php/pesquisa/eventos" style="display: flex; align-items: center; justify-content: space-between; width: 100%; min-width: 280px; max-width: 48%; padding: 14px 18px; background-color: #ffffff; border: 1px solid #e0e0e0; border-left: 5px solid #2E8B57; border-radius: 8px; box-shadow: 0 2px 5px rgba(0,0,0,0.04); text-decoration: none; box-sizing: border-box; flex: 1 1 280px;">
       <span style="display: inline-block;">
-          <span style="display: block; font-family: Arial, sans-serif; font-size: 12px; font-weight: bold; color: #2E8B57; text-transform: uppercase;">Eventos</span>
+          <span style="display: block; font-family: Arial, sans-serif; font-size: 13px; font-weight: bold; color: #2E8B57; text-transform: uppercase;">Eventos</span>
       </span>
-      <span style="display: inline-block; color: #2E8B57; font-size: 12px; font-weight: bold; padding-left: 10px;">&#10140;</span>
+      <span style="display: inline-block; color: #2E8B57; font-size: 13px; font-weight: bold; padding-left: 10px;">&#10140;</span>
   </a>
 
   <!-- 10. Grupos de Pesquisa -->
   <a href="index.php/pesquisa/grupos-de-pesquisa" style="display: flex; align-items: center; justify-content: space-between; width: 100%; min-width: 280px; max-width: 48%; padding: 14px 18px; background-color: #ffffff; border: 1px solid #e0e0e0; border-left: 5px solid #2E8B57; border-radius: 8px; box-shadow: 0 2px 5px rgba(0,0,0,0.04); text-decoration: none; box-sizing: border-box; flex: 1 1 280px;">
       <span style="display: inline-block;">
-          <span style="display: block; font-family: Arial, sans-serif; font-size: 12px; font-weight: bold; color: #2E8B57; text-transform: uppercase;">Grupos de Pesquisa</span>
+          <span style="display: block; font-family: Arial, sans-serif; font-size: 13px; font-weight: bold; color: #2E8B57; text-transform: uppercase;">Grupos de Pesquisa</span>
       </span>
-      <span style="display: inline-block; color: #2E8B57; font-size: 12px; font-weight: bold; padding-left: 10px;">&#10140;</span>
+      <span style="display: inline-block; color: #2E8B57; font-size: 13px; font-weight: bold; padding-left: 10px;">&#10140;</span>
   </a>
 
   <!-- 11. Iniciação Científica -->
   <a href="index.php/pesquisa/iniciacao-cientifica-e-tecnologica" style="display: flex; align-items: center; justify-content: space-between; width: 100%; min-width: 280px; max-width: 48%; padding: 14px 18px; background-color: #ffffff; border: 1px solid #e0e0e0; border-left: 5px solid #2E8B57; border-radius: 8px; box-shadow: 0 2px 5px rgba(0,0,0,0.04); text-decoration: none; box-sizing: border-box; flex: 1 1 280px;">
       <span style="display: inline-block;">
-          <span style="display: block; font-family: Arial, sans-serif; font-size: 12px; font-weight: bold; color: #2E8B57; text-transform: uppercase;">Iniciação Científica</span>
+          <span style="display: block; font-family: Arial, sans-serif; font-size: 13px; font-weight: bold; color: #2E8B57; text-transform: uppercase;">Iniciação Científica</span>
       </span>
-      <span style="display: inline-block; color: #2E8B57; font-size: 12px; font-weight: bold; padding-left: 10px;">&#10140;</span>
+      <span style="display: inline-block; color: #2E8B57; font-size: 13px; font-weight: bold; padding-left: 10px;">&#10140;</span>
   </a>
 
   <!-- 12. Inovação Tecnológica -->
   <a href="index.php/pesquisa/inovacao-tecnologica" style="display: flex; align-items: center; justify-content: space-between; width: 100%; min-width: 280px; max-width: 48%; padding: 14px 18px; background-color: #ffffff; border: 1px solid #e0e0e0; border-left: 5px solid #2E8B57; border-radius: 8px; box-shadow: 0 2px 5px rgba(0,0,0,0.04); text-decoration: none; box-sizing: border-box; flex: 1 1 280px;">
       <span style="display: inline-block;">
-          <span style="display: block; font-family: Arial, sans-serif; font-size: 12px; font-weight: bold; color: #2E8B57; text-transform: uppercase;">Inovação Tecnológica</span>
+          <span style="display: block; font-family: Arial, sans-serif; font-size: 13px; font-weight: bold; color: #2E8B57; text-transform: uppercase;">Inovação Tecnológica</span>
       </span>
-      <span style="display: inline-block; color: #2E8B57; font-size: 12px; font-weight: bold; padding-left: 10px;">&#10140;</span>
+      <span style="display: inline-block; color: #2E8B57; font-size: 13px; font-weight: bold; padding-left: 10px;">&#10140;</span>
   </a>
 
   <!-- 13. Periódicos do IFSP -->
   <a href="https://ojs.ifsp.edu.br/" target="_blank" rel="noopener noreferrer" style="display: flex; align-items: center; justify-content: space-between; width: 100%; min-width: 280px; max-width: 48%; padding: 14px 18px; background-color: #ffffff; border: 1px solid #e0e0e0; border-left: 5px solid #2E8B57; border-radius: 8px; box-shadow: 0 2px 5px rgba(0,0,0,0.04); text-decoration: none; box-sizing: border-box; flex: 1 1 280px;">
       <span style="display: inline-block;">
-          <span style="display: block; font-family: Arial, sans-serif; font-size: 12px; font-weight: bold; color: #2E8B57; text-transform: uppercase;">Periódicos do IFSP</span>
+          <span style="display: block; font-family: Arial, sans-serif; font-size: 13px; font-weight: bold; color: #2E8B57; text-transform: uppercase;">Periódicos do IFSP</span>
       </span>
-      <span style="display: inline-block; color: #2E8B57; font-size: 12px; font-weight: bold; padding-left: 10px;">&#10140;</span>
+      <span style="display: inline-block; color: #2E8B57; font-size: 13px; font-weight: bold; padding-left: 10px;">&#10140;</span>
   </a>
 
   <!-- 14. Pós-Graduação -->
   <a href="index.php/pesquisa/pos-graduacao" style="display: flex; align-items: center; justify-content: space-between; width: 100%; min-width: 280px; max-width: 48%; padding: 14px 18px; background-color: #ffffff; border: 1px solid #e0e0e0; border-left: 5px solid #2E8B57; border-radius: 8px; box-shadow: 0 2px 5px rgba(0,0,0,0.04); text-decoration: none; box-sizing: border-box; flex: 1 1 280px;">
       <span style="display: inline-block;">
-          <span style="display: block; font-family: Arial, sans-serif; font-size: 12px; font-weight: bold; color: #2E8B57; text-transform: uppercase;">Pós-Graduação</span>
+          <span style="display: block; font-family: Arial, sans-serif; font-size: 13px; font-weight: bold; color: #2E8B57; text-transform: uppercase;">Pós-Graduação</span>
       </span>
-      <span style="display: inline-block; color: #2E8B57; font-size: 12px; font-weight: bold; padding-left: 10px;">&#10140;</span>
+      <span style="display: inline-block; color: #2E8B57; font-size: 13px; font-weight: bold; padding-left: 10px;">&#10140;</span>
   </a>
 
   <!-- 15. Manuais Currículo Lattes -->
   <a href="index.php/component/content/article/69-pesquisa/346-manuais/3336-manuais" style="display: flex; align-items: center; justify-content: space-between; width: 100%; min-width: 280px; max-width: 48%; padding: 14px 18px; background-color: #ffffff; border: 1px solid #e0e0e0; border-left: 5px solid #2E8B57; border-radius: 8px; box-shadow: 0 2px 5px rgba(0,0,0,0.04); text-decoration: none; box-sizing: border-box; flex: 1 1 280px;">
       <span style="display: inline-block;">
-          <span style="display: block; font-family: Arial, sans-serif; font-size: 12px; font-weight: bold; color: #2E8B57; text-transform: uppercase;">Manuais Currículo Lattes</span>
+          <span style="display: block; font-family: Arial, sans-serif; font-size: 13px; font-weight: bold; color: #2E8B57; text-transform: uppercase;">Manuais Currículo Lattes</span>
       </span>
-      <span style="display: inline-block; color: #2E8B57; font-size: 12px; font-weight: bold; padding-left: 10px;">&#10140;</span>
+      <span style="display: inline-block; color: #2E8B57; font-size: 13px; font-weight: bold; padding-left: 10px;">&#10140;</span>
   </a>
 
   <!-- 16. Projetos -->
   <a href="index.php/component/content/article/69-pesquisa/347-projetos/4790-projetos" style="display: flex; align-items: center; justify-content: space-between; width: 100%; min-width: 280px; max-width: 48%; padding: 14px 18px; background-color: #ffffff; border: 1px solid #e0e0e0; border-left: 5px solid #2E8B57; border-radius: 8px; box-shadow: 0 2px 5px rgba(0,0,0,0.04); text-decoration: none; box-sizing: border-box; flex: 1 1 280px;">
       <span style="display: inline-block;">
-          <span style="display: block; font-family: Arial, sans-serif; font-size: 12px; font-weight: bold; color: #2E8B57; text-transform: uppercase;">Projetos</span>
+          <span style="display: block; font-family: Arial, sans-serif; font-size: 13px; font-weight: bold; color: #2E8B57; text-transform: uppercase;">Projetos</span>
       </span>
-      <span style="display: inline-block; color: #2E8B57; font-size: 12px; font-weight: bold; padding-left: 10px;">&#10140;</span>
+      <span style="display: inline-block; color: #2E8B57; font-size: 13px; font-weight: bold; padding-left: 10px;">&#10140;</span>
   </a>
 
 </div>
