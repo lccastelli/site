@@ -1,17 +1,17 @@
-<div style="display: flex; flex-wrap: wrap; gap: 14px; justify-content: space-between; width: 100%; box-sizing: border-box; background-color: transparent; padding: 10px; font-family: Arial, sans-serif; font-size: 13px;">
+<div style="display: flex; flex-wrap: wrap; gap: 14px; justify-content: space-between; width: 100%; box-sizing: border-box; background-color: transparent; padding: 10px; font-family: Arial, sans-serif; font-size: 14px;">
 
   <!-- Card do Coordenador -->
   <div style="display: flex; align-items: center; width: 100%; padding: 14px 18px; background-color: #f5f5f5; border: 1px solid #e0e0e0; border-left: 5px solid #757575; border-radius: 8px; box-shadow: 0 2px 5px rgba(0,0,0,0.04); box-sizing: border-box;">
       <span style="display: inline-block;">
-          <span style="display: block; font-family: Arial, sans-serif; font-size: 13px; font-weight: bold; color: #616161; text-transform: uppercase;">Coordenador(a) de Extensão</span>
-          <span style="display: block; font-family: Arial, sans-serif; font-size: 13px; color: #000000; line-height: 1.3;">Nome do Coordenador</span>
+          <span style="display: block; font-family: Arial, sans-serif; font-size: 14px; font-weight: bold; color: #616161; text-transform: uppercase;">Coordenador(a) de Extensão</span>
+          <span style="display: block; font-family: Arial, sans-serif; font-size: 14px; color: #000000; line-height: 1.3;">Nome do Coordenador</span>
       </span>
   </div>
 
   <!-- 1. Apresentação da Extensão -->
   <a href="index.php/extensao/apresentacao" style="display: flex; align-items: center; justify-content: space-between; width: 100%; min-width: 280px; max-width: 48%; padding: 14px 18px; background-color: #ffffff; border: 1px solid #e0e0e0; border-left: 5px solid #2E8B57; border-radius: 8px; box-shadow: 0 2px 5px rgba(0,0,0,0.04); text-decoration: none; box-sizing: border-box; flex: 1 1 280px;">
       <span style="display: inline-block;">
-          <span style="display: block; font-family: Arial, sans-serif; font-size: 13px; font-weight: bold; color: #2E8B57; text-transform: uppercase;">Apresentação da Extensão</span>
+          <span style="display: block; font-family: Arial, sans-serif; font-size: 14px; font-weight: bold; color: #2E8B57; text-transform: uppercase;">Apresentação da Extensão</span>
       </span>
       <span style="display: inline-block; color: #2E8B57; font-size: 16px; font-weight: bold; padding-left: 10px;">&#10140;</span>
   </a>
@@ -19,7 +19,7 @@
   <!-- 2. Editais da Extensão -->
   <a href="index.php/extensao/editais" style="display: flex; align-items: center; justify-content: space-between; width: 100%; min-width: 280px; max-width: 48%; padding: 14px 18px; background-color: #ffffff; border: 1px solid #e0e0e0; border-left: 5px solid #2E8B57; border-radius: 8px; box-shadow: 0 2px 5px rgba(0,0,0,0.04); text-decoration: none; box-sizing: border-box; flex: 1 1 280px;">
       <span style="display: inline-block;">
-          <span style="display: block; font-family: Arial, sans-serif; font-size: 13px; font-weight: bold; color: #2E8B57; text-transform: uppercase;">Editais da Extensão</span>
+          <span style="display: block; font-family: Arial, sans-serif; font-size: 14px; font-weight: bold; color: #2E8B57; text-transform: uppercase;">Editais da Extensão</span>
       </span>
       <span style="display: inline-block; color: #2E8B57; font-size: 16px; font-weight: bold; padding-left: 10px;">&#10140;</span>
   </a>
@@ -27,7 +27,7 @@
   <!-- 3. Cursos da Extensão -->
   <a href="http://sistemas.btv.ifsp.edu.br/fic" target="_blank" rel="alternate noopener noreferrer" style="display: flex; align-items: center; justify-content: space-between; width: 100%; min-width: 280px; max-width: 48%; padding: 14px 18px; background-color: #ffffff; border: 1px solid #e0e0e0; border-left: 5px solid #2E8B57; border-radius: 8px; box-shadow: 0 2px 5px rgba(0,0,0,0.04); text-decoration: none; box-sizing: border-box; flex: 1 1 280px;">
       <span style="display: inline-block;">
-          <span style="display: block; font-family: Arial, sans-serif; font-size: 13px; font-weight: bold; color: #2E8B57; text-transform: uppercase;">Cursos da Extensão</span>
+          <span style="display: block; font-family: Arial, sans-serif; font-size: 14px; font-weight: bold; color: #2E8B57; text-transform: uppercase;">Cursos da Extensão</span>
       </span>
       <span style="display: inline-block; color: #2E8B57; font-size: 16px; font-weight: bold; padding-left: 10px;">&#10140;</span>
   </a>
@@ -35,7 +35,7 @@
   <!-- 4. Projetos da Extensão -->
   <a href="https://drive.ifsp.edu.br/s/BVjQxjHk01CqxwB" target="_blank" rel="noopener noreferrer" style="display: flex; align-items: center; justify-content: space-between; width: 100%; min-width: 280px; max-width: 48%; padding: 14px 18px; background-color: #ffffff; border: 1px solid #e0e0e0; border-left: 5px solid #2E8B57; border-radius: 8px; box-shadow: 0 2px 5px rgba(0,0,0,0.04); text-decoration: none; box-sizing: border-box; flex: 1 1 280px;">
       <span style="display: inline-block;">
-          <span style="display: block; font-family: Arial, sans-serif; font-size: 13px; font-weight: bold; color: #2E8B57; text-transform: uppercase;">Projetos da Extensão</span>
+          <span style="display: block; font-family: Arial, sans-serif; font-size: 14px; font-weight: bold; color: #2E8B57; text-transform: uppercase;">Projetos da Extensão</span>
       </span>
       <span style="display: inline-block; color: #2E8B57; font-size: 16px; font-weight: bold; padding-left: 10px;">&#10140;</span>
   </a>
@@ -43,7 +43,7 @@
   <!-- 5. Acordos da Extensão -->
   <a href="https://drive.ifsp.edu.br/s/UOgIkNicGqlVi2E" target="_blank" rel="alternate noopener noreferrer" style="display: flex; align-items: center; justify-content: space-between; width: 100%; min-width: 280px; max-width: 48%; padding: 14px 18px; background-color: #ffffff; border: 1px solid #e0e0e0; border-left: 5px solid #2E8B57; border-radius: 8px; box-shadow: 0 2px 5px rgba(0,0,0,0.04); text-decoration: none; box-sizing: border-box; flex: 1 1 280px;">
       <span style="display: inline-block;">
-          <span style="display: block; font-family: Arial, sans-serif; font-size: 13px; font-weight: bold; color: #2E8B57; text-transform: uppercase;">Acordos da Extensão</span>
+          <span style="display: block; font-family: Arial, sans-serif; font-size: 14px; font-weight: bold; color: #2E8B57; text-transform: uppercase;">Acordos da Extensão</span>
       </span>
       <span style="display: inline-block; color: #2E8B57; font-size: 16px; font-weight: bold; padding-left: 10px;">&#10140;</span>
   </a>
@@ -51,7 +51,7 @@
   <!-- 6. Cultura -->
   <a href="index.php/extensao/cultura" style="display: flex; align-items: center; justify-content: space-between; width: 100%; min-width: 280px; max-width: 48%; padding: 14px 18px; background-color: #ffffff; border: 1px solid #e0e0e0; border-left: 5px solid #2E8B57; border-radius: 8px; box-shadow: 0 2px 5px rgba(0,0,0,0.04); text-decoration: none; box-sizing: border-box; flex: 1 1 280px;">
       <span style="display: inline-block;">
-          <span style="display: block; font-family: Arial, sans-serif; font-size: 13px; font-weight: bold; color: #2E8B57; text-transform: uppercase;">Cultura</span>
+          <span style="display: block; font-family: Arial, sans-serif; font-size: 14px; font-weight: bold; color: #2E8B57; text-transform: uppercase;">Cultura</span>
       </span>
       <span style="display: inline-block; color: #2E8B57; font-size: 16px; font-weight: bold; padding-left: 10px;">&#10140;</span>
   </a>
@@ -59,7 +59,7 @@
   <!-- 7. Eventos -->
   <a href="index.php/extensao/eventos" style="display: flex; align-items: center; justify-content: space-between; width: 100%; min-width: 280px; max-width: 48%; padding: 14px 18px; background-color: #ffffff; border: 1px solid #e0e0e0; border-left: 5px solid #2E8B57; border-radius: 8px; box-shadow: 0 2px 5px rgba(0,0,0,0.04); text-decoration: none; box-sizing: border-box; flex: 1 1 280px;">
       <span style="display: inline-block;">
-          <span style="display: block; font-family: Arial, sans-serif; font-size: 13px; font-weight: bold; color: #2E8B57; text-transform: uppercase;">Eventos</span>
+          <span style="display: block; font-family: Arial, sans-serif; font-size: 14px; font-weight: bold; color: #2E8B57; text-transform: uppercase;">Eventos</span>
       </span>
       <span style="display: inline-block; color: #2E8B57; font-size: 16px; font-weight: bold; padding-left: 10px;">&#10140;</span>
   </a>
@@ -67,7 +67,7 @@
   <!-- 8. Núcleo de Estudos em Agroecologia -->
   <a href="index.php/extensao/nucleo-de-estudos-em-agroecologia" style="display: flex; align-items: center; justify-content: space-between; width: 100%; min-width: 280px; max-width: 48%; padding: 14px 18px; background-color: #ffffff; border: 1px solid #e0e0e0; border-left: 5px solid #2E8B57; border-radius: 8px; box-shadow: 0 2px 5px rgba(0,0,0,0.04); text-decoration: none; box-sizing: border-box; flex: 1 1 280px;">
       <span style="display: inline-block;">
-          <span style="display: block; font-family: Arial, sans-serif; font-size: 13px; font-weight: bold; color: #2E8B57; text-transform: uppercase;">Núcleo de Estudos em Agroecologia</span>
+          <span style="display: block; font-family: Arial, sans-serif; font-size: 14px; font-weight: bold; color: #2E8B57; text-transform: uppercase;">Núcleo de Estudos em Agroecologia</span>
       </span>
       <span style="display: inline-block; color: #2E8B57; font-size: 16px; font-weight: bold; padding-left: 10px;">&#10140;</span>
   </a>
@@ -75,7 +75,7 @@
   <!-- 9. Jornal +Extensão -->
   <a href="https://drive.ifsp.edu.br/s/nqQAFtonWKRcN9z" target="_blank" rel="alternate noopener noreferrer" style="display: flex; align-items: center; justify-content: space-between; width: 100%; min-width: 280px; max-width: 48%; padding: 14px 18px; background-color: #ffffff; border: 1px solid #e0e0e0; border-left: 5px solid #2E8B57; border-radius: 8px; box-shadow: 0 2px 5px rgba(0,0,0,0.04); text-decoration: none; box-sizing: border-box; flex: 1 1 280px;">
       <span style="display: inline-block;">
-          <span style="display: block; font-family: Arial, sans-serif; font-size: 13px; font-weight: bold; color: #2E8B57; text-transform: uppercase;">Jornal +Extensão</span>
+          <span style="display: block; font-family: Arial, sans-serif; font-size: 14px; font-weight: bold; color: #2E8B57; text-transform: uppercase;">Jornal +Extensão</span>
       </span>
       <span style="display: inline-block; color: #2E8B57; font-size: 16px; font-weight: bold; padding-left: 10px;">&#10140;</span>
   </a>
@@ -83,7 +83,7 @@
   <!-- 10. Relatório de Atividades de Extensão -->
   <a href="https://docs.google.com/forms/d/1hTL6WTIe4wFDeCWZ-FpyyKZ5cX9_FAEkkp2QgM-BS3I/viewform?c=0&amp;w=1" target="_blank" rel="alternate noopener noreferrer" style="display: flex; align-items: center; justify-content: space-between; width: 100%; min-width: 280px; max-width: 48%; padding: 14px 18px; background-color: #ffffff; border: 1px solid #e0e0e0; border-left: 5px solid #2E8B57; border-radius: 8px; box-shadow: 0 2px 5px rgba(0,0,0,0.04); text-decoration: none; box-sizing: border-box; flex: 1 1 280px;">
       <span style="display: inline-block;">
-          <span style="display: block; font-family: Arial, sans-serif; font-size: 13px; font-weight: bold; color: #2E8B57; text-transform: uppercase;">Relatório de Atividades de Extensão</span>
+          <span style="display: block; font-family: Arial, sans-serif; font-size: 14px; font-weight: bold; color: #2E8B57; text-transform: uppercase;">Relatório de Atividades de Extensão</span>
       </span>
       <span style="display: inline-block; color: #2E8B57; font-size: 16px; font-weight: bold; padding-left: 10px;">&#10140;</span>
   </a>
@@ -91,7 +91,7 @@
   <!-- 11. Alunos Egressos -->
   <a href="http://limesurvey.ifsp.edu.br/index.php/366554/lang-pt-BR" target="_blank" rel="alternate noopener noreferrer" style="display: flex; align-items: center; justify-content: space-between; width: 100%; min-width: 280px; max-width: 48%; padding: 14px 18px; background-color: #ffffff; border: 1px solid #e0e0e0; border-left: 5px solid #2E8B57; border-radius: 8px; box-shadow: 0 2px 5px rgba(0,0,0,0.04); text-decoration: none; box-sizing: border-box; flex: 1 1 280px;">
       <span style="display: inline-block;">
-          <span style="display: block; font-family: Arial, sans-serif; font-size: 13px; font-weight: bold; color: #2E8B57; text-transform: uppercase;">Alunos Egressos</span>
+          <span style="display: block; font-family: Arial, sans-serif; font-size: 14px; font-weight: bold; color: #2E8B57; text-transform: uppercase;">Alunos Egressos</span>
       </span>
       <span style="display: inline-block; color: #2E8B57; font-size: 16px; font-weight: bold; padding-left: 10px;">&#10140;</span>
   </a>
