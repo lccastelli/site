@@ -1,0 +1,123 @@
+<div style="display: flex; flex-wrap: wrap; gap: 14px; justify-content: space-between; width: 100%; box-sizing: border-box; background-color: transparent; padding: 10px; font-family: Arial, sans-serif; font-size: 14px;">
+
+  <!-- Card do Coordenador -->
+  <div style="display: flex; align-items: center; width: 100%; padding: 14px 18px; background-color: #f5f5f5; border: 1px solid #e0e0e0; border-left: 5px solid #757575; border-radius: 8px; box-shadow: 0 2px 5px rgba(0,0,0,0.04); box-sizing: border-box;">
+    <span style="display: flex; align-items: center; gap: 14px;">
+      <span style="display: inline-block;">
+        <span style="display: block; font-family: Arial, sans-serif; font-size: 14px; font-weight: bold; color: #616161; text-transform: uppercase;">Coordenadora</span>
+        <span style="display: block; font-family: Arial, sans-serif; font-size: 14px; color: #000000; line-height: 1.3;">Profª. Drª. Eline Gomes de Oliveira Zioli</span>
+      </span>
+    </span>
+  </div>
+
+  <!-- 1. Sobre o Curso -->
+  <a style="display: flex; align-items: center; justify-content: space-between; width: 100%; min-width: 280px; max-width: 48%; padding: 14px 18px; background-color: #ffffff; border: 1px solid #e0e0e0; border-left: 5px solid #2E8B57; border-radius: 8px; box-shadow: 0 2px 5px rgba(0,0,0,0.04); text-decoration: none; box-sizing: border-box; flex: 1 1 280px;" href="index.php/tecnico-em-administracao/sobre-o-curso">
+    <span style="display: flex; align-items: center; gap: 14px;">
+      <span style="display: inline-block;">
+        <span style="display: block; font-family: Arial, sans-serif; font-size: 14px; font-weight: bold; color: #2e8b57; text-transform: uppercase;">Sobre o Curso</span>
+        <span style="display: block; font-family: Arial, sans-serif; font-size: 14px; color: #000000; line-height: 1.3;">Informações gerais sobre o curso.</span>
+      </span>
+    </span>
+    <span style="display: inline-block; color: #2e8b57; font-size: 16px; font-weight: bold; padding-left: 10px;">➜</span>
+  </a>
+
+  <!-- 3. Como Ingressar No Curso -->
+  <a style="display: flex; align-items: center; justify-content: space-between; width: 100%; min-width: 280px; max-width: 48%; padding: 14px 18px; background-color: #ffffff; border: 1px solid #e0e0e0; border-left: 5px solid #2E8B57; border-radius: 8px; box-shadow: 0 2px 5px rgba(0,0,0,0.04); text-decoration: none; box-sizing: border-box; flex: 1 1 280px;" href="index.php/tecnico-em-administracao/como-ingressar-no-curso">
+    <span style="display: flex; align-items: center; gap: 14px;">
+      <span style="display: inline-block;">
+        <span style="display: block; font-family: Arial, sans-serif; font-size: 14px; font-weight: bold; color: #2e8b57; text-transform: uppercase;">Como Ingressar No Curso</span>
+        <span style="display: block; font-family: Arial, sans-serif; font-size: 14px; color: #000000; line-height: 1.3;">Formas de ingresso e processos seletivos.</span>
+      </span>
+    </span>
+    <span style="display: inline-block; color: #2e8b57; font-size: 16px; font-weight: bold; padding-left: 10px;">➜</span>
+  </a>
+
+  <!-- 2. Perfil Prof. do Egresso -->
+  <a style="display: flex; align-items: center; justify-content: space-between; width: 100%; min-width: 280px; max-width: 48%; padding: 14px 18px; background-color: #ffffff; border: 1px solid #e0e0e0; border-left: 5px solid #2E8B57; border-radius: 8px; box-shadow: 0 2px 5px rgba(0,0,0,0.04); text-decoration: none; box-sizing: border-box; flex: 1 1 280px;" href="index.php/tecnico-em-administracao/perfil-prof-do-egresso">
+    <span style="display: flex; align-items: center; gap: 14px;">
+      <span style="display: inline-block;">
+        <span style="display: block; font-family: Arial, sans-serif; font-size: 14px; font-weight: bold; color: #2e8b57; text-transform: uppercase;">Perfil Prof. do Egresso</span>
+        <span style="display: block; font-family: Arial, sans-serif; font-size: 14px; color: #000000; line-height: 1.3;">Atuação e competências profissionais.</span>
+      </span>
+    </span>
+    <span style="display: inline-block; color: #2e8b57; font-size: 16px; font-weight: bold; padding-left: 10px;">➜</span>
+  </a>
+
+  <!-- 4. Comissão de Elab. e Implem. do Curso - CEIC -->
+  <a style="display: flex; align-items: center; justify-content: space-between; width: 100%; min-width: 280px; max-width: 48%; padding: 14px 18px; background-color: #ffffff; border: 1px solid #e0e0e0; border-left: 5px solid #2E8B57; border-radius: 8px; box-shadow: 0 2px 5px rgba(0,0,0,0.04); text-decoration: none; box-sizing: border-box; flex: 1 1 280px;" href="https://drive.google.com/file/d/1cs7ykc_agyTa3hksV-N-8gUhZ6DAq_WZ/view?usp=sharing" target="_blank" rel="noopener noreferrer">
+    <span style="display: flex; align-items: center; gap: 14px;">
+      <span style="display: inline-block;">
+        <span style="display: block; font-family: Arial, sans-serif; font-size: 14px; font-weight: bold; color: #2e8b57; text-transform: uppercase;">Comissão CEIC</span>
+        <span style="display: block; font-family: Arial, sans-serif; font-size: 14px; color: #000000; line-height: 1.3;">Comissão de Elab. e Implem. do Curso.</span>
+      </span>
+    </span>
+    <span style="display: inline-block; color: #2e8b57; font-size: 16px; font-weight: bold; padding-left: 10px;">➜</span>
+  </a>
+
+  <!-- 5. Projeto Pedagógico -->
+  <a style="display: flex; align-items: center; justify-content: space-between; width: 100%; min-width: 280px; max-width: 48%; padding: 14px 18px; background-color: #ffffff; border: 1px solid #e0e0e0; border-left: 5px solid #2E8B57; border-radius: 8px; box-shadow: 0 2px 5px rgba(0,0,0,0.04); text-decoration: none; box-sizing: border-box; flex: 1 1 280px;" href="https://drive.google.com/drive/folders/1AltvGcQi7hNKx21DxpKaNgZ2c7_-Um3n?usp=sharing" target="_blank" rel="noopener noreferrer">
+    <span style="display: flex; align-items: center; gap: 14px;">
+      <span style="display: inline-block;">
+        <span style="display: block; font-family: Arial, sans-serif; font-size: 14px; font-weight: bold; color: #2e8b57; text-transform: uppercase;">Projeto Pedagógico</span>
+        <span style="display: block; font-family: Arial, sans-serif; font-size: 14px; color: #000000; line-height: 1.3;">Projeto Pedagógico do Curso (PPC).</span>
+      </span>
+    </span>
+    <span style="display: inline-block; color: #2e8b57; font-size: 16px; font-weight: bold; padding-left: 10px;">➜</span>
+  </a>
+
+  <!-- 6. Estágio Supervisionado -->
+  <a style="display: flex; align-items: center; justify-content: space-between; width: 100%; min-width: 280px; max-width: 48%; padding: 14px 18px; background-color: #ffffff; border: 1px solid #e0e0e0; border-left: 5px solid #2E8B57; border-radius: 8px; box-shadow: 0 2px 5px rgba(0,0,0,0.04); text-decoration: none; box-sizing: border-box; flex: 1 1 280px;" href="index.php/tecnico-em-administracao/estagio-supervisionado-jovem-aprendiz">
+    <span style="display: flex; align-items: center; gap: 14px;">
+      <span style="display: inline-block;">
+        <span style="display: block; font-family: Arial, sans-serif; font-size: 14px; font-weight: bold; color: #2e8b57; text-transform: uppercase;">Estágio Supervisionado</span>
+        <span style="display: block; font-family: Arial, sans-serif; font-size: 14px; color: #000000; line-height: 1.3;">Orientações de estágio e jovem aprendiz.</span>
+      </span>
+    </span>
+    <span style="display: inline-block; color: #2e8b57; font-size: 16px; font-weight: bold; padding-left: 10px;">➜</span>
+  </a>
+
+  <!-- 7. Projeto Integrador -->
+  <a style="display: flex; align-items: center; justify-content: space-between; width: 100%; min-width: 280px; max-width: 48%; padding: 14px 18px; background-color: #ffffff; border: 1px solid #e0e0e0; border-left: 5px solid #2E8B57; border-radius: 8px; box-shadow: 0 2px 5px rgba(0,0,0,0.04); text-decoration: none; box-sizing: border-box; flex: 1 1 280px;" href="index.php/tecnico-em-administracao/projeto-integrador">
+    <span style="display: flex; align-items: center; gap: 14px;">
+      <span style="display: inline-block;">
+        <span style="display: block; font-family: Arial, sans-serif; font-size: 14px; font-weight: bold; color: #2e8b57; text-transform: uppercase;">Projeto Integrador</span>
+        <span style="display: block; font-family: Arial, sans-serif; font-size: 14px; color: #000000; line-height: 1.3;">Diretrizes e documentos do projeto.</span>
+      </span>
+    </span>
+    <span style="display: inline-block; color: #2e8b57; font-size: 16px; font-weight: bold; padding-left: 10px;">➜</span>
+  </a>
+
+  <!-- 8. Calendário Escolar -->
+  <a style="display: flex; align-items: center; justify-content: space-between; width: 100%; min-width: 280px; max-width: 48%; padding: 14px 18px; background-color: #ffffff; border: 1px solid #e0e0e0; border-left: 5px solid #2E8B57; border-radius: 8px; box-shadow: 0 2px 5px rgba(0,0,0,0.04); text-decoration: none; box-sizing: border-box; flex: 1 1 280px;" href="https://drive.google.com/drive/folders/1uyTTRbP-4_WG8lXRMf8Xssr68vUzbkrc?usp=sharing" target="_blank" rel="noopener noreferrer">
+    <span style="display: flex; align-items: center; gap: 14px;">
+      <span style="display: inline-block;">
+        <span style="display: block; font-family: Arial, sans-serif; font-size: 14px; font-weight: bold; color: #2e8b57; text-transform: uppercase;">Calendário Escolar</span>
+        <span style="display: block; font-family: Arial, sans-serif; font-size: 14px; color: #000000; line-height: 1.3;">Datas letivas, prazos e eventos.</span>
+      </span>
+    </span>
+    <span style="display: inline-block; color: #2e8b57; font-size: 16px; font-weight: bold; padding-left: 10px;">➜</span>
+  </a>
+
+  <!-- 9. Horários por Turma / Sala -->
+  <a style="display: flex; align-items: center; justify-content: space-between; width: 100%; min-width: 280px; max-width: 48%; padding: 14px 18px; background-color: #ffffff; border: 1px solid #e0e0e0; border-left: 5px solid #2E8B57; border-radius: 8px; box-shadow: 0 2px 5px rgba(0,0,0,0.04); text-decoration: none; box-sizing: border-box; flex: 1 1 280px;" href="https://drive.google.com/drive/folders/1oC_CAQFyT2b2ZmJz-6bJgCcfgnffmKZM?usp=sharing" target="_blank" rel="noopener noreferrer">
+    <span style="display: flex; align-items: center; gap: 14px;">
+      <span style="display: inline-block;">
+        <span style="display: block; font-family: Arial, sans-serif; font-size: 14px; font-weight: bold; color: #2e8b57; text-transform: uppercase;">Horários por Turma / Sala</span>
+        <span style="display: block; font-family: Arial, sans-serif; font-size: 14px; color: #000000; line-height: 1.3;">Grade de horários das aulas.</span>
+      </span>
+    </span>
+    <span style="display: inline-block; color: #2e8b57; font-size: 16px; font-weight: bold; padding-left: 10px;">➜</span>
+  </a>
+
+  <!-- 10. Atendimento ao Aluno -->
+  <a style="display: flex; align-items: center; justify-content: space-between; width: 100%; min-width: 280px; max-width: 48%; padding: 14px 18px; background-color: #ffffff; border: 1px solid #e0e0e0; border-left: 5px solid #2E8B57; border-radius: 8px; box-shadow: 0 2px 5px rgba(0,0,0,0.04); text-decoration: none; box-sizing: border-box; flex: 1 1 280px;" href="mailto:elinezioli@ifsp.edu.br" target="_blank" rel="noopener noreferrer">
+    <span style="display: flex; align-items: center; gap: 14px;">
+      <span style="display: inline-block;">
+        <span style="display: block; font-family: Arial, sans-serif; font-size: 14px; font-weight: bold; color: #2e8b57; text-transform: uppercase;">Atendimento ao Aluno</span>
+        <span style="display: block; font-family: Arial, sans-serif; font-size: 14px; color: #000000; line-height: 1.3;">Contato direto com a coordenação.</span>
+      </span>
+    </span>
+    <span style="display: inline-block; color: #2e8b57; font-size: 16px; font-weight: bold; padding-left: 10px;">➜</span>
+  </a>
+
+</div>
