@@ -1,360 +1,190 @@
-<p style="text-align: center;">
-  <span style="font-family: arial, helvetica, sans-serif; font-size: 12pt;">
-    <strong> </strong>
-  </span>
-</p>
+<div style="display: flex; flex-wrap: wrap; gap: 14px; justify-content: space-between; width: 100%; box-sizing: border-box; background-color: transparent; padding: 10px; font-family: Arial, sans-serif; font-size: 14px;">
 
-<p style="list-style: none; vertical-align: baseline; margin: 0px 0px 10px; padding: 0px; font-size: 14px; line-height: 1.75em; color: #000000; font-family: open_sansregular, 'Open Sans', Arial, Helvetica, sans-serif; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; text-indent: 0px; text-transform: none; word-spacing: 0px; -webkit-text-stroke-width: 0px; white-space: normal; background-color: #ffffff; text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial; text-align: center;">
-  <span style="font-family: arial, helvetica, sans-serif; font-size: 14pt;">
-    <strong style="list-style: none; vertical-align: baseline; margin: 0px; padding: 0px; font-weight: bold;">PRINCIPAIS CONTATOS E MÍDIAS SOCIAIS DO CAMPUS:</strong>
-  </span>
-</p>
+  <!-- Card de Redes Sociais - IFSP Boituva -->
+  <div style="display: flex; flex-direction: column; gap: 12px; width: 100%; padding: 16px 18px; background-color: #f5f5f5; border: 1px solid #e0e0e0; border-left: 5px solid #000000; border-radius: 8px; box-shadow: 0 2px 5px rgba(0,0,0,0.04); box-sizing: border-box;">
+    <div>
+      <span style="display: block; font-family: Arial, sans-serif; font-size: 15px; font-weight: bold; color: #000000; text-transform: uppercase;">Redes Sociais Oficiais</span>
+      <span style="display: block; font-family: Arial, sans-serif; font-size: 13px; color: #555555; margin-top: 2px;">Acompanhe as novidades e eventos do câmpus</span>
+    </div>
+    <div style="display: flex; flex-wrap: wrap; gap: 10px; margin-top: 4px;">
+      <!-- Instagram -->
+      <a style="display: inline-flex; align-items: center; gap: 8px; padding: 8px 14px; background-color: #ffffff; border: 1px solid #e0e0e0; border-radius: 6px; text-decoration: none; box-shadow: 0 1px 3px rgba(0,0,0,0.04);" href="https://www.instagram.com/ifspboituva.oficial" target="_blank" rel="noopener noreferrer">
+        <img style="width: 20px; height: 20px; display: block; object-fit: contain;" src="https://upload.wikimedia.org/wikipedia/commons/a/a5/Instagram_icon.png" alt="Instagram" />
+        <span style="font-family: Arial, sans-serif; font-size: 13px; font-weight: bold; color: #000000;">Instagram</span>
+      </a>
+      <!-- Facebook -->
+      <a style="display: inline-flex; align-items: center; gap: 8px; padding: 8px 14px; background-color: #ffffff; border: 1px solid #e0e0e0; border-radius: 6px; text-decoration: none; box-shadow: 0 1px 3px rgba(0,0,0,0.04);" href="https://pt-br.facebook.com/IfspBoituva/" target="_blank" rel="noopener noreferrer">
+        <img style="width: 20px; height: 20px; display: block; object-fit: contain;" src="https://upload.wikimedia.org/wikipedia/commons/0/05/Facebook_Logo_%282019%29.png" alt="Facebook" />
+        <span style="font-family: Arial, sans-serif; font-size: 13px; font-weight: bold; color: #000000;">Facebook</span>
+      </a>
+      <!-- YouTube -->
+      <a style="display: inline-flex; align-items: center; gap: 8px; padding: 8px 14px; background-color: #ffffff; border: 1px solid #e0e0e0; border-radius: 6px; text-decoration: none; box-shadow: 0 1px 3px rgba(0,0,0,0.04);" href="https://www.youtube.com/c/IFSPCampusBoituva" target="_blank" rel="noopener noreferrer">
+        <img style="width: 20px; height: 20px; display: block; object-fit: contain;" src="https://upload.wikimedia.org/wikipedia/commons/0/09/YouTube_full-color_icon_%282017%29.svg" alt="YouTube" />
+        <span style="font-family: Arial, sans-serif; font-size: 13px; font-weight: bold; color: #000000;">YouTube</span>
+      </a>
+    </div>
+  </div>
 
-<p style="list-style: none; vertical-align: baseline; margin: 0px 0px 10px; padding: 0px; font-size: 14px; line-height: 1.75em; color: #000000; font-family: open_sansregular, 'Open Sans', Arial, Helvetica, sans-serif; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; text-indent: 0px; text-transform: none; word-spacing: 0px; -webkit-text-stroke-width: 0px; white-space: normal; background-color: #ffffff; text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial; text-align: center;">
-  <span style="font-family: arial, helvetica, sans-serif; font-size: 12pt;"> </span>
-</p>
+  <!-- Card de Contatos Gerais e Endereço -->
+  <div style="display: flex; flex-direction: column; gap: 8px; width: 100%; padding: 16px 18px; background-color: #f5f5f5; border: 1px solid #e0e0e0; border-left: 5px solid #000000; border-radius: 8px; box-shadow: 0 2px 5px rgba(0,0,0,0.04); box-sizing: border-box;">
+    <span style="font-family: Arial, sans-serif; font-size: 15px; font-weight: bold; color: #000000; text-transform: uppercase;">Informações Gerais</span>
+    <span style="font-family: Arial, sans-serif; font-size: 14px; color: #000000; line-height: 1.4;"><strong>ENDEREÇO:</strong> Av. Zélia de Lima Rosa, 100 - Recanto das Primaveras I - Boituva/SP CEP: 18.552-252</span>
+    <span style="font-family: Arial, sans-serif; font-size: 14px; color: #000000; line-height: 1.4;"><strong>TELEFONE:</strong> (15) 3414-6900</span>
+    <span style="font-family: Arial, sans-serif; font-size: 14px; color: #000000; line-height: 1.4;"><strong>E-MAIL:</strong> <a style="color: #000000; font-weight: bold; text-decoration: underline;" href="mailto:boituva@ifsp.edu.br" target="_blank" rel="noopener noreferrer">boituva@ifsp.edu.br</a></span>
+  </div>
 
-<p style="list-style: none; vertical-align: baseline; margin: 0px 0px 10px; padding: 0px; font-size: 14px; line-height: 1.75em; color: #000000; font-family: open_sansregular, 'Open Sans', Arial, Helvetica, sans-serif; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; text-indent: 0px; text-transform: none; word-spacing: 0px; -webkit-text-stroke-width: 0px; white-space: normal; background-color: #ffffff; text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial; text-align: left;">
-  <span style="font-family: arial, helvetica, sans-serif; font-size: 12pt;">
-    <strong>ENDEREÇO: </strong> Av. Zélia de Lima Rosa, 100 - Recanto das Primaveras I - Boituva/SP CEP: 18.552-252
-  </span>
-</p>
-
-<p style="list-style: none; vertical-align: baseline; margin: 0px 0px 10px; padding: 0px; font-size: 14px; line-height: 1.75em; color: #000000; font-family: open_sansregular, 'Open Sans', Arial, Helvetica, sans-serif; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; text-indent: 0px; text-transform: none; word-spacing: 0px; -webkit-text-stroke-width: 0px; white-space: normal; background-color: #ffffff; text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial; text-align: left;">
-  <span style="font-family: arial, helvetica, sans-serif; font-size: 12pt;">
-    <strong>TELEFONE:</strong> (15) 3414-6900
-  </span>
-</p>
-
-<p style="list-style: none; vertical-align: baseline; margin: 0px 0px 10px; padding: 0px; font-size: 14px; line-height: 1.75em; color: #000000; font-family: open_sansregular, 'Open Sans', Arial, Helvetica, sans-serif; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; text-indent: 0px; text-transform: none; word-spacing: 0px; -webkit-text-stroke-width: 0px; white-space: normal; background-color: #ffffff; text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial; text-align: left;">
-  <span style="font-family: arial, helvetica, sans-serif; font-size: 12pt;">
-    <strong>E-MAIL:</strong> 
-    <span style="list-style: none; vertical-align: baseline; margin: 0px; padding: 0px;">
-      <span id="cloak8e212589fccc5bdae4fbd9e73db777e4" style="list-style: none; vertical-align: baseline; margin: 0px; padding: 0px;">
-        <a style="list-style: none; vertical-align: baseline; margin: 0px; padding: 0px; color: #0088cc; text-decoration: none; outline: none medium;" href="mailto:boituva@ifsp.edu.br" target="_blank" rel="noopener noreferrer">boituva@ifsp.edu.br</a>
+  <!-- Botão 1: Horário de Atendimento -->
+  <a style="display: flex; align-items: center; justify-content: space-between; width: 100%; padding: 14px 18px; background-color: #f5f5f5; border: 1px solid #e0e0e0; border-left: 5px solid #000000; border-radius: 8px; box-shadow: 0 2px 5px rgba(0,0,0,0.04); text-decoration: none; box-sizing: border-box;" href="index.php/horario-de-atendimento">
+    <span style="display: flex; align-items: center; gap: 14px;">
+      <span style="display: inline-block;">
+        <span style="display: block; font-family: Arial, sans-serif; font-size: 14px; font-weight: bold; color: #000000; text-transform: uppercase;">Horário dos Setores</span>
+        <span style="display: block; font-family: Arial, sans-serif; font-size: 14px; color: #000000; line-height: 1.3;">Confira aqui os horários de atendimento presenciais e remotos.</span>
       </span>
     </span>
-  </span>
-</p>
+    <span style="display: inline-block; color: #000000; font-size: 16px; font-weight: bold; padding-left: 10px;">➜</span>
+  </a>
 
-<p style="list-style: none; vertical-align: baseline; margin: 0px 0px 10px; padding: 0px; font-size: 14px; line-height: 1.75em; color: #000000; font-family: open_sansregular, 'Open Sans', Arial, Helvetica, sans-serif; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; text-indent: 0px; text-transform: none; word-spacing: 0px; -webkit-text-stroke-width: 0px; white-space: normal; background-color: #ffffff; text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial; text-align: center;"> </p>
+  <!-- CAP -->
+  <div style="display: flex; align-items: center; width: 100%; min-width: 280px; max-width: 48%; padding: 14px 18px; background-color: #f5f5f5; border: 1px solid #e0e0e0; border-left: 5px solid #000000; border-radius: 8px; box-shadow: 0 2px 5px rgba(0,0,0,0.04); box-sizing: border-box; flex: 1 1 280px;">
+    <span style="display: block;">
+      <span style="display: block; font-family: Arial, sans-serif; font-size: 14px; font-weight: bold; color: #000000; text-transform: uppercase;">Coord. de Almoxarifado e Patrimônio - CAP</span>
+      <span style="display: block; font-family: Arial, sans-serif; font-size: 13px; color: #000000; line-height: 1.3; margin-top: 4px;"><strong>Ramal:</strong> 6909 | <strong>E-mail:</strong> cap.btv@ifsp.edu.br</span>
+    </span>
+  </div>
 
-<p style="list-style: none; vertical-align: baseline; margin: 0px 0px 10px; padding: 0px; font-size: 14px; line-height: 1.75em; color: #000000; font-family: open_sansregular, 'Open Sans', Arial, Helvetica, sans-serif; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; text-indent: 0px; text-transform: none; word-spacing: 0px; -webkit-text-stroke-width: 0px; white-space: normal; background-color: #ffffff; text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial; text-align: center;"> </p>
+  <!-- CDI  -->
+  <div style="display: flex; align-items: center; width: 100%; min-width: 280px; max-width: 48%; padding: 14px 18px; background-color: #f5f5f5; border: 1px solid #e0e0e0; border-left: 5px solid #000000; border-radius: 8px; box-shadow: 0 2px 5px rgba(0,0,0,0.04); box-sizing: border-box; flex: 1 1 280px;">
+    <span style="display: block;">
+      <span style="display: block; font-family: Arial, sans-serif; font-size: 14px; font-weight: bold; color: #000000; text-transform: uppercase;">Coord. de Apoio à Direção - CDI</span>
+      <span style="display: block; font-family: Arial, sans-serif; font-size: 13px; color: #000000; line-height: 1.3; margin-top: 4px;"><strong>Ramal:</strong> 6919 | <strong>E-mail:</strong> cdi.btv@ifsp.edu.br</span>
+    </span>
+  </div>
 
-<table style="width: 50%; border-color: #ffffff; margin-left: auto; margin-right: auto;" border="0" cellspacing="0" cellpadding="0">
-  <tbody>
-    <tr style="height: 83px;">
-      <td style="border-color: #ffffff; height: 83px; text-align: center;">
-        <a title="Facebook" href="https://pt-br.facebook.com/IfspBoituva/" target="_blank" rel="noopener noreferrer">
-          <img src="images/icones/v1/facebook.png" alt="Facebook" width="80" height="80" />
-        </a>
-      </td>
-      <td style="border-color: #ffffff; height: 83px; text-align: center;"> </td>
-      <td style="border-color: #ffffff; height: 83px; text-align: center;">
-        <a title="YouTube" href="https://www.youtube.com/c/IFSPCampusBoituva" target="_blank" rel="noopener noreferrer">
-          <img src="images/icones/v1/youtube.png" alt="YouTube" width="80" height="80" />
-        </a>
-      </td>
-      <td style="border-color: #ffffff; height: 83px; text-align: center;"> </td>
-      <td style="border-color: #ffffff; height: 83px; text-align: center;">
-        <a title="Instagram" href="https://www.instagram.com/ifspboituva.oficial/" target="_blank" rel="noopener noreferrer">
-          <img src="images/icones/v1/instagram.png" alt="Instagram" width="80" height="80" />
-        </a>
-      </td>
-    </tr>
-  </tbody>
-</table>
+  <!-- CAE -->
+  <div style="display: flex; align-items: center; width: 100%; min-width: 280px; max-width: 48%; padding: 14px 18px; background-color: #f5f5f5; border: 1px solid #e0e0e0; border-left: 5px solid #000000; border-radius: 8px; box-shadow: 0 2px 5px rgba(0,0,0,0.04); box-sizing: border-box; flex: 1 1 280px;">
+    <span style="display: block;">
+      <span style="display: block; font-family: Arial, sans-serif; font-size: 14px; font-weight: bold; color: #000000; text-transform: uppercase;">Coord. de Apoio ao Ensino - CAE</span>
+      <span style="display: block; font-family: Arial, sans-serif; font-size: 13px; color: #000000; line-height: 1.3; margin-top: 4px;"><strong>Ramal:</strong> 6903 | <strong>E-mail:</strong> cae.btv@ifsp.edu.br</span>
+    </span>
+    <a style="margin-left: auto; display: inline-flex; align-items: center; justify-content: center; width: 36px; height: 36px; min-width: 36px; background-color: #25d366; border-radius: 50%; text-decoration: none; box-shadow: 0 2px 4px rgba(0,0,0,0.15);" title="WhatsApp" href="https://wa.me/551534146903" target="_blank" rel="noopener noreferrer">
+      <img style="width: 20px; height: 20px; display: block;" src="https://upload.wikimedia.org/wikipedia/commons/6/6b/WhatsApp.svg" alt="WhatsApp" />
+    </a>
+  </div>
 
-<p style="list-style: none; vertical-align: baseline; margin: 0px 0px 10px; padding: 0px; font-size: 14px; line-height: 1.75em; color: #000000; font-family: open_sansregular, 'Open Sans', Arial, Helvetica, sans-serif; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; text-indent: 0px; text-transform: none; word-spacing: 0px; -webkit-text-stroke-width: 0px; white-space: normal; background-color: #ffffff; text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial; text-align: center;"> </p>
+  <!-- CBI -->
+  <div style="display: flex; align-items: center; width: 100%; min-width: 280px; max-width: 48%; padding: 14px 18px; background-color: #f5f5f5; border: 1px solid #e0e0e0; border-left: 5px solid #000000; border-radius: 8px; box-shadow: 0 2px 5px rgba(0,0,0,0.04); box-sizing: border-box; flex: 1 1 280px;">
+    <span style="display: block;">
+      <span style="display: block; font-family: Arial, sans-serif; font-size: 14px; font-weight: bold; color: #000000; text-transform: uppercase;">Coord. de Biblioteca - CBI</span>
+      <span style="display: block; font-family: Arial, sans-serif; font-size: 13px; color: #000000; line-height: 1.3; margin-top: 4px;"><strong>Ramal:</strong> 6906 | <strong>E-mail:</strong> cbi.btv@ifsp.edu.br</span>
+    </span>
+    <a style="margin-left: auto; display: inline-flex; align-items: center; justify-content: center; width: 36px; height: 36px; min-width: 36px; background-color: #25d366; border-radius: 50%; text-decoration: none; box-shadow: 0 2px 4px rgba(0,0,0,0.15);" title="WhatsApp" href="https://wa.me/551534146906" target="_blank" rel="noopener noreferrer">
+      <img style="width: 20px; height: 20px; display: block;" src="https://upload.wikimedia.org/wikipedia/commons/6/6b/WhatsApp.svg" alt="WhatsApp" />
+    </a>
+  </div>
 
-<p style="list-style: none; vertical-align: baseline; margin: 0px 0px 10px; padding: 0px; font-size: 14px; line-height: 1.75em; color: #000000; font-family: open_sansregular, 'Open Sans', Arial, Helvetica, sans-serif; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; text-indent: 0px; text-transform: none; word-spacing: 0px; -webkit-text-stroke-width: 0px; white-space: normal; background-color: #ffffff; text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial; text-align: center;"> </p>
+  <!-- CCF -->
+  <div style="display: flex; align-items: center; width: 100%; min-width: 280px; max-width: 48%; padding: 14px 18px; background-color: #f5f5f5; border: 1px solid #e0e0e0; border-left: 5px solid #000000; border-radius: 8px; box-shadow: 0 2px 5px rgba(0,0,0,0.04); box-sizing: border-box; flex: 1 1 280px;">
+    <span style="display: block;">
+      <span style="display: block; font-family: Arial, sans-serif; font-size: 14px; font-weight: bold; color: #000000; text-transform: uppercase;">Coord. de Contabilidade e Finanças - CCF</span>
+      <span style="display: block; font-family: Arial, sans-serif; font-size: 13px; color: #000000; line-height: 1.3; margin-top: 4px;"><strong>Ramal:</strong> 6910 | <strong>E-mail:</strong> ccf.btv@ifsp.edu.br</span>
+    </span>
+  </div>
 
-<p style="text-align: center;">
-  <span style="font-family: arial, helvetica, sans-serif; font-size: 12pt;">
-    <strong><span style="font-size: 14pt;">CONTATOS DOS SETORES</span><br /><br /></strong>
-    <strong>OBS:</strong> Caso queira entrar em contato por telefone, confirme <strong><a href="index.php/horario-de-atendimento">AQUI</a></strong> o horário dos setores, por conta dos horários remotos e presenciais.<strong><br /><br /></strong>
-  </span>
-</p>
+  <!-- CEX -->
+  <div style="display: flex; align-items: center; width: 100%; min-width: 280px; max-width: 48%; padding: 14px 18px; background-color: #f5f5f5; border: 1px solid #e0e0e0; border-left: 5px solid #000000; border-radius: 8px; box-shadow: 0 2px 5px rgba(0,0,0,0.04); box-sizing: border-box; flex: 1 1 280px;">
+    <span style="display: block;">
+      <span style="display: block; font-family: Arial, sans-serif; font-size: 14px; font-weight: bold; color: #000000; text-transform: uppercase;">Coord. de Extensão - CEX</span>
+      <span style="display: block; font-family: Arial, sans-serif; font-size: 13px; color: #000000; line-height: 1.3; margin-top: 4px;"><strong>Ramal:</strong> 6917 | <strong>E-mail:</strong> cex.btv@ifsp.edu.br</span>
+    </span>
+    <a style="margin-left: auto; display: inline-flex; align-items: center; justify-content: center; width: 36px; height: 36px; min-width: 36px; background-color: #25d366; border-radius: 50%; text-decoration: none; box-shadow: 0 2px 4px rgba(0,0,0,0.15);" title="WhatsApp" href="https://wa.me/551534146917" target="_blank" rel="noopener noreferrer">
+      <img style="width: 20px; height: 20px; display: block;" src="https://upload.wikimedia.org/wikipedia/commons/6/6b/WhatsApp.svg" alt="WhatsApp" />
+    </a>
+  </div>
 
-<table style="width: 100%;" border="1" cellspacing="0" cellpadding="5">
-  <tbody>
-    <tr style="height: 37px; background-color: #27701d;">
-      <td style="height: 37px; vertical-align: middle; width: 59.5674%; text-align: center;">
-        <span style="font-family: arial, helvetica, sans-serif; font-size: 14pt; color: #ffffff;"><strong>SETOR</strong></span>
-      </td>
-      <td style="height: 37px; vertical-align: middle; width: 16.4326%; text-align: center;">
-        <span style="font-family: arial, helvetica, sans-serif; font-size: 14pt; color: #ffffff;"><strong>RAMAL</strong></span>
-      </td>
-      <td style="height: 37px; vertical-align: middle; width: 15%; text-align: center;">
-        <span style="font-family: arial, helvetica, sans-serif; font-size: 14pt; color: #ffffff;"><strong>E-MAIL</strong></span>
-      </td>
-      <td style="height: 37px; vertical-align: middle; width: 13%; text-align: center;"> </td>
-    </tr>
+  <!-- CGP -->
+  <div style="display: flex; align-items: center; width: 100%; min-width: 280px; max-width: 48%; padding: 14px 18px; background-color: #f5f5f5; border: 1px solid #e0e0e0; border-left: 5px solid #000000; border-radius: 8px; box-shadow: 0 2px 5px rgba(0,0,0,0.04); box-sizing: border-box; flex: 1 1 280px;">
+    <span style="display: block;">
+      <span style="display: block; font-family: Arial, sans-serif; font-size: 14px; font-weight: bold; color: #000000; text-transform: uppercase;">Coord. de Gestão de Pessoas - CGP</span>
+      <span style="display: block; font-family: Arial, sans-serif; font-size: 13px; color: #000000; line-height: 1.3; margin-top: 4px;"><strong>Ramal:</strong> 6912 | <strong>E-mail:</strong> cgp.btv@ifsp.edu.br</span>
+    </span>
+  </div>
 
-    <tr style="height: 35px;">
-      <td style="height: 35px; vertical-align: middle; width: 59.5674%;">
-        <span style="font-family: arial, helvetica, sans-serif; font-size: 12pt;">Coord. de Almoxarifado e Patrimônio - CAP</span>
-      </td>
-      <td style="height: 35px; vertical-align: middle; width: 16.4326%; text-align: center;">
-        <span style="font-family: arial, helvetica, sans-serif; font-size: 12pt;">6909</span>
-      </td>
-      <td style="height: 35px; vertical-align: middle; width: 15%; text-align: center;">
-        <span style="font-family: arial, helvetica, sans-serif; font-size: 12pt;">cap.btv@ifsp.edu.br</span>
-      </td>
-      <td style="height: 35px; vertical-align: middle; width: 13%; text-align: center;">
-        <span style="font-family: arial, helvetica, sans-serif; font-size: 12pt;"> </span>
-      </td>
-    </tr>
+  <!-- CLT -->
+  <div style="display: flex; align-items: center; width: 100%; min-width: 280px; max-width: 48%; padding: 14px 18px; background-color: #f5f5f5; border: 1px solid #e0e0e0; border-left: 5px solid #000000; border-radius: 8px; box-shadow: 0 2px 5px rgba(0,0,0,0.04); box-sizing: border-box; flex: 1 1 280px;">
+    <span style="display: block;">
+      <span style="display: block; font-family: Arial, sans-serif; font-size: 14px; font-weight: bold; color: #000000; text-transform: uppercase;">Coord. de Licitações e Contratos - CLT</span>
+      <span style="display: block; font-family: Arial, sans-serif; font-size: 13px; color: #000000; line-height: 1.3; margin-top: 4px;"><strong>Ramal:</strong> 6910 | <strong>E-mail:</strong> clt.btv@ifsp.edu.br</span>
+    </span>
+    <a style="margin-left: auto; display: inline-flex; align-items: center; justify-content: center; width: 36px; height: 36px; min-width: 36px; background-color: #25d366; border-radius: 50%; text-decoration: none; box-shadow: 0 2px 4px rgba(0,0,0,0.15);" title="WhatsApp" href="https://wa.me/551534146910" target="_blank" rel="noopener noreferrer">
+      <img style="width: 20px; height: 20px; display: block;" src="https://upload.wikimedia.org/wikipedia/commons/6/6b/WhatsApp.svg" alt="WhatsApp" />
+    </a>
+  </div>
 
-    <tr style="height: 34px; background-color: #dfede4;">
-      <td style="height: 34px; vertical-align: middle; width: 59.5674%;">
-        <span style="font-family: arial, helvetica, sans-serif; font-size: 12pt;">Coord. de Apoio à Direção - CDI</span>
-      </td>
-      <td style="height: 34px; vertical-align: middle; width: 16.4326%; text-align: center;">
-        <span style="font-family: arial, helvetica, sans-serif; font-size: 12pt;">6919</span>
-      </td>
-      <td style="height: 34px; vertical-align: middle; width: 15%; text-align: center;">
-        <span style="font-family: arial, helvetica, sans-serif; font-size: 12pt;">cdi.btv@ifsp.edu.br</span>
-      </td>
-      <td style="height: 34px; vertical-align: middle; width: 13%; text-align: center;">
-        <span style="font-family: arial, helvetica, sans-serif; font-size: 12pt;"> </span>
-      </td>
-    </tr>
+  <!-- CPI  -->
+  <div style="display: flex; align-items: center; width: 100%; min-width: 280px; max-width: 48%; padding: 14px 18px; background-color: #f5f5f5; border: 1px solid #e0e0e0; border-left: 5px solid #000000; border-radius: 8px; box-shadow: 0 2px 5px rgba(0,0,0,0.04); box-sizing: border-box; flex: 1 1 280px;">
+    <span style="display: block;">
+      <span style="display: block; font-family: Arial, sans-serif; font-size: 14px; font-weight: bold; color: #000000; text-transform: uppercase;">Coord. de Pesquisa e Inovação - CPI</span>
+      <span style="display: block; font-family: Arial, sans-serif; font-size: 13px; color: #000000; line-height: 1.3; margin-top: 4px;"><strong>Ramal:</strong> 6918 | <strong>E-mail:</strong> cpi.btv@ifsp.edu.br</span>
+    </span>
+  </div>
 
-    <tr style="height: 20px;">
-      <td style="height: 20px; vertical-align: middle; width: 59.5674%;">
-        <span style="font-family: arial, helvetica, sans-serif; font-size: 12pt;">Coord. de Apoio ao Ensino - CAE</span>
-      </td>
-      <td style="height: 20px; vertical-align: middle; width: 16.4326%; text-align: center;">
-        <span style="font-family: arial, helvetica, sans-serif; font-size: 12pt;">6903</span>
-      </td>
-      <td style="height: 20px; vertical-align: middle; width: 15%; text-align: center;">
-        <span style="font-family: arial, helvetica, sans-serif; font-size: 12pt;">cae.btv@ifsp.edu.br</span>
-      </td>
-      <td style="height: 20px; vertical-align: middle; width: 13%; text-align: center;">
-        <span style="font-family: arial, helvetica, sans-serif; font-size: 12pt;">
-          <a title="Whatsapp" href="https://wa.me/551534146903" target="_blank" rel="noopener noreferrer">
-            <img style="display: block; margin-left: auto; margin-right: auto;" title="Whatsapp" src="images/icones/v1/32px-WhatsApp.png" alt="Whatsapp" width="32" height="33" />
-          </a>
-        </span>
-      </td>
-    </tr>
+  <!-- CRA -->
+  <div style="display: flex; align-items: center; width: 100%; min-width: 280px; max-width: 48%; padding: 14px 18px; background-color: #f5f5f5; border: 1px solid #e0e0e0; border-left: 5px solid #000000; border-radius: 8px; box-shadow: 0 2px 5px rgba(0,0,0,0.04); box-sizing: border-box; flex: 1 1 280px;">
+    <span style="display: block;">
+      <span style="display: block; font-family: Arial, sans-serif; font-size: 14px; font-weight: bold; color: #000000; text-transform: uppercase;">Coord. de Registros Acadêmicos - CRA</span>
+      <span style="display: block; font-family: Arial, sans-serif; font-size: 13px; color: #000000; line-height: 1.3; margin-top: 4px;"><strong>Ramais:</strong> 6900, 6901 | <strong>E-mail:</strong> cra.btv@ifsp.edu.br</span>
+    </span>
+    <a style="margin-left: auto; display: inline-flex; align-items: center; justify-content: center; width: 36px; height: 36px; min-width: 36px; background-color: #25d366; border-radius: 50%; text-decoration: none; box-shadow: 0 2px 4px rgba(0,0,0,0.15);" title="WhatsApp" href="https://wa.me/551534146900" target="_blank" rel="noopener noreferrer">
+      <img style="width: 20px; height: 20px; display: block;" src="https://upload.wikimedia.org/wikipedia/commons/6/6b/WhatsApp.svg" alt="WhatsApp" />
+    </a>
+  </div>
 
-    <tr style="height: 20px; background-color: #dfede4;">
-      <td style="height: 20px; vertical-align: middle; width: 59.5674%;">
-        <span style="font-family: arial, helvetica, sans-serif; font-size: 12pt;">Coord. de Biblioteca - CBI</span>
-      </td>
-      <td style="height: 20px; vertical-align: middle; width: 16.4326%; text-align: center;">
-        <span style="font-family: arial, helvetica, sans-serif; font-size: 12pt;">6906</span>
-      </td>
-      <td style="height: 20px; vertical-align: middle; width: 15%; text-align: center;">
-        <span style="font-family: arial, helvetica, sans-serif; font-size: 12pt;">cbi.btv@ifsp.edu.br</span>
-      </td>
-      <td style="height: 20px; vertical-align: middle; width: 13%; text-align: center;">
-        <span style="font-family: arial, helvetica, sans-serif; font-size: 12pt;">
-          <a title="Whatsapp" href="https://wa.me/551534146906" target="_blank" rel="noopener noreferrer">
-            <img style="display: block; margin-left: auto; margin-right: auto;" title="Whatsapp" src="images/icones/v1/32px-WhatsApp.png" alt="Whatsapp" width="32" height="33" />
-          </a>
-        </span>
-      </td>
-    </tr>
+  <!-- CTI -->
+  <div style="display: flex; align-items: center; width: 100%; min-width: 280px; max-width: 48%; padding: 14px 18px; background-color: #f5f5f5; border: 1px solid #e0e0e0; border-left: 5px solid #000000; border-radius: 8px; box-shadow: 0 2px 5px rgba(0,0,0,0.04); box-sizing: border-box; flex: 1 1 280px;">
+    <span style="display: block;">
+      <span style="display: block; font-family: Arial, sans-serif; font-size: 14px; font-weight: bold; color: #000000; text-transform: uppercase;">Coord. de Tecnologia da Informação - CTI</span>
+      <span style="display: block; font-family: Arial, sans-serif; font-size: 13px; color: #000000; line-height: 1.3; margin-top: 4px;"><strong>Ramal:</strong> 6915 | <strong>E-mail:</strong> cti.btv@ifsp.edu.br</span>
+    </span>
+  </div>
 
-    <tr style="height: 32px;">
-      <td style="height: 32px; vertical-align: middle; width: 59.5674%;">
-        <span style="font-family: arial, helvetica, sans-serif; font-size: 12pt;">Coord. de Contabilidade e Finanças - CCF</span>
-      </td>
-      <td style="height: 32px; vertical-align: middle; width: 16.4326%; text-align: center;">
-        <span style="font-family: arial, helvetica, sans-serif; font-size: 12pt;">6910</span>
-      </td>
-      <td style="height: 32px; vertical-align: middle; width: 15%; text-align: center;">
-        <span style="font-family: arial, helvetica, sans-serif; font-size: 12pt;">ccf.btv@ifsp.edu.br</span>
-      </td>
-      <td style="height: 32px; vertical-align: middle; width: 13%; text-align: center;">
-        <span style="font-family: arial, helvetica, sans-serif; font-size: 12pt;"> </span>
-      </td>
-    </tr>
+  <!-- CSP -->
+  <div style="display: flex; align-items: center; width: 100%; min-width: 280px; max-width: 48%; padding: 14px 18px; background-color: #f5f5f5; border: 1px solid #e0e0e0; border-left: 5px solid #000000; border-radius: 8px; box-shadow: 0 2px 5px rgba(0,0,0,0.04); box-sizing: border-box; flex: 1 1 280px;">
+    <span style="display: block;">
+      <span style="display: block; font-family: Arial, sans-serif; font-size: 14px; font-weight: bold; color: #000000; text-transform: uppercase;">Coord. Sociopedagógica - CSP</span>
+      <span style="display: block; font-family: Arial, sans-serif; font-size: 13px; color: #000000; line-height: 1.3; margin-top: 4px;"><strong>Ramais:</strong> 6904, 6905 | <strong>E-mail:</strong> csp.btv@ifsp.edu.br</span>
+    </span>
+  </div>
 
-    <tr style="height: 20px; background-color: #dfede4;">
-      <td style="height: 20px; vertical-align: middle; width: 59.5674%;">
-        <span style="font-family: arial, helvetica, sans-serif; font-size: 12pt;">Coord. de Extensão - CEX</span>
-      </td>
-      <td style="height: 20px; vertical-align: middle; width: 16.4326%; text-align: center;">
-        <span style="font-family: arial, helvetica, sans-serif; font-size: 12pt;">6917</span>
-      </td>
-      <td style="height: 20px; vertical-align: middle; width: 15%; text-align: center;">
-        <span style="font-family: arial, helvetica, sans-serif; font-size: 12pt;">cex.btv@ifsp.edu.br</span>
-      </td>
-      <td style="height: 20px; vertical-align: middle; width: 13%; text-align: center;">
-        <span style="font-family: arial, helvetica, sans-serif; font-size: 12pt;">
-          <a title="Whatsapp" href="https://wa.me/551534146917" target="_blank" rel="noopener noreferrer">
-            <img style="display: block; margin-left: auto; margin-right: auto;" title="Whatsapp" src="images/icones/v1/32px-WhatsApp.png" alt="Whatsapp" width="32" height="33" />
-          </a>
-        </span>
-      </td>
-    </tr>
+  <!-- DAA -->
+  <div style="display: flex; align-items: center; width: 100%; min-width: 280px; max-width: 48%; padding: 14px 18px; background-color: #f5f5f5; border: 1px solid #e0e0e0; border-left: 5px solid #000000; border-radius: 8px; box-shadow: 0 2px 5px rgba(0,0,0,0.04); box-sizing: border-box; flex: 1 1 280px;">
+    <span style="display: block;">
+      <span style="display: block; font-family: Arial, sans-serif; font-size: 14px; font-weight: bold; color: #000000; text-transform: uppercase;">Diretoria Adjunta Administrativa - DAA</span>
+      <span style="display: block; font-family: Arial, sans-serif; font-size: 13px; color: #000000; line-height: 1.3; margin-top: 4px;"><strong>Ramal:</strong> 6908 | <strong>E-mail:</strong> adm.btv@ifsp.edu.br</span>
+    </span>
+  </div>
 
-    <tr style="height: 32px;">
-      <td style="height: 32px; vertical-align: middle; width: 59.5674%;">
-        <span style="font-family: arial, helvetica, sans-serif; font-size: 12pt;">Coord. de Gestão de Pessoas - CGP</span>
-      </td>
-      <td style="height: 32px; vertical-align: middle; width: 16.4326%; text-align: center;">
-        <span style="font-family: arial, helvetica, sans-serif; font-size: 12pt;">6912</span>
-      </td>
-      <td style="height: 32px; vertical-align: middle; width: 15%; text-align: center;">
-        <span style="font-family: arial, helvetica, sans-serif; font-size: 12pt;">cgp.btv@ifsp.edu.br</span>
-      </td>
-      <td style="height: 32px; vertical-align: middle; width: 13%; text-align: center;">
-        <span style="font-family: arial, helvetica, sans-serif; font-size: 12pt;"> </span>
-      </td>
-    </tr>
+  <!-- DAE -->
+  <div style="display: flex; align-items: center; width: 100%; min-width: 280px; max-width: 48%; padding: 14px 18px; background-color: #f5f5f5; border: 1px solid #e0e0e0; border-left: 5px solid #000000; border-radius: 8px; box-shadow: 0 2px 5px rgba(0,0,0,0.04); box-sizing: border-box; flex: 1 1 280px;">
+    <span style="display: block;">
+      <span style="display: block; font-family: Arial, sans-serif; font-size: 14px; font-weight: bold; color: #000000; text-transform: uppercase;">Diretoria Adjunta Educacional - DAE</span>
+      <span style="display: block; font-family: Arial, sans-serif; font-size: 13px; color: #000000; line-height: 1.3; margin-top: 4px;"><strong>Ramal:</strong> 6907 | <strong>E-mail:</strong> dae.btv@ifsp.edu.br</span>
+    </span>
+  </div>
 
-    <tr style="height: 18px; background-color: #dfede4;">
-      <td style="height: 18px; vertical-align: middle; width: 59.5674%;">
-        <span style="font-family: arial, helvetica, sans-serif; font-size: 12pt;">Coord. de Licitações e Contratos - CLT</span>
-      </td>
-      <td style="height: 18px; vertical-align: middle; width: 16.4326%; text-align: center;">
-        <span style="font-family: arial, helvetica, sans-serif; font-size: 12pt;">6910</span>
-      </td>
-      <td style="height: 18px; vertical-align: middle; width: 15%; text-align: center;">
-        <span style="font-family: arial, helvetica, sans-serif; font-size: 12pt;">clt.btv@ifsp.edu.br</span>
-      </td>
-      <td style="height: 18px; vertical-align: middle; width: 13%; text-align: center;">
-        <span style="font-family: arial, helvetica, sans-serif; font-size: 12pt;">
-          <a title="Whatsapp" href="https://wa.me/551534146910" target="_blank" rel="noopener noreferrer">
-            <img style="display: block; margin-left: auto; margin-right: auto;" title="Whatsapp" src="images/icones/v1/32px-WhatsApp.png" alt="Whatsapp" width="32" height="33" />
-          </a>
-        </span>
-      </td>
-    </tr>
+  <!-- NAPNE -->
+  <div style="display: flex; align-items: center; width: 100%; min-width: 280px; max-width: 48%; padding: 14px 18px; background-color: #f5f5f5; border: 1px solid #e0e0e0; border-left: 5px solid #000000; border-radius: 8px; box-shadow: 0 2px 5px rgba(0,0,0,0.04); box-sizing: border-box; flex: 1 1 280px;">
+    <span style="display: block;">
+      <span style="display: block; font-family: Arial, sans-serif; font-size: 14px; font-weight: bold; color: #000000; text-transform: uppercase;">NAPNE</span>
+      <span style="display: block; font-family: Arial, sans-serif; font-size: 13px; color: #000000; line-height: 1.3; margin-top: 4px;">Núcleo de Apoio às Pessoas com Necessidades Educacionais Específicas<br /><strong>Ramal:</strong> 6918 | <strong>E-mail:</strong> napne.btv@ifsp.edu.br</span>
+    </span>
+  </div>
 
-    <tr style="height: 35px;">
-      <td style="height: 35px; vertical-align: middle; width: 59.5674%;">
-        <span style="font-family: arial, helvetica, sans-serif; font-size: 12pt;">Coord. de Pesquisa e Inovação - CPI</span>
-      </td>
-      <td style="height: 35px; vertical-align: middle; width: 16.4326%; text-align: center;">
-        <span style="font-family: arial, helvetica, sans-serif; font-size: 12pt;">6918</span>
-      </td>
-      <td style="height: 35px; vertical-align: middle; width: 15%; text-align: center;">
-        <span style="font-family: arial, helvetica, sans-serif; font-size: 12pt;">cpi.btv@ifsp.edu.br</span>
-      </td>
-      <td style="height: 35px; vertical-align: middle; width: 13%; text-align: center;">
-        <span style="font-family: arial, helvetica, sans-serif; font-size: 12pt;"> </span>
-      </td>
-    </tr>
+  <!-- NEADS -->
+  <div style="display: flex; align-items: center; width: 100%; min-width: 280px; max-width: 48%; padding: 14px 18px; background-color: #f5f5f5; border: 1px solid #e0e0e0; border-left: 5px solid #000000; border-radius: 8px; box-shadow: 0 2px 5px rgba(0,0,0,0.04); box-sizing: border-box; flex: 1 1 280px;">
+    <span style="display: block;">
+      <span style="display: block; font-family: Arial, sans-serif; font-size: 14px; font-weight: bold; color: #000000; text-transform: uppercase;">NEADS</span>
+      <span style="display: block; font-family: Arial, sans-serif; font-size: 13px; color: #000000; line-height: 1.3; margin-top: 4px;">Núcleo de Estudos Agrários e Desenvolvimento Rural Sustentável<br /><strong>Ramal:</strong> 6924</span>
+    </span>
+  </div>
 
-    <tr style="height: 18px; background-color: #dfede4;">
-      <td style="height: 18px; vertical-align: middle; width: 59.5674%;">
-        <span style="font-family: arial, helvetica, sans-serif; font-size: 12pt;">Coord. de Registros Acadêmicos - CRA</span>
-      </td>
-      <td style="height: 18px; vertical-align: middle; width: 16.4326%; text-align: center;">
-        <span style="font-family: arial, helvetica, sans-serif; font-size: 12pt;">6900, 6901</span>
-      </td>
-      <td style="height: 18px; vertical-align: middle; width: 15%; text-align: center;">
-        <span style="font-family: arial, helvetica, sans-serif; font-size: 12pt;">cra.btv@ifsp.edu.br</span>
-      </td>
-      <td style="height: 18px; vertical-align: middle; width: 13%; text-align: center;">
-        <span style="font-family: arial, helvetica, sans-serif; font-size: 12pt;">
-          <a title="Whatsapp" href="https://wa.me/551534146900" target="_blank" rel="noopener noreferrer">
-            <img style="display: block; margin-left: auto; margin-right: auto;" title="Whatsapp" src="images/icones/v1/32px-WhatsApp.png" alt="Whatsapp" width="32" height="33" />
-          </a>
-        </span>
-      </td>
-    </tr>
-
-    <tr style="height: 34px;">
-      <td style="height: 34px; vertical-align: middle; width: 59.5674%;">
-        <span style="font-family: arial, helvetica, sans-serif; font-size: 12pt;">Coord. de Tecnologia da Informação - CTI</span>
-      </td>
-      <td style="height: 34px; vertical-align: middle; width: 16.4326%; text-align: center;">
-        <span style="font-family: arial, helvetica, sans-serif; font-size: 12pt;">6915</span>
-      </td>
-      <td style="height: 34px; vertical-align: middle; width: 15%; text-align: center;">
-        <span style="font-family: arial, helvetica, sans-serif; font-size: 12pt;">cti.btv@ifsp.edu.br</span>
-      </td>
-      <td style="height: 34px; vertical-align: middle; width: 13%; text-align: center;">
-        <span style="font-family: arial, helvetica, sans-serif; font-size: 12pt;"> </span>
-      </td>
-    </tr>
-
-    <tr style="height: 35px; background-color: #dfede4;">
-      <td style="height: 35px; vertical-align: middle; width: 59.5674%;">
-        <span style="font-family: arial, helvetica, sans-serif; font-size: 12pt;">Coord. Sociopedagógica - CSP</span>
-      </td>
-      <td style="height: 35px; vertical-align: middle; width: 16.4326%; text-align: center;">
-        <span style="font-family: arial, helvetica, sans-serif; font-size: 12pt;">6904, 6905</span>
-      </td>
-      <td style="height: 35px; vertical-align: middle; width: 15%; text-align: center;">
-        <span style="font-family: arial, helvetica, sans-serif; font-size: 12pt;">csp.btv@ifsp.edu.br</span>
-      </td>
-      <td style="height: 35px; vertical-align: middle; width: 13%; text-align: center;">
-        <span style="font-family: arial, helvetica, sans-serif; font-size: 12pt;"> </span>
-      </td>
-    </tr>
-
-    <tr style="height: 36px;">
-      <td style="height: 36px; vertical-align: middle; width: 59.5674%;">
-        <span style="font-family: arial, helvetica, sans-serif; font-size: 12pt;">Diretoria Adjunta Administrativa - DAA</span>
-      </td>
-      <td style="height: 36px; vertical-align: middle; width: 16.4326%; text-align: center;">
-        <span style="font-family: arial, helvetica, sans-serif; font-size: 12pt;">6908</span>
-      </td>
-      <td style="height: 36px; vertical-align: middle; width: 15%; text-align: center;">
-        <span style="font-family: arial, helvetica, sans-serif; font-size: 12pt;">adm.btv@ifsp.edu.br</span>
-      </td>
-      <td style="height: 36px; vertical-align: middle; width: 13%; text-align: center;">
-        <span style="font-family: arial, helvetica, sans-serif; font-size: 12pt;"> </span>
-      </td>
-    </tr>
-
-    <tr style="height: 12px; background-color: #dfede4;">
-      <td style="height: 12px; vertical-align: middle; width: 59.5674%;">
-        <span style="font-family: arial, helvetica, sans-serif; font-size: 12pt;">Diretoria Adjunta Educacional - DAE</span>
-      </td>
-      <td style="height: 12px; vertical-align: middle; width: 16.4326%; text-align: center;">
-        <span style="font-family: arial, helvetica, sans-serif; font-size: 12pt;">6907</span>
-      </td>
-      <td style="height: 12px; vertical-align: middle; width: 15%; text-align: center;">
-        <span style="font-family: arial, helvetica, sans-serif; font-size: 12pt;">dae.btv@ifsp.edu.br</span>
-      </td>
-      <td style="height: 12px; vertical-align: middle; width: 13%; text-align: center;">
-        <span style="font-family: arial, helvetica, sans-serif; font-size: 12pt;">
-          <a title="Whatsapp" href="https://wa.me/551534146907" target="_blank" rel="noopener noreferrer">
-            <img style="display: block; margin-left: auto; margin-right: auto;" title="Whatsapp" src="images/icones/v1/32px-WhatsApp.png" alt="Whatsapp" width="32" height="33" />
-          </a>
-        </span>
-      </td>
-    </tr>
-
-    <tr style="height: 36px;">
-      <td style="height: 36px; vertical-align: middle; width: 59.5674%;">
-        <span style="font-family: arial, helvetica, sans-serif; font-size: 12pt;">Núcleo de Apoio às Pessoas com Necessidades Educacionais Específicas - NAPNE</span>
-      </td>
-      <td style="height: 36px; vertical-align: middle; width: 16.4326%; text-align: center;">
-        <span style="font-family: arial, helvetica, sans-serif; font-size: 12pt;">6918</span>
-      </td>
-      <td style="height: 36px; vertical-align: middle; width: 15%; text-align: center;">
-        <span style="font-family: arial, helvetica, sans-serif; font-size: 12pt;">napne.btv@ifsp.edu.br</span>
-      </td>
-      <td style="height: 36px; vertical-align: middle; width: 13%; text-align: center;">
-        <span style="font-family: arial, helvetica, sans-serif; font-size: 12pt;"> </span>
-      </td>
-    </tr>
-
-    <tr style="height: 35px; background-color: #dfede4;">
-      <td style="height: 35px; vertical-align: middle; width: 59.5674%;">
-        <span style="font-family: arial, helvetica, sans-serif; font-size: 12pt;">Núcleo de Estudos Agrários e Desenvolvimento Rural Sustentável - NEADS</span>
-      </td>
-      <td style="height: 35px; vertical-align: middle; width: 16.4326%; text-align: center;">
-        <span style="font-family: arial, helvetica, sans-serif; font-size: 12pt;">6924</span>
-      </td>
-      <td style="height: 35px; vertical-align: middle; width: 15%; text-align: center;">
-        <span style="font-family: arial, helvetica, sans-serif; font-size: 12pt;"> </span>
-      </td>
-      <td style="height: 35px; vertical-align: middle; width: 13%; text-align: center;">
-        <span style="font-family: arial, helvetica, sans-serif; font-size: 12pt;"> </span>
-      </td>
-    </tr>
-  </tbody>
-</table>
-
-<p style="text-align: left;"><strong> </strong></p>
+</div>
