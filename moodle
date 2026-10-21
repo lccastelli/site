@@ -20,6 +20,10 @@
         <span style="font-weight: bold; font-size: 14px;">EaD - Licenciatura e EPT</span>
         <span style="color: #ff8c00; font-size: 14px; font-weight: bold; margin-left: 8px;">➜</span>
       </a>
+      <a style="display: flex; align-items: center; justify-content: space-between; padding: 10px 14px; background-color: #fafafa; border: 1px solid #eeeeee; border-radius: 6px; text-decoration: none; color: #000000;" href="https://moodle.ifsp.edu.br/" target="_blank" rel="noopener noreferrer">
+        <span style="font-weight: bold; font-size: 14px;">EaD - Pós em Gestão Escolar</span>
+        <span style="color: #ff8c00; font-size: 14px; font-weight: bold; margin-left: 8px;">➜</span>
+      </a>
     </div>
 
   </div>
