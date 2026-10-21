@@ -1,2 +1,198 @@
-<p><span style="font-family: arial, helvetica, sans-serif; font-size: 12pt;">Clique nos setores administrativos abaixo para visualizar seus horários de atendimento:</span></p>
-<p><span style="font-family: arial, helvetica, sans-serif; font-size: 12pt;">► <a href="https://docs.google.com/spreadsheets/d/16Yy67O-9qXMyhWp6pbuxA4ymHJ0Nhvbc/edit?usp=sharing&amp;ouid=112856488425781925239&amp;rtpof=true&amp;sd=true" target="_blank" rel="noopener noreferrer">Coordenadoria de Apoio ao Ensino (CAE)<br /></a>► <a href="https://docs.google.com/spreadsheets/d/1NdctC2X3Rv84f-jme0tMtEuT87kauhFi/edit?usp=sharing&amp;ouid=112856488425781925239&amp;rtpof=true&amp;sd=true" target="_blank" rel="noopener noreferrer">Coordenadoria de Manutenção, Almoxarifado e Patrimônio (CAP)<br /></a>► <a href="https://docs.google.com/spreadsheets/d/1EAZopsO7NyAhxleX4W37PVMHbOuaaXtW/edit?usp=sharing&amp;ouid=112856488425781925239&amp;rtpof=true&amp;sd=true" target="_blank" rel="noopener noreferrer">Coordenadoria de Biblioteca (CBI)<br /></a>► <a href="https://docs.google.com/spreadsheets/d/1U-cpLJ0MUoxOFEjKYYMLL75T4RUORh9Q/edit?usp=sharing&amp;ouid=112856488425781925239&amp;rtpof=true&amp;sd=true" target="_blank" rel="noopener noreferrer">Coordenadoria de Contabilidade e Finanças (CCF)<br /></a>► <a href="https://docs.google.com/spreadsheets/d/1zx0tj5lsUK77laL3sC4-rrZZTIoca5yN/edit?usp=sharing&amp;ouid=112856488425781925239&amp;rtpof=true&amp;sd=true" target="_blank" rel="noopener noreferrer">Coordenadoria de Apoio à Direção (CDI)<br /></a>► <a href="https://docs.google.com/spreadsheets/d/1mU0tCTw_1zRk5UUTelfIaIb14dK9AW8z/edit?usp=sharing&amp;ouid=112856488425781925239&amp;rtpof=true&amp;sd=true" target="_blank" rel="noopener noreferrer">Coordenadoria de Extensão (CEX)<br /></a>► <a href="https://docs.google.com/spreadsheets/d/1umCqlLTjxMDL98kxj-tQy91Nxzh2b4_f/edit?usp=sharing&amp;ouid=112856488425781925239&amp;rtpof=true&amp;sd=true" target="_blank" rel="noopener noreferrer">Coordenadoria de Gestão de Pessoas (CGP)<br /></a>► <a href="https://docs.google.com/spreadsheets/d/1wvbUx4nZX3JKSlKarO-l9FH9F1a760q0/edit?usp=sharing&amp;ouid=112856488425781925239&amp;rtpof=true&amp;sd=true" target="_blank" rel="noopener noreferrer">Coordenadoria de Licitações e Contratos (CLT)<br /></a>► <a href="https://docs.google.com/spreadsheets/d/1CDHPO5AmEyX-BQ9SQQE0sfl8znehgRCK/edit?usp=sharing&amp;ouid=112856488425781925239&amp;rtpof=true&amp;sd=true" target="_blank" rel="noopener noreferrer">Coordenadoria de Registros Acadêmicos (CRA)<br /></a>► <a href="https://docs.google.com/spreadsheets/d/1bjn5NTs5D6G0mkNxELVqRGYuUenXPJ1P/edit?usp=sharing&amp;ouid=112856488425781925239&amp;rtpof=true&amp;sd=true" target="_blank" rel="noopener noreferrer">Coordenadoria do Setor Sociopedagógico (CSP)<br /></a>► <a href="https://docs.google.com/spreadsheets/d/1PBoi1uBuE70esAve_oq_QDHaMU68IchV/edit?usp=sharing&amp;ouid=112856488425781925239&amp;rtpof=true&amp;sd=true" target="_blank" rel="noopener noreferrer">Coordenadoria de Tecnologia da Informação (CTI)<br /></a>► <a href="https://docs.google.com/spreadsheets/d/1TcBMBRjPCbqqC_iENFmA2wOMGFUhvujc/edit?usp=sharing&amp;ouid=112856488425781925239&amp;rtpof=true&amp;sd=true" target="_blank" rel="noopener noreferrer">Diretoria Adjunta de Administração (DAA)<br /></a>► <a href="https://docs.google.com/spreadsheets/d/1kcK3d7TaqAILpDH004t_8g3PcgAKT4Vw/edit?usp=sharing&amp;ouid=112856488425781925239&amp;rtpof=true&amp;sd=true" target="_blank" rel="noopener noreferrer">Núcleo de Apoio às Pessoas com Necessidades Especiais (NAPNE)</a></span></p>
+<div style="display: flex; flex-wrap: wrap; gap: 14px; justify-content: space-between; width: 100%; box-sizing: border-box; background-color: transparent; padding: 10px; font-family: Arial, sans-serif; font-size: 14px;">
+
+  <!-- Cabeçalho Informativo -->
+  <div style="display: flex; align-items: center; width: 100%; padding: 14px 18px; background-color: #f5f5f5; border: 1px solid #e0e0e0; border-left: 5px solid #757575; border-radius: 8px; box-shadow: 0 2px 5px rgba(0,0,0,0.04); box-sizing: border-box;">
+      <span style="display: flex; align-items: center; gap: 14px;">
+          <span style="display: inline-block; width: 40px; height: 40px; line-height: 40px; text-align: center; background-color: #e0e0e0; border-radius: 50%; color: #616161; flex-shrink: 0;">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="vertical-align: middle;"><circle cx="12" cy="12" r="10"></circle><polyline points="12 6 12 12 16 14"></polyline></svg>
+          </span>
+          <span style="display: inline-block;">
+              <span style="display: block; font-family: Arial, sans-serif; font-size: 14px; font-weight: bold; color: #616161; text-transform: uppercase;">Horários de Atendimento</span>
+              <span style="display: block; font-family: Arial, sans-serif; font-size: 14px; color: #000000; line-height: 1.3;">Clique nos setores administrativos abaixo para visualizar seus horários:</span>
+          </span>
+      </span>
+  </div>
+
+  <!-- 1. CAE -->
+  <a href="https://docs.google.com/spreadsheets/d/16Yy67O-9qXMyhWp6pbuxA4ymHJ0Nhvbc/edit?usp=sharing&amp;ouid=112856488425781925239&amp;rtpof=true&amp;sd=true" target="_blank" rel="noopener noreferrer" style="display: flex; align-items: center; justify-content: space-between; width: 100%; min-width: 280px; max-width: 48%; padding: 14px 18px; background-color: #ffffff; border: 1px solid #e0e0e0; border-left: 5px solid #2E8B57; border-radius: 8px; box-shadow: 0 2px 5px rgba(0,0,0,0.04); text-decoration: none; box-sizing: border-box; flex: 1 1 280px;">
+      <span style="display: flex; align-items: center; gap: 14px;">
+          <span style="display: inline-block; width: 40px; height: 40px; line-height: 40px; text-align: center; background-color: #e8f5e9; border-radius: 50%; color: #2E8B57; flex-shrink: 0;">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="vertical-align: middle;"><rect x="3" y="4" width="18" height="18" rx="2" ry="2"></rect><line x1="16" y1="2" x2="16" y2="6"></line><line x1="8" y1="2" x2="8" y2="6"></line><line x1="3" y1="10" x2="21" y2="10"></line></svg>
+          </span>
+          <span style="display: inline-block;">
+              <span style="display: block; font-family: Arial, sans-serif; font-size: 14px; font-weight: bold; color: #2E8B57; text-transform: uppercase;">CAE</span>
+              <span style="display: block; font-family: Arial, sans-serif; font-size: 14px; color: #000000; line-height: 1.3;">Coordenadoria de Apoio ao Ensino</span>
+          </span>
+      </span>
+      <span style="display: inline-block; color: #2E8B57; font-size: 16px; font-weight: bold; padding-left: 10px;">&#10140;</span>
+  </a>
+
+  <!-- 2. CAP -->
+  <a href="https://docs.google.com/spreadsheets/d/1NdctC2X3Rv84f-jme0tMtEuT87kauhFi/edit?usp=sharing&amp;ouid=112856488425781925239&amp;rtpof=true&amp;sd=true" target="_blank" rel="noopener noreferrer" style="display: flex; align-items: center; justify-content: space-between; width: 100%; min-width: 280px; max-width: 48%; padding: 14px 18px; background-color: #ffffff; border: 1px solid #e0e0e0; border-left: 5px solid #2E8B57; border-radius: 8px; box-shadow: 0 2px 5px rgba(0,0,0,0.04); text-decoration: none; box-sizing: border-box; flex: 1 1 280px;">
+      <span style="display: flex; align-items: center; gap: 14px;">
+          <span style="display: inline-block; width: 40px; height: 40px; line-height: 40px; text-align: center; background-color: #e8f5e9; border-radius: 50%; color: #2E8B57; flex-shrink: 0;">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="vertical-align: middle;"><rect x="3" y="4" width="18" height="18" rx="2" ry="2"></rect><line x1="16" y1="2" x2="16" y2="6"></line><line x1="8" y1="2" x2="8" y2="6"></line><line x1="3" y1="10" x2="21" y2="10"></line></svg>
+          </span>
+          <span style="display: inline-block;">
+              <span style="display: block; font-family: Arial, sans-serif; font-size: 14px; font-weight: bold; color: #2E8B57; text-transform: uppercase;">CAP</span>
+              <span style="display: block; font-family: Arial, sans-serif; font-size: 14px; color: #000000; line-height: 1.3;">Coordenadoria de Manutenção, Almoxarifado e Patrimônio</span>
+          </span>
+      </span>
+      <span style="display: inline-block; color: #2E8B57; font-size: 16px; font-weight: bold; padding-left: 10px;">&#10140;</span>
+  </a>
+
+  <!-- 3. CBI -->
+  <a href="https://docs.google.com/spreadsheets/d/1EAZopsO7NyAhxleX4W37PVMHbOuaaXtW/edit?usp=sharing&amp;ouid=112856488425781925239&amp;rtpof=true&amp;sd=true" target="_blank" rel="noopener noreferrer" style="display: flex; align-items: center; justify-content: space-between; width: 100%; min-width: 280px; max-width: 48%; padding: 14px 18px; background-color: #ffffff; border: 1px solid #e0e0e0; border-left: 5px solid #2E8B57; border-radius: 8px; box-shadow: 0 2px 5px rgba(0,0,0,0.04); text-decoration: none; box-sizing: border-box; flex: 1 1 280px;">
+      <span style="display: flex; align-items: center; gap: 14px;">
+          <span style="display: inline-block; width: 40px; height: 40px; line-height: 40px; text-align: center; background-color: #e8f5e9; border-radius: 50%; color: #2E8B57; flex-shrink: 0;">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="vertical-align: middle;"><rect x="3" y="4" width="18" height="18" rx="2" ry="2"></rect><line x1="16" y1="2" x2="16" y2="6"></line><line x1="8" y1="2" x2="8" y2="6"></line><line x1="3" y1="10" x2="21" y2="10"></line></svg>
+          </span>
+          <span style="display: inline-block;">
+              <span style="display: block; font-family: Arial, sans-serif; font-size: 14px; font-weight: bold; color: #2E8B57; text-transform: uppercase;">CBI</span>
+              <span style="display: block; font-family: Arial, sans-serif; font-size: 14px; color: #000000; line-height: 1.3;">Coordenadoria de Biblioteca</span>
+          </span>
+      </span>
+      <span style="display: inline-block; color: #2E8B57; font-size: 16px; font-weight: bold; padding-left: 10px;">&#10140;</span>
+  </a>
+
+  <!-- 4. CCF -->
+  <a href="https://docs.google.com/spreadsheets/d/1U-cpLJ0MUoxOFEjKYYMLL75T4RUORh9Q/edit?usp=sharing&amp;ouid=112856488425781925239&amp;rtpof=true&amp;sd=true" target="_blank" rel="noopener noreferrer" style="display: flex; align-items: center; justify-content: space-between; width: 100%; min-width: 280px; max-width: 48%; padding: 14px 18px; background-color: #ffffff; border: 1px solid #e0e0e0; border-left: 5px solid #2E8B57; border-radius: 8px; box-shadow: 0 2px 5px rgba(0,0,0,0.04); text-decoration: none; box-sizing: border-box; flex: 1 1 280px;">
+      <span style="display: flex; align-items: center; gap: 14px;">
+          <span style="display: inline-block; width: 40px; height: 40px; line-height: 40px; text-align: center; background-color: #e8f5e9; border-radius: 50%; color: #2E8B57; flex-shrink: 0;">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="vertical-align: middle;"><rect x="3" y="4" width="18" height="18" rx="2" ry="2"></rect><line x1="16" y1="2" x2="16" y2="6"></line><line x1="8" y1="2" x2="8" y2="6"></line><line x1="3" y1="10" x2="21" y2="10"></line></svg>
+          </span>
+          <span style="display: inline-block;">
+              <span style="display: block; font-family: Arial, sans-serif; font-size: 14px; font-weight: bold; color: #2E8B57; text-transform: uppercase;">CCF</span>
+              <span style="display: block; font-family: Arial, sans-serif; font-size: 14px; color: #000000; line-height: 1.3;">Coordenadoria de Contabilidade e Finanças</span>
+          </span>
+      </span>
+      <span style="display: inline-block; color: #2E8B57; font-size: 16px; font-weight: bold; padding-left: 10px;">&#10140;</span>
+  </a>
+
+  <!-- 5. CDI -->
+  <a href="https://docs.google.com/spreadsheets/d/1zx0tj5lsUK77laL3sC4-rrZZTIoca5yN/edit?usp=sharing&amp;ouid=112856488425781925239&amp;rtpof=true&amp;sd=true" target="_blank" rel="noopener noreferrer" style="display: flex; align-items: center; justify-content: space-between; width: 100%; min-width: 280px; max-width: 48%; padding: 14px 18px; background-color: #ffffff; border: 1px solid #e0e0e0; border-left: 5px solid #2E8B57; border-radius: 8px; box-shadow: 0 2px 5px rgba(0,0,0,0.04); text-decoration: none; box-sizing: border-box; flex: 1 1 280px;">
+      <span style="display: flex; align-items: center; gap: 14px;">
+          <span style="display: inline-block; width: 40px; height: 40px; line-height: 40px; text-align: center; background-color: #e8f5e9; border-radius: 50%; color: #2E8B57; flex-shrink: 0;">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="vertical-align: middle;"><rect x="3" y="4" width="18" height="18" rx="2" ry="2"></rect><line x1="16" y1="2" x2="16" y2="6"></line><line x1="8" y1="2" x2="8" y2="6"></line><line x1="3" y1="10" x2="21" y2="10"></line></svg>
+          </span>
+          <span style="display: inline-block;">
+              <span style="display: block; font-family: Arial, sans-serif; font-size: 14px; font-weight: bold; color: #2E8B57; text-transform: uppercase;">CDI</span>
+              <span style="display: block; font-family: Arial, sans-serif; font-size: 14px; color: #000000; line-height: 1.3;">Coordenadoria de Apoio à Direção</span>
+          </span>
+      </span>
+      <span style="display: inline-block; color: #2E8B57; font-size: 16px; font-weight: bold; padding-left: 10px;">&#10140;</span>
+  </a>
+
+  <!-- 6. CEX -->
+  <a href="https://docs.google.com/spreadsheets/d/1mU0tCTw_1zRk5UUTelfIaIb14dK9AW8z/edit?usp=sharing&amp;ouid=112856488425781925239&amp;rtpof=true&amp;sd=true" target="_blank" rel="noopener noreferrer" style="display: flex; align-items: center; justify-content: space-between; width: 100%; min-width: 280px; max-width: 48%; padding: 14px 18px; background-color: #ffffff; border: 1px solid #e0e0e0; border-left: 5px solid #2E8B57; border-radius: 8px; box-shadow: 0 2px 5px rgba(0,0,0,0.04); text-decoration: none; box-sizing: border-box; flex: 1 1 280px;">
+      <span style="display: flex; align-items: center; gap: 14px;">
+          <span style="display: inline-block; width: 40px; height: 40px; line-height: 40px; text-align: center; background-color: #e8f5e9; border-radius: 50%; color: #2E8B57; flex-shrink: 0;">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="vertical-align: middle;"><rect x="3" y="4" width="18" height="18" rx="2" ry="2"></rect><line x1="16" y1="2" x2="16" y2="6"></line><line x1="8" y1="2" x2="8" y2="6"></line><line x1="3" y1="10" x2="21" y2="10"></line></svg>
+          </span>
+          <span style="display: inline-block;">
+              <span style="display: block; font-family: Arial, sans-serif; font-size: 14px; font-weight: bold; color: #2E8B57; text-transform: uppercase;">CEX</span>
+              <span style="display: block; font-family: Arial, sans-serif; font-size: 14px; color: #000000; line-height: 1.3;">Coordenadoria de Extensão</span>
+          </span>
+      </span>
+      <span style="display: inline-block; color: #2E8B57; font-size: 16px; font-weight: bold; padding-left: 10px;">&#10140;</span>
+  </a>
+
+  <!-- 7. CGP -->
+  <a href="https://docs.google.com/spreadsheets/d/1umCqlLTjxMDL98kxj-tQy91Nxzh2b4_f/edit?usp=sharing&amp;ouid=112856488425781925239&amp;rtpof=true&amp;sd=true" target="_blank" rel="noopener noreferrer" style="display: flex; align-items: center; justify-content: space-between; width: 100%; min-width: 280px; max-width: 48%; padding: 14px 18px; background-color: #ffffff; border: 1px solid #e0e0e0; border-left: 5px solid #2E8B57; border-radius: 8px; box-shadow: 0 2px 5px rgba(0,0,0,0.04); text-decoration: none; box-sizing: border-box; flex: 1 1 280px;">
+      <span style="display: flex; align-items: center; gap: 14px;">
+          <span style="display: inline-block; width: 40px; height: 40px; line-height: 40px; text-align: center; background-color: #e8f5e9; border-radius: 50%; color: #2E8B57; flex-shrink: 0;">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="vertical-align: middle;"><rect x="3" y="4" width="18" height="18" rx="2" ry="2"></rect><line x1="16" y1="2" x2="16" y2="6"></line><line x1="8" y1="2" x2="8" y2="6"></line><line x1="3" y1="10" x2="21" y2="10"></line></svg>
+          </span>
+          <span style="display: inline-block;">
+              <span style="display: block; font-family: Arial, sans-serif; font-size: 14px; font-weight: bold; color: #2E8B57; text-transform: uppercase;">CGP</span>
+              <span style="display: block; font-family: Arial, sans-serif; font-size: 14px; color: #000000; line-height: 1.3;">Coordenadoria de Gestão de Pessoas</span>
+          </span>
+      </span>
+      <span style="display: inline-block; color: #2E8B57; font-size: 16px; font-weight: bold; padding-left: 10px;">&#10140;</span>
+  </a>
+
+  <!-- 8. CLT -->
+  <a href="https://docs.google.com/spreadsheets/d/1wvbUx4nZX3JKSlKarO-l9FH9F1a760q0/edit?usp=sharing&amp;ouid=112856488425781925239&amp;rtpof=true&amp;sd=true" target="_blank" rel="noopener noreferrer" style="display: flex; align-items: center; justify-content: space-between; width: 100%; min-width: 280px; max-width: 48%; padding: 14px 18px; background-color: #ffffff; border: 1px solid #e0e0e0; border-left: 5px solid #2E8B57; border-radius: 8px; box-shadow: 0 2px 5px rgba(0,0,0,0.04); text-decoration: none; box-sizing: border-box; flex: 1 1 280px;">
+      <span style="display: flex; align-items: center; gap: 14px;">
+          <span style="display: inline-block; width: 40px; height: 40px; line-height: 40px; text-align: center; background-color: #e8f5e9; border-radius: 50%; color: #2E8B57; flex-shrink: 0;">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="vertical-align: middle;"><rect x="3" y="4" width="18" height="18" rx="2" ry="2"></rect><line x1="16" y1="2" x2="16" y2="6"></line><line x1="8" y1="2" x2="8" y2="6"></line><line x1="3" y1="10" x2="21" y2="10"></line></svg>
+          </span>
+          <span style="display: inline-block;">
+              <span style="display: block; font-family: Arial, sans-serif; font-size: 14px; font-weight: bold; color: #2E8B57; text-transform: uppercase;">CLT</span>
+              <span style="display: block; font-family: Arial, sans-serif; font-size: 14px; color: #000000; line-height: 1.3;">Coordenadoria de Licitações e Contratos</span>
+          </span>
+      </span>
+      <span style="display: inline-block; color: #2E8B57; font-size: 16px; font-weight: bold; padding-left: 10px;">&#10140;</span>
+  </a>
+
+  <!-- 9. CRA -->
+  <a href="https://docs.google.com/spreadsheets/d/1CDHPO5AmEyX-BQ9SQQE0sfl8znehgRCK/edit?usp=sharing&amp;ouid=112856488425781925239&amp;rtpof=true&amp;sd=true" target="_blank" rel="noopener noreferrer" style="display: flex; align-items: center; justify-content: space-between; width: 100%; min-width: 280px; max-width: 48%; padding: 14px 18px; background-color: #ffffff; border: 1px solid #e0e0e0; border-left: 5px solid #2E8B57; border-radius: 8px; box-shadow: 0 2px 5px rgba(0,0,0,0.04); text-decoration: none; box-sizing: border-box; flex: 1 1 280px;">
+      <span style="display: flex; align-items: center; gap: 14px;">
+          <span style="display: inline-block; width: 40px; height: 40px; line-height: 40px; text-align: center; background-color: #e8f5e9; border-radius: 50%; color: #2E8B57; flex-shrink: 0;">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="vertical-align: middle;"><rect x="3" y="4" width="18" height="18" rx="2" ry="2"></rect><line x1="16" y1="2" x2="16" y2="6"></line><line x1="8" y1="2" x2="8" y2="6"></line><line x1="3" y1="10" x2="21" y2="10"></line></svg>
+          </span>
+          <span style="display: inline-block;">
+              <span style="display: block; font-family: Arial, sans-serif; font-size: 14px; font-weight: bold; color: #2E8B57; text-transform: uppercase;">CRA</span>
+              <span style="display: block; font-family: Arial, sans-serif; font-size: 14px; color: #000000; line-height: 1.3;">Coordenadoria de Registros Acadêmicos</span>
+          </span>
+      </span>
+      <span style="display: inline-block; color: #2E8B57; font-size: 16px; font-weight: bold; padding-left: 10px;">&#10140;</span>
+  </a>
+
+  <!-- 10. CSP -->
+  <a href="https://docs.google.com/spreadsheets/d/1bjn5NTs5D6G0mkNxELVqRGYuUenXPJ1P/edit?usp=sharing&amp;ouid=112856488425781925239&amp;rtpof=true&amp;sd=true" target="_blank" rel="noopener noreferrer" style="display: flex; align-items: center; justify-content: space-between; width: 100%; min-width: 280px; max-width: 48%; padding: 14px 18px; background-color: #ffffff; border: 1px solid #e0e0e0; border-left: 5px solid #2E8B57; border-radius: 8px; box-shadow: 0 2px 5px rgba(0,0,0,0.04); text-decoration: none; box-sizing: border-box; flex: 1 1 280px;">
+      <span style="display: flex; align-items: center; gap: 14px;">
+          <span style="display: inline-block; width: 40px; height: 40px; line-height: 40px; text-align: center; background-color: #e8f5e9; border-radius: 50%; color: #2E8B57; flex-shrink: 0;">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="vertical-align: middle;"><rect x="3" y="4" width="18" height="18" rx="2" ry="2"></rect><line x1="16" y1="2" x2="16" y2="6"></line><line x1="8" y1="2" x2="8" y2="6"></line><line x1="3" y1="10" x2="21" y2="10"></line></svg>
+          </span>
+          <span style="display: inline-block;">
+              <span style="display: block; font-family: Arial, sans-serif; font-size: 14px; font-weight: bold; color: #2E8B57; text-transform: uppercase;">CSP</span>
+              <span style="display: block; font-family: Arial, sans-serif; font-size: 14px; color: #000000; line-height: 1.3;">Coordenadoria do Setor Sociopedagógico</span>
+          </span>
+      </span>
+      <span style="display: inline-block; color: #2E8B57; font-size: 16px; font-weight: bold; padding-left: 10px;">&#10140;</span>
+  </a>
+
+  <!-- 11. CTI -->
+  <a href="https://docs.google.com/spreadsheets/d/1PBoi1uBuE70esAve_oq_QDHaMU68IchV/edit?usp=sharing&amp;ouid=112856488425781925239&amp;rtpof=true&amp;sd=true" target="_blank" rel="noopener noreferrer" style="display: flex; align-items: center; justify-content: space-between; width: 100%; min-width: 280px; max-width: 48%; padding: 14px 18px; background-color: #ffffff; border: 1px solid #e0e0e0; border-left: 5px solid #2E8B57; border-radius: 8px; box-shadow: 0 2px 5px rgba(0,0,0,0.04); text-decoration: none; box-sizing: border-box; flex: 1 1 280px;">
+      <span style="display: flex; align-items: center; gap: 14px;">
+          <span style="display: inline-block; width: 40px; height: 40px; line-height: 40px; text-align: center; background-color: #e8f5e9; border-radius: 50%; color: #2E8B57; flex-shrink: 0;">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="vertical-align: middle;"><rect x="3" y="4" width="18" height="18" rx="2" ry="2"></rect><line x1="16" y1="2" x2="16" y2="6"></line><line x1="8" y1="2" x2="8" y2="6"></line><line x1="3" y1="10" x2="21" y2="10"></line></svg>
+          </span>
+          <span style="display: inline-block;">
+              <span style="display: block; font-family: Arial, sans-serif; font-size: 14px; font-weight: bold; color: #2E8B57; text-transform: uppercase;">CTI</span>
+              <span style="display: block; font-family: Arial, sans-serif; font-size: 14px; color: #000000; line-height: 1.3;">Coordenadoria de Tecnologia da Informação</span>
+          </span>
+      </span>
+      <span style="display: inline-block; color: #2E8B57; font-size: 16px; font-weight: bold; padding-left: 10px;">&#10140;</span>
+  </a>
+
+  <!-- 12. DAA -->
+  <a href="https://docs.google.com/spreadsheets/d/1TcBMBRjPCbqqC_iENFmA2wOMGFUhvujc/edit?usp=sharing&amp;ouid=112856488425781925239&amp;rtpof=true&amp;sd=true" target="_blank" rel="noopener noreferrer" style="display: flex; align-items: center; justify-content: space-between; width: 100%; min-width: 280px; max-width: 48%; padding: 14px 18px; background-color: #ffffff; border: 1px solid #e0e0e0; border-left: 5px solid #2E8B57; border-radius: 8px; box-shadow: 0 2px 5px rgba(0,0,0,0.04); text-decoration: none; box-sizing: border-box; flex: 1 1 280px;">
+      <span style="display: flex; align-items: center; gap: 14px;">
+          <span style="display: inline-block; width: 40px; height: 40px; line-height: 40px; text-align: center; background-color: #e8f5e9; border-radius: 50%; color: #2E8B57; flex-shrink: 0;">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="vertical-align: middle;"><rect x="3" y="4" width="18" height="18" rx="2" ry="2"></rect><line x1="16" y1="2" x2="16" y2="6"></line><line x1="8" y1="2" x2="8" y2="6"></line><line x1="3" y1="10" x2="21" y2="10"></line></svg>
+          </span>
+          <span style="display: inline-block;">
+              <span style="display: block; font-family: Arial, sans-serif; font-size: 14px; font-weight: bold; color: #2E8B57; text-transform: uppercase;">DAA</span>
+              <span style="display: block; font-family: Arial, sans-serif; font-size: 14px; color: #000000; line-height: 1.3;">Diretoria Adjunta de Administração</span>
+          </span>
+      </span>
+      <span style="display: inline-block; color: #2E8B57; font-size: 16px; font-weight: bold; padding-left: 10px;">&#10140;</span>
+  </a>
+
+  <!-- 13. NAPNE -->
+  <a href="https://docs.google.com/spreadsheets/d/1kcK3d7TaqAILpDH004t_8g3PcgAKT4Vw/edit?usp=sharing&amp;ouid=112856488425781925239&amp;rtpof=true&amp;sd=true" target="_blank" rel="noopener noreferrer" style="display: flex; align-items: center; justify-content: space-between; width: 100%; min-width: 280px; max-width: 48%; padding: 14px 18px; background-color: #ffffff; border: 1px solid #e0e0e0; border-left: 5px solid #2E8B57; border-radius: 8px; box-shadow: 0 2px 5px rgba(0,0,0,0.04); text-decoration: none; box-sizing: border-box; flex: 1 1 280px;">
+      <span style="display: flex; align-items: center; gap: 14px;">
+          <span style="display: inline-block; width: 40px; height: 40px; line-height: 40px; text-align: center; background-color: #e8f5e9; border-radius: 50%; color: #2E8B57; flex-shrink: 0;">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="vertical-align: middle;"><rect x="3" y="4" width="18" height="18" rx="2" ry="2"></rect><line x1="16" y1="2" x2="16" y2="6"></line><line x1="8" y1="2" x2="8" y2="6"></line><line x1="3" y1="10" x2="21" y2="10"></line></svg>
+          </span>
+          <span style="display: inline-block;">
+              <span style="display: block; font-family: Arial, sans-serif; font-size: 14px; font-weight: bold; color: #2E8B57; text-transform: uppercase;">NAPNE</span>
+              <span style="display: block; font-family: Arial, sans-serif; font-size: 14px; color: #000000; line-height: 1.3;">Núcleo de Apoio às Pessoas com Necessidades Especiais</span>
+          </span>
+      </span>
+      <span style="display: inline-block; color: #2E8B57; font-size: 16px; font-weight: bold; padding-left: 10px;">&#10140;</span>
+  </a>
+
+</div>
