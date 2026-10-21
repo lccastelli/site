@@ -1,0 +1,190 @@
+<div style="display: flex; flex-wrap: wrap; gap: 14px; justify-content: space-between; width: 100%; box-sizing: border-box; background-color: transparent; padding: 10px; font-family: Arial, sans-serif; font-size: 14px;">
+  <div style="display: flex; align-items: center; width: 100%; padding: 14px 18px; background-color: #f5f5f5; border: 1px solid #e0e0e0; border-left: 5px solid #757575; border-radius: 8px; box-shadow: 0 2px 5px rgba(0,0,0,0.04); box-sizing: border-box;">
+    <span style="display: flex; align-items: center; gap: 14px;">
+      <span style="display: inline-block;">
+        <span style="display: block; font-family: Arial, sans-serif; font-size: 14px; font-weight: bold; color: #616161; text-transform: uppercase;">Coordenador</span>
+        <span style="display: block; font-family: Arial, sans-serif; font-size: 14px; color: #000000; line-height: 1.3;">Prof.</span>
+      </span>
+    </span>
+  </div>
+
+  <a style="display: flex; align-items: center; justify-content: space-between; width: 100%; min-width: 280px; max-width: 48%; padding: 14px 18px; background-color: #ffffff; border: 1px solid #e0e0e0; border-left: 5px solid #2E8B57; border-radius: 8px; box-shadow: 0 2px 5px rgba(0,0,0,0.04); text-decoration: none; box-sizing: border-box; flex: 1 1 280px;" href="index.php/tecnico-em-automacao-industrial/sobre-o-curso">
+    <span style="display: flex; align-items: center; gap: 14px;">
+      <span style="display: inline-block;">
+        <span style="display: block; font-family: Arial, sans-serif; font-size: 14px; font-weight: bold; color: #2e8b57; text-transform: uppercase;">Sobre o Curso</span>
+        <span style="display: block; font-family: Arial, sans-serif; font-size: 14px; color: #000000; line-height: 1.3;">Objetivos gerais e específicos do curso</span>
+      </span>
+    </span>
+    <span style="display: inline-block; color: #2e8b57; font-size: 16px; font-weight: bold; padding-left: 10px;">➜</span>
+  </a>
+
+  <a style="display: flex; align-items: center; justify-content: space-between; width: 100%; min-width: 280px; max-width: 48%; padding: 14px 18px; background-color: #ffffff; border: 1px solid #e0e0e0; border-left: 5px solid #2E8B57; border-radius: 8px; box-shadow: 0 2px 5px rgba(0,0,0,0.04); text-decoration: none; box-sizing: border-box; flex: 1 1 280px;" href="index.php/tecnico-em-automacao-industrial/como-ingressar-no-curso">
+    <span style="display: flex; align-items: center; gap: 14px;">
+      <span style="display: inline-block;">
+        <span style="display: block; font-family: Arial, sans-serif; font-size: 14px; font-weight: bold; color: #2e8b57; text-transform: uppercase;">Como Ingressar</span>
+        <span style="display: block; font-family: Arial, sans-serif; font-size: 14px; color: #000000; line-height: 1.3;">Maneiras de ingressar no curso</span>
+      </span>
+    </span>
+    <span style="display: inline-block; color: #2e8b57; font-size: 16px; font-weight: bold; padding-left: 10px;">➜</span>
+  </a>
+
+  <a style="display: flex; align-items: center; justify-content: space-between; width: 100%; min-width: 280px; max-width: 48%; padding: 14px 18px; background-color: #ffffff; border: 1px solid #e0e0e0; border-left: 5px solid #2E8B57; border-radius: 8px; box-shadow: 0 2px 5px rgba(0,0,0,0.04); text-decoration: none; box-sizing: border-box; flex: 1 1 280px;" href="index.php/tecnico-em-automacao-industrial/perfil-prof-do-egresso">
+    <span style="display: flex; align-items: center; gap: 14px;">
+      <span style="display: inline-block;">
+        <span style="display: block; font-family: Arial, sans-serif; font-size: 14px; font-weight: bold; color: #2e8b57; text-transform: uppercase;">Perfil Profissional</span>
+        <span style="display: block; font-family: Arial, sans-serif; font-size: 14px; color: #000000; line-height: 1.3;">Perfil profissional do egresso</span>
+      </span>
+    </span>
+    <span style="display: inline-block; color: #2e8b57; font-size: 16px; font-weight: bold; padding-left: 10px;">➜</span>
+  </a>
+
+  <a style="display: flex; align-items: center; justify-content: space-between; width: 100%; min-width: 280px; max-width: 48%; padding: 14px 18px; background-color: #ffffff; border: 1px solid #e0e0e0; border-left: 5px solid #2E8B57; border-radius: 8px; box-shadow: 0 2px 5px rgba(0,0,0,0.04); text-decoration: none; box-sizing: border-box; flex: 1 1 280px;" href="index.php/tecnico-em-automacao-industrial/comissao-de-elaboracao-e-implantacao-de-curso">
+    <span style="display: flex; align-items: center; gap: 14px;">
+      <span style="display: inline-block;">
+        <span style="display: block; font-family: Arial, sans-serif; font-size: 14px; font-weight: bold; color: #2e8b57; text-transform: uppercase;">Comissão</span>
+        <span style="display: block; font-family: Arial, sans-serif; font-size: 14px; color: #000000; line-height: 1.3;">Comissão de Elaboração e Implantação</span>
+      </span>
+    </span>
+    <span style="display: inline-block; color: #2e8b57; font-size: 16px; font-weight: bold; padding-left: 10px;">➜</span>
+  </a>
+
+  <a style="display: flex; align-items: center; justify-content: space-between; width: 100%; min-width: 280px; max-width: 48%; padding: 14px 18px; background-color: #ffffff; border: 1px solid #e0e0e0; border-left: 5px solid #2E8B57; border-radius: 8px; box-shadow: 0 2px 5px rgba(0,0,0,0.04); text-decoration: none; box-sizing: border-box; flex: 1 1 280px;" href="index.php/tecnico-em-automacao-industrial/colegiado-de-curso">
+    <span style="display: flex; align-items: center; gap: 14px;">
+      <span style="display: inline-block;">
+        <span style="display: block; font-family: Arial, sans-serif; font-size: 14px; font-weight: bold; color: #2e8b57; text-transform: uppercase;">Colegiado</span>
+        <span style="display: block; font-family: Arial, sans-serif; font-size: 14px; color: #000000; line-height: 1.3;">Colegiado de Curso</span>
+      </span>
+    </span>
+    <span style="display: inline-block; color: #2e8b57; font-size: 16px; font-weight: bold; padding-left: 10px;">➜</span>
+  </a>
+
+  <a style="display: flex; align-items: center; justify-content: space-between; width: 100%; min-width: 280px; max-width: 48%; padding: 14px 18px; background-color: #ffffff; border: 1px solid #e0e0e0; border-left: 5px solid #2E8B57; border-radius: 8px; box-shadow: 0 2px 5px rgba(0,0,0,0.04); text-decoration: none; box-sizing: border-box; flex: 1 1 280px;" href="https://drive.google.com/drive/folders/1snoEySLpj4Ly_oEqkjU8_cwR3NtEq4oW?usp=sharing" target="_blank" rel="alternate noopener noreferrer">
+    <span style="display: flex; align-items: center; gap: 14px;">
+      <span style="display: inline-block;">
+        <span style="display: block; font-family: Arial, sans-serif; font-size: 14px; font-weight: bold; color: #2e8b57; text-transform: uppercase;">PPC</span>
+        <span style="display: block; font-family: Arial, sans-serif; font-size: 14px; color: #000000; line-height: 1.3;">Projeto Pedagógico do Curso</span>
+      </span>
+    </span>
+    <span style="display: inline-block; color: #2e8b57; font-size: 16px; font-weight: bold; padding-left: 10px;">➜</span>
+  </a>
+
+  <a style="display: flex; align-items: center; justify-content: space-between; width: 100%; min-width: 280px; max-width: 48%; padding: 14px 18px; background-color: #ffffff; border: 1px solid #e0e0e0; border-left: 5px solid #2E8B57; border-radius: 8px; box-shadow: 0 2px 5px rgba(0,0,0,0.04); text-decoration: none; box-sizing: border-box; flex: 1 1 280px;" href="index.php/tecnico-em-automacao-industrial/projetos" rel="alternate">
+    <span style="display: flex; align-items: center; gap: 14px;">
+      <span style="display: inline-block;">
+        <span style="display: block; font-family: Arial, sans-serif; font-size: 14px; font-weight: bold; color: #2e8b57; text-transform: uppercase;">Projetos</span>
+        <span style="display: block; font-family: Arial, sans-serif; font-size: 14px; color: #000000; line-height: 1.3;">Projetos acadêmicos e do curso</span>
+      </span>
+    </span>
+    <span style="display: inline-block; color: #2e8b57; font-size: 16px; font-weight: bold; padding-left: 10px;">➜</span>
+  </a>
+
+  <a style="display: flex; align-items: center; justify-content: space-between; width: 100%; min-width: 280px; max-width: 48%; padding: 14px 18px; background-color: #ffffff; border: 1px solid #e0e0e0; border-left: 5px solid #2E8B57; border-radius: 8px; box-shadow: 0 2px 5px rgba(0,0,0,0.04); text-decoration: none; box-sizing: border-box; flex: 1 1 280px;" href="index.php/tecnico-em-automacao-industrial/visitas-tecnicas">
+    <span style="display: flex; align-items: center; gap: 14px;">
+      <span style="display: inline-block;">
+        <span style="display: block; font-family: Arial, sans-serif; font-size: 14px; font-weight: bold; color: #2e8b57; text-transform: uppercase;">Visitas Técnicas</span>
+        <span style="display: block; font-family: Arial, sans-serif; font-size: 14px; color: #000000; line-height: 1.3;">Programação e visitas técnicas</span>
+      </span>
+    </span>
+    <span style="display: inline-block; color: #2e8b57; font-size: 16px; font-weight: bold; padding-left: 10px;">➜</span>
+  </a>
+
+  <a style="display: flex; align-items: center; justify-content: space-between; width: 100%; min-width: 280px; max-width: 48%; padding: 14px 18px; background-color: #ffffff; border: 1px solid #e0e0e0; border-left: 5px solid #2E8B57; border-radius: 8px; box-shadow: 0 2px 5px rgba(0,0,0,0.04); text-decoration: none; box-sizing: border-box; flex: 1 1 280px;" href="index.php/tecnico-em-automacao-industrial/regime-disciplinar">
+    <span style="display: flex; align-items: center; gap: 14px;">
+      <span style="display: inline-block;">
+        <span style="display: block; font-family: Arial, sans-serif; font-size: 14px; font-weight: bold; color: #2e8b57; text-transform: uppercase;">Regime Disciplinar</span>
+        <span style="display: block; font-family: Arial, sans-serif; font-size: 14px; color: #000000; line-height: 1.3;">Normas e regime disciplinar</span>
+      </span>
+    </span>
+    <span style="display: inline-block; color: #2e8b57; font-size: 16px; font-weight: bold; padding-left: 10px;">➜</span>
+  </a>
+
+  <a style="display: flex; align-items: center; justify-content: space-between; width: 100%; min-width: 280px; max-width: 48%; padding: 14px 18px; background-color: #ffffff; border: 1px solid #e0e0e0; border-left: 5px solid #2E8B57; border-radius: 8px; box-shadow: 0 2px 5px rgba(0,0,0,0.04); text-decoration: none; box-sizing: border-box; flex: 1 1 280px;" href="index.php/tecnico-em-automacao-industrial/estagio-supervisionado-jovem-aprendiz">
+    <span style="display: flex; align-items: center; gap: 14px;">
+      <span style="display: inline-block;">
+        <span style="display: block; font-family: Arial, sans-serif; font-size: 14px; font-weight: bold; color: #2e8b57; text-transform: uppercase;">Estágio / Aprendiz</span>
+        <span style="display: block; font-family: Arial, sans-serif; font-size: 14px; color: #000000; line-height: 1.3;">Estágio Supervisionado / Jovem Aprendiz</span>
+      </span>
+    </span>
+    <span style="display: inline-block; color: #2e8b57; font-size: 16px; font-weight: bold; padding-left: 10px;">➜</span>
+  </a>
+
+  <a style="display: flex; align-items: center; justify-content: space-between; width: 100%; min-width: 280px; max-width: 48%; padding: 14px 18px; background-color: #ffffff; border: 1px solid #e0e0e0; border-left: 5px solid #2E8B57; border-radius: 8px; box-shadow: 0 2px 5px rgba(0,0,0,0.04); text-decoration: none; box-sizing: border-box; flex: 1 1 280px;" href="index.php/curso-superior-de-tecnologia-em-analise-e-desenvolvimento-de-sistemas/politica-de-extensao">
+    <span style="display: flex; align-items: center; gap: 14px;">
+      <span style="display: inline-block;">
+        <span style="display: block; font-family: Arial, sans-serif; font-size: 14px; font-weight: bold; color: #2e8b57; text-transform: uppercase;">Extensão</span>
+        <span style="display: block; font-family: Arial, sans-serif; font-size: 14px; color: #000000; line-height: 1.3;">Política de Extensão</span>
+      </span>
+    </span>
+    <span style="display: inline-block; color: #2e8b57; font-size: 16px; font-weight: bold; padding-left: 10px;">➜</span>
+  </a>
+
+  <a style="display: flex; align-items: center; justify-content: space-between; width: 100%; min-width: 280px; max-width: 48%; padding: 14px 18px; background-color: #ffffff; border: 1px solid #e0e0e0; border-left: 5px solid #2E8B57; border-radius: 8px; box-shadow: 0 2px 5px rgba(0,0,0,0.04); text-decoration: none; box-sizing: border-box; flex: 1 1 280px;" href="index.php/curso-superior-de-tecnologia-em-analise-e-desenvolvimento-de-sistemas/politica-de-pesquisa">
+    <span style="display: flex; align-items: center; gap: 14px;">
+      <span style="display: inline-block;">
+        <span style="display: block; font-family: Arial, sans-serif; font-size: 14px; font-weight: bold; color: #2e8b57; text-transform: uppercase;">Pesquisa</span>
+        <span style="display: block; font-family: Arial, sans-serif; font-size: 14px; color: #000000; line-height: 1.3;">Política de Pesquisa</span>
+      </span>
+    </span>
+    <span style="display: inline-block; color: #2e8b57; font-size: 16px; font-weight: bold; padding-left: 10px;">➜</span>
+  </a>
+
+  <a style="display: flex; align-items: center; justify-content: space-between; width: 100%; min-width: 280px; max-width: 48%; padding: 14px 18px; background-color: #ffffff; border: 1px solid #e0e0e0; border-left: 5px solid #2E8B57; border-radius: 8px; box-shadow: 0 2px 5px rgba(0,0,0,0.04); text-decoration: none; box-sizing: border-box; flex: 1 1 280px;" href="index.php/curso-superior-de-tecnologia-em-analise-e-desenvolvimento-de-sistemas/legislacao-educacional">
+    <span style="display: flex; align-items: center; gap: 14px;">
+      <span style="display: inline-block;">
+        <span style="display: block; font-family: Arial, sans-serif; font-size: 14px; font-weight: bold; color: #2e8b57; text-transform: uppercase;">Legislação</span>
+        <span style="display: block; font-family: Arial, sans-serif; font-size: 14px; color: #000000; line-height: 1.3;">Legislação Educacional</span>
+      </span>
+    </span>
+    <span style="display: inline-block; color: #2e8b57; font-size: 16px; font-weight: bold; padding-left: 10px;">➜</span>
+  </a>
+
+  <a style="display: flex; align-items: center; justify-content: space-between; width: 100%; min-width: 280px; max-width: 48%; padding: 14px 18px; background-color: #ffffff; border: 1px solid #e0e0e0; border-left: 5px solid #2E8B57; border-radius: 8px; box-shadow: 0 2px 5px rgba(0,0,0,0.04); text-decoration: none; box-sizing: border-box; flex: 1 1 280px;" href="https://drive.ifsp.edu.br/s/4nixEu7YgcJ7MnP" target="_blank" rel="alternate noopener noreferrer">
+    <span style="display: flex; align-items: center; gap: 14px;">
+      <span style="display: inline-block;">
+        <span style="display: block; font-family: Arial, sans-serif; font-size: 14px; font-weight: bold; color: #2e8b57; text-transform: uppercase;">Institucional</span>
+        <span style="display: block; font-family: Arial, sans-serif; font-size: 14px; color: #000000; line-height: 1.3;">Material Institucional</span>
+      </span>
+    </span>
+    <span style="display: inline-block; color: #2e8b57; font-size: 16px; font-weight: bold; padding-left: 10px;">➜</span>
+  </a>
+
+  <a style="display: flex; align-items: center; justify-content: space-between; width: 100%; min-width: 280px; max-width: 48%; padding: 14px 18px; background-color: #ffffff; border: 1px solid #e0e0e0; border-left: 5px solid #2E8B57; border-radius: 8px; box-shadow: 0 2px 5px rgba(0,0,0,0.04); text-decoration: none; box-sizing: border-box; flex: 1 1 280px;" href="index.php/curso-superior-de-tecnologia-em-analise-e-desenvolvimento-de-sistemas/trabalho-de-conclusao-de-curso">
+    <span style="display: flex; align-items: center; gap: 14px;">
+      <span style="display: inline-block;">
+        <span style="display: block; font-family: Arial, sans-serif; font-size: 14px; font-weight: bold; color: #2e8b57; text-transform: uppercase;">TCC</span>
+        <span style="display: block; font-family: Arial, sans-serif; font-size: 14px; color: #000000; line-height: 1.3;">Trabalho de Conclusão de Curso</span>
+      </span>
+    </span>
+    <span style="display: inline-block; color: #2e8b57; font-size: 16px; font-weight: bold; padding-left: 10px;">➜</span>
+  </a>
+
+  <a style="display: flex; align-items: center; justify-content: space-between; width: 100%; min-width: 280px; max-width: 48%; padding: 14px 18px; background-color: #ffffff; border: 1px solid #e0e0e0; border-left: 5px solid #2E8B57; border-radius: 8px; box-shadow: 0 2px 5px rgba(0,0,0,0.04); text-decoration: none; box-sizing: border-box; flex: 1 1 280px;" href="https://drive.google.com/drive/folders/17WJamOUIBJ42eSCVSRTC7RELIiMhjUw1?usp=sharing" target="_blank" rel="noopener noreferrer">
+    <span style="display: flex; align-items: center; gap: 14px;">
+      <span style="display: inline-block;">
+        <span style="display: block; font-family: Arial, sans-serif; font-size: 14px; font-weight: bold; color: #2e8b57; text-transform: uppercase;">Formados</span>
+        <span style="display: block; font-family: Arial, sans-serif; font-size: 14px; color: #000000; line-height: 1.3;">Lista de alunos formados</span>
+      </span>
+    </span>
+    <span style="display: inline-block; color: #2e8b57; font-size: 16px; font-weight: bold; padding-left: 10px;">➜</span>
+  </a>
+
+  <a style="display: flex; align-items: center; justify-content: space-between; width: 100%; min-width: 280px; max-width: 48%; padding: 14px 18px; background-color: #ffffff; border: 1px solid #e0e0e0; border-left: 5px solid #2E8B57; border-radius: 8px; box-shadow: 0 2px 5px rgba(0,0,0,0.04); text-decoration: none; box-sizing: border-box; flex: 1 1 280px;" href="https://drive.google.com/drive/folders/1uyTTRbP-4_WG8lXRMf8Xssr68vUzbkrc" target="_blank" rel="alternate noopener noreferrer">
+    <span style="display: flex; align-items: center; gap: 14px;">
+      <span style="display: inline-block;">
+        <span style="display: block; font-family: Arial, sans-serif; font-size: 14px; font-weight: bold; color: #2e8b57; text-transform: uppercase;">Calendário</span>
+        <span style="display: block; font-family: Arial, sans-serif; font-size: 14px; color: #000000; line-height: 1.3;">Calendário Escolar</span>
+      </span>
+    </span>
+    <span style="display: inline-block; color: #2e8b57; font-size: 16px; font-weight: bold; padding-left: 10px;">➜</span>
+  </a>
+
+  <a style="display: flex; align-items: center; justify-content: space-between; width: 100%; min-width: 280px; max-width: 48%; padding: 14px 18px; background-color: #ffffff; border: 1px solid #e0e0e0; border-left: 5px solid #2E8B57; border-radius: 8px; box-shadow: 0 2px 5px rgba(0,0,0,0.04); text-decoration: none; box-sizing: border-box; flex: 1 1 280px;" href="https://drive.google.com/drive/folders/11FS-sdUnf77JlUgYi_oiniyk4JwYSVXZ?usp=sharing" target="_blank" rel="alternate noopener noreferrer">
+    <span style="display: flex; align-items: center; gap: 14px;">
+      <span style="display: inline-block;">
+        <span style="display: block; font-family: Arial, sans-serif; font-size: 14px; font-weight: bold; color: #2e8b57; text-transform: uppercase;">Horários</span>
+        <span style="display: block; font-family: Arial, sans-serif; font-size: 14px; color: #000000; line-height: 1.3;">Horário por Turma/Sala</span>
+      </span>
+    </span>
+    <span style="display: inline-block; color: #2e8b57; font-size: 16px; font-weight: bold; padding-left: 10px;">➜</span>
+  </a>
+</div>
