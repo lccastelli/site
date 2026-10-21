@@ -73,11 +73,3 @@
 
 
 
-
-<!-- Card Contato / Fundo cinza / Barra preta / 100 / 14 -->
-<p style="text-align: center;">
-  <span style="font-family: arial, helvetica, sans-serif; font-size: 14pt;">
-    <strong><span style="font-size: 14pt;">CONTATOS DOS SETORES</span><br /><br /></strong>
-    <strong>OBS:</strong> Caso queira entrar em contato por telefone, confirme <strong><a href="index.php/horario-de-atendimento">AQUI</a></strong> o horário dos setores, por conta dos horários remotos e presenciais.<strong><br /><br /></strong>
-  </span>
-</p>
