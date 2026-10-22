@@ -1,0 +1,40 @@
+<p> </p>
+<p><strong>&nbsp; &nbsp;Diretor Geral:</strong> Felipe Augusto Ferreira de Almeida</p>
+<div class="grid-icones">
+  <a title="Estrutura Organizacional" href="index.php/direcao-geral/estrutura-organizacional">
+    <i class="material-icons">account_tree</i>
+    Estrutura Organizacional
+  </a>
+  <a title="Sobre o Diretor" href="index.php/direcao-geral/sobre-o-diretor">
+    <i class="material-icons">person</i>
+    Sobre o Diretor
+  </a>
+  <a title="Agenda" href="https://eagendas.cgu.gov.br/?_token=5m3GphdBVTEyDZzRTkKTcBwULg4Nfl0UZo5ju6c6&amp;filtro_orgao=1097&amp;filtro_cargo=DIRETOR-GERAL&amp;filtro_servidor=1290">
+    <i class="material-icons">event</i>
+    Agenda
+  </a>
+  <a title="Planejamento" href="https://drive.ifsp.edu.br/s/Zy2RLENVSiUnMOZ">
+    <i class="material-icons">assignment</i>
+    Planejamento
+  </a>
+  <a title="Ações" href="https://drive.ifsp.edu.br/s/wJVZJ2moBGcjIJE">
+    <i class="material-icons">work</i>
+    Ações
+  </a>
+  <a title="Documentos" href="https://drive.google.com/drive/folders/1XwqgTmNQiakcSdYuvbwXoe6qTs0k-V-1?usp=share_link">
+    <i class="material-icons">description</i>
+    Documentos
+  </a>
+  <a title="Portarias" href="https://drive.google.com/drive/folders/1NX5kRKEGV3t5X0k_wb3RJHNbCLASiiiw?usp=share_link">
+    <i class="material-icons">gavel</i>
+    Portarias
+  </a>
+  <a title="Editais" href="https://drive.google.com/drive/folders/1DkcrpTptqqwcSvHep37Cw60OYm27Tuo-?usp=share_link">
+    <i class="material-icons">folder_open</i>
+    Editais
+  </a>
+  <a title="Eleições" href="index.php/direcao-geral/eleicoes">
+    <i class="material-icons">how_to_vote</i>
+    Eleições
+  </a>
+</div>
