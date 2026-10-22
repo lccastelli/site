@@ -1,323 +1,78 @@
-<div id="apresentacao" class="tab-pane rl_tabs-pane nn_tabs-pane green active">
-<p style="text-align: left;"><br /><span style="font-family: helvetica, arial, sans-serif;">{tab title="Apresentação"}</span></p>
-<p style="text-align: justify;"><span style="font-family: helvetica, arial, sans-serif;">O <b>Núcleo de Apoio às Pessoas com Necessidades Educacionais Específicas (Napne)</b> tem como principal objetivo promover a inclusão social e educacional de seu público-alvo e de toda a comunidade escolar. Para isso, atua na quebra de barreiras arquitetônicas, educacionais e atitudinais, respeitando a diversidade e criando uma cultura de convivência. Entende-se como inclusão a garantia de acessibilidade, acolhimento e permanência dos estudantes na instituição de ensino, considerando as diferenças individuais.</span></p>
-<p style="text-align: justify;"><span style="font-family: helvetica, arial, sans-serif;"><strong>Contatos:<br /> E-mail: <a href="mailto:napne.btv@ifsp.edu.br" target="_blank" rel="noopener noreferrer">napne.btv@ifsp.edu.br</a><br /> Telefone: (15) 3414-6918</strong></span></p>
-<p style="text-align: justify;"><span style="font-family: helvetica, arial, sans-serif;">{tab title="Atribuições"}</span></p>
-<p style="text-align: justify;"><span style="font-family: helvetica, arial, sans-serif;"><strong>Das Competências:</strong></span></p>
-<p style="text-align: justify;"><span style="font-family: helvetica, arial, sans-serif;">I. Propor, estimular e acompanhar a implementação de acessibilidade arquitetônica, atitudinal, comunicacional e pedagógica no <em>campus</em>, para a transposição de barreiras;</span></p>
-<p style="text-align: justify;"><span style="font-family: helvetica, arial, sans-serif;">II. Fomentar a autonomia dos estudantes acompanhados pelo Napne ao estabelecer estratégias para a remoção de barreiras atitudinais, arquitetônicas, pedagógicas e comunicacionais no <em>campus</em>;</span></p>
-<p style="text-align: justify;"><span style="font-family: helvetica, arial, sans-serif;">III. Com apoio dos demais setores do câmpus, mediar as relações entre as famílias, o <em>campus</em> e os possíveis serviços institucionais indicados no Plano Ensino Individualizado (PEI) dos estudantes acompanhados pelo Napne;</span></p>
-<p style="text-align: justify;"><span style="font-family: helvetica, arial, sans-serif;">IV. Encaminhar e acompanhar, quando necessário, os estudantes atendidos pelo Napne a serviços oferecidos pela rede pública (municipal, estadual e/ou federal), que auxiliem no seu desenvolvimento;</span></p>
-<p style="text-align: justify;"><span style="font-family: helvetica, arial, sans-serif;">V. Estimular o desenvolvimento de tecnologia assistiva por meio da sugestão, incentivo e/ou proposição de projetos internos e externos que visem à criação, à produção e à implementação de inovações tecnológicas inclusivas no IFSP;</span></p>
-<p style="text-align: justify;"><span style="font-family: helvetica, arial, sans-serif;">VI. Estimular parcerias do <em>campus</em> com instituições de ensino, instituições especializadas, ONGs e empresas públicas e privadas na produção de tecnologias assistivas da comunidade externa;</span></p>
-<p style="text-align: justify;"><span style="font-family: helvetica, arial, sans-serif;">VII. Participar de formações continuadas promovidas pelo IFSP e outras instituições na área de educação inclusiva;</span></p>
-<p style="text-align: justify;"><span style="font-family: helvetica, arial, sans-serif;">VIII. Disseminar conhecimentos adquiridos por meio de formações continuadas no <em>campus</em>, propor e realizar capacitações em ações inclusivas para a comunidade;</span></p>
-<p style="text-align: justify;"><span style="font-family: helvetica, arial, sans-serif;">IX. Participar do planejamento das atividades didático-pedagógicas do <em>campus</em> e acompanhar o processo de ensino e aprendizagem dos estudantes acompanhados pelo Napne;</span></p>
-<p style="text-align: justify;"><span style="font-family: helvetica, arial, sans-serif;">X. Sugerir, apoiar, intermediar e implementar atividades e projetos no <em>campus</em>, que visem à discussão ou práticas para uma cultura inclusiva;</span></p>
-<p style="text-align: justify;"><span style="font-family: helvetica, arial, sans-serif;">XI. Sugerir, participar e acompanhar a implementação de políticas públicas de inclusão do IFSP;</span></p>
-<p style="text-align: justify;"><span style="font-family: helvetica, arial, sans-serif;">XII. Participar de eventos correlatos à área da inclusão no mundo do trabalho e dos que versem sobre a temática da inclusão escolar;</span></p>
-<p style="text-align: justify;"><span style="font-family: helvetica, arial, sans-serif;">XIII. Planejar a realização de eventos oficiais, de periodicidade anual, com a temática da inclusão escolar;</span></p>
-<p style="text-align: justify;"><span style="font-family: helvetica, arial, sans-serif;">XIV. Colaborar nos eventos oficiais do <em>campus</em>, aportando a temática da inclusão escolar e da formação integral dos estudantes, inclusive para o mundo do trabalho;</span></p>
-<p style="text-align: justify;"><span style="font-family: helvetica, arial, sans-serif;">XV. Motivar a realização de eventos oficiais anuais com a temática da inclusão escolar e do mundo do trabalho para as comunidades interna e externa, em parceria com a Assessoria de Ações Inclusivas;</span></p>
-<p style="text-align: justify;"><span style="font-family: helvetica, arial, sans-serif;">XVI. Estabelecer parcerias colaborativas com os docentes do <em>campus</em>, para delinear estratégias de acessibilidade para e durantes as aulas;</span></p>
-<p style="text-align: justify;"><span style="font-family: helvetica, arial, sans-serif;">XVII. Indicar o acréscimo, no Plano Individual de Trabalho Docente (PIT), em conjunto com a Coordenação de Curso e docente do componente curricular, carga horária, além da estabelecida em normativa vigente, para que possam elaborar materiais, metodologias específicas e atividades individuais ao estudantes acompanhados pelo Napne;</span></p>
-<p style="text-align: justify;"><span style="font-family: helvetica, arial, sans-serif;">XVIII. Caberá ao Napne acompanhar e auxiliar os setores no levantamento de possíveis casos de estudantes com necessidades educacionais específicas ao longo do processo pedagógico;</span></p>
-<p style="text-align: justify;"><span style="font-family: helvetica, arial, sans-serif;">XIX. Incentivar e pleitear projetos de ensino, pesquisa e extensão que envolvam os pressupostos de inclusão no IFSP;</span></p>
-<p style="text-align: justify;"><span style="font-family: helvetica, arial, sans-serif;">XX. Estimular a participação dos estudantes que compõem o PAEE nos projetos de ensino, pesquisa e extensão.</span></p>
-<p>{tab title="Equipe"}</p>
-<p style="text-align: justify;"><span style="font-family: helvetica, arial, sans-serif;">O Napne do <em>Campus</em> Boituva é composto atualmente por uma equipe multiprofissional formada por técnicos-administrativos e docentes do <em>campus,</em> além de contar com representações discentes e da comunidade externa.</span></p>
-<p style="text-align: justify;"><span style="font-family: helvetica, arial, sans-serif;"><strong> Coordenação: </strong>Elisangela Schmoller Luciano<br /><strong>Secretária: </strong>Miriam Cristina Peruzzi Soares Belote<br /><br /></span></p>
-<table id="wp-table-reloaded-id-6-no-1" class="wp-table-reloaded wp-table-reloaded-id-6" style="width: 100%; margin-left: auto; margin-right: auto;" border="1" cellspacing="0" cellpadding="2">
-<thead>
-<tr class="row-1" style="background-color: #194114; height: 19px;">
-<th class="column-1" style="border-color: #000000; vertical-align: middle; height: 19px;"><span style="font-family: helvetica, arial, sans-serif; font-size: 14pt;"><strong><span style="color: #ffffff;">Integrante</span></strong></span></th>
-<th class="column-2" style="border-color: #000000; vertical-align: middle; height: 19px;"><span style="font-family: helvetica, arial, sans-serif; font-size: 14pt;"><strong><span style="color: #ffffff;">Cargo/Representação</span></strong></span></th>
-</tr>
-</thead>
-<tbody>
-<tr class="row-3" style="background-color: #ebebeb; height: 18px;">
-<td class="column-1" style="border-color: #000000; vertical-align: middle; height: 18px; text-align: center;"><span style="font-family: helvetica, arial, sans-serif;">Elisangela Schmoller Luciano</span></td>
-<td class="column-2" style="border-color: #000000; vertical-align: middle; height: 18px; text-align: center;"><span style="font-family: helvetica, arial, sans-serif;">Coordenadora/Psicóloga</span></td>
-</tr>
-<tr class="row-4" style="height: 18px;">
-<td class="column-1" style="border-color: #000000; vertical-align: middle; height: 18px; text-align: center;"><span style="font-family: helvetica, arial, sans-serif;"> Alice Antônia Dondoni Neta</span></td>
-<td class="column-2" style="border-color: #000000; vertical-align: middle; height: 18px; text-align: center;"><span style="font-family: helvetica, arial, sans-serif;">Pedagoga</span></td>
-</tr>
-<tr class="row-5" style="background-color: #ebebeb; height: 18px;">
-<td class="column-1" style="border-color: #000000; vertical-align: middle; height: 18px; text-align: center;"><span style="font-family: helvetica, arial, sans-serif;"> Flávio Aparecido Pontes</span></td>
-<td class="column-2" style="border-color: #000000; vertical-align: middle; height: 18px; text-align: center;"><span style="font-family: helvetica, arial, sans-serif;">Diretor Adjunto Educacional</span></td>
-</tr>
-<tr class="row-6" style="height: 18px;">
-<td class="column-1" style="border-color: #000000; vertical-align: middle; height: 18px; text-align: center;"><span style="font-family: helvetica, arial, sans-serif;"> Lívia Pereira de Paula</span></td>
-<td class="column-2" style="border-color: #000000; vertical-align: middle; height: 18px; text-align: center;"><span style="font-family: helvetica, arial, sans-serif;">Assistente Social</span></td>
-</tr>
-<tr class="row-7" style="background-color: #ebebeb; height: 18px;">
-<td class="column-1" style="border-color: #000000; vertical-align: middle; height: 18px; text-align: center;"><span style="font-family: helvetica, arial, sans-serif;">Regiane Miranda de Andrade</span></td>
-<td class="column-2" style="border-color: #000000; vertical-align: middle; height: 18px; text-align: center;"><span style="font-family: helvetica, arial, sans-serif;">Técnica em Assuntos Educacionais</span></td>
-</tr>
-<tr class="row-7" style="height: 18px;">
-<td class="column-1" style="border-color: #000000; vertical-align: middle; height: 18px; text-align: center;"><span style="font-family: helvetica, arial, sans-serif;">Gabriella Goncalves Simoes Moreira</span></td>
-<td class="column-2" style="border-color: #000000; vertical-align: middle; height: 18px; text-align: center;"><span style="font-family: helvetica, arial, sans-serif;">Tradutor-intérprete de Libras-português</span></td>
-</tr>
-<tr class="row-7" style="background-color: #ebebeb; height: 18px;">
-<td class="column-1" style="border-color: #000000; vertical-align: middle; height: 18px; text-align: center;"><span style="font-family: helvetica, arial, sans-serif;">Hellen Cristine Silva Araujo</span></td>
-<td class="column-2" style="border-color: #000000; vertical-align: middle; height: 18px; text-align: center;"><span style="font-family: helvetica, arial, sans-serif;">Tradutor-intérprete de Libras-português</span></td>
-</tr>
-<tr class="row-7" style="height: 18px;">
-<td class="column-1" style="border-color: #000000; vertical-align: middle; height: 18px; text-align: center;"><span style="font-family: helvetica, arial, sans-serif;">Aline Calixto Eduardo</span></td>
-<td class="column-2" style="border-color: #000000; vertical-align: middle; height: 18px; text-align: center;"><span style="font-family: helvetica, arial, sans-serif;">Docente de Libras</span></td>
-</tr>
-<tr class="row-7" style="background-color: #ebebeb; height: 18px;">
-<td class="column-1" style="border-color: #000000; vertical-align: middle; height: 18px; text-align: center;"><span style="font-family: helvetica, arial, sans-serif;">Lucas Oliveira da Silva</span></td>
-<td class="column-2" style="border-color: #000000; vertical-align: middle; height: 18px; text-align: center;"><span style="font-family: helvetica, arial, sans-serif;">Representante Discente PAEE</span></td>
-</tr>
-<tr class="row-7" style="height: 18px;">
-<td class="column-1" style="border-color: #000000; vertical-align: middle; height: 18px; text-align: center;"><span style="font-family: helvetica, arial, sans-serif;">Sônia Batista de Oliveira Silva</span></td>
-<td class="column-2" style="border-color: #000000; vertical-align: middle; height: 18px; text-align: center;"><span style="font-family: helvetica, arial, sans-serif;">Representante Familiar PAEE</span></td>
-</tr>
-<tr class="row-7" style="background-color: #ebebeb; height: 18px;">
-<td class="column-1" style="border-color: #000000; vertical-align: middle; height: 18px; text-align: center;"><span style="font-family: helvetica, arial, sans-serif;">Ellen Fernanda Gomes de Souza</span></td>
-<td class="column-2" style="border-color: #000000; vertical-align: middle; height: 18px; text-align: center;"><span style="font-family: helvetica, arial, sans-serif;">Representante Docente</span></td>
-</tr>
-<tr class="row-7" style="height: 18px;">
-<td class="column-1" style="border-color: #000000; vertical-align: middle; height: 18px; text-align: center;"><span style="font-family: helvetica, arial, sans-serif;">Adriana Nascimento de Jesus</span></td>
-<td class="column-2" style="border-color: #000000; vertical-align: middle; height: 18px; text-align: center;"><span style="font-family: helvetica, arial, sans-serif;">Representante Docente</span></td>
-</tr>
-<tr class="row-7" style="background-color: #ebebeb; height: 12px;">
-<td class="column-1" style="border-color: #000000; vertical-align: middle; height: 12px; text-align: center;"><span style="font-family: helvetica, arial, sans-serif;">Andre Tome de Assis</span></td>
-<td class="column-2" style="border-color: #000000; vertical-align: middle; height: 12px; text-align: center;"><span style="font-family: helvetica, arial, sans-serif;">Representante Docente</span></td>
-</tr>
-<tr class="row-7" style="height: 18px;">
-<td class="column-1" style="border-color: #000000; vertical-align: middle; height: 18px; text-align: center;"><span style="font-family: helvetica, arial, sans-serif;">Ivan Douglas de Souza</span></td>
-<td class="column-2" style="border-color: #000000; vertical-align: middle; height: 18px; text-align: center;"><span style="font-family: helvetica, arial, sans-serif;">Representante Docente</span></td>
-</tr>
-<tr class="row-7" style="background-color: #ebebeb; height: 18px;">
-<td class="column-1" style="border-color: #000000; vertical-align: middle; height: 18px; text-align: center;"><span style="font-family: helvetica, arial, sans-serif;">Claudio Ferraz Zioli</span></td>
-<td class="column-2" style="border-color: #000000; vertical-align: middle; height: 18px; text-align: center;"><span style="font-family: helvetica, arial, sans-serif;">Representante Docente</span></td>
-</tr>
-<tr class="row-8" style="height: 18px;">
-<td class="column-1" style="border-color: #000000; vertical-align: middle; height: 18px; text-align: center;"><span style="font-family: helvetica, arial, sans-serif;">Anisio Alfredo da Silva Junior</span></td>
-<td class="column-2" style="border-color: #000000; vertical-align: middle; height: 18px; text-align: center;"><span style="font-family: helvetica, arial, sans-serif;">Representante Docente</span></td>
-</tr>
-<tr class="row-9" style="background-color: #ebebeb; height: 18px;">
-<td class="column-1" style="border-color: #000000; vertical-align: middle; height: 18px; text-align: center;"><span style="font-family: helvetica, arial, sans-serif;">Karine de Jesus Rodrigues Santana</span></td>
-<td class="column-2" style="border-color: #000000; vertical-align: middle; height: 18px; text-align: center;"><span style="font-family: helvetica, arial, sans-serif;">Representante Docente</span></td>
-</tr>
-<tr class="row-10" style="height: 18px;">
-<td class="column-1" style="border-color: #000000; vertical-align: middle; height: 18px; text-align: center;"><span style="font-family: helvetica, arial, sans-serif;">Cristiane Vega Parisella</span></td>
-<td class="column-2" style="border-color: #000000; vertical-align: middle; height: 18px; text-align: center;"><span style="font-family: helvetica, arial, sans-serif;">Representante da Coordenadoria de Registros Acadêmicos</span></td>
-</tr>
-<tr class="row-11" style="background-color: #ebebeb; height: 18px;">
-<td class="column-1" style="border-color: #000000; vertical-align: middle; height: 18px; text-align: center;"><span style="font-family: helvetica, arial, sans-serif;">Miriam Cristina Peruzzi Soares Belote</span></td>
-<td class="column-2" style="border-color: #000000; vertical-align: middle; height: 18px; text-align: center;"><span style="font-family: helvetica, arial, sans-serif;">Coordenadoria de Almoxarifado, Manutenção e Patrimônio (Secretária)</span></td>
-</tr>
-<tr class="row-12" style="height: 18px;">
-<td class="column-1" style="border-color: #000000; vertical-align: middle; height: 18px; text-align: center;"><span style="font-family: helvetica, arial, sans-serif;">Patricia da Costa Oliveira</span></td>
-<td class="column-2" style="border-color: #000000; vertical-align: middle; height: 18px; text-align: center;"><span style="font-family: helvetica, arial, sans-serif;">Representante da Coordenadoria de Extensão</span></td>
-</tr>
-<tr class="row-13" style="background-color: #ebebeb; height: 18px;">
-<td class="column-1" style="border-color: #000000; vertical-align: middle; height: 18px; text-align: center;"><span style="font-family: helvetica, arial, sans-serif;">Marcelo Monteiro</span></td>
-<td class="column-2" style="border-color: #000000; vertical-align: middle; height: 18px; text-align: center;"><span style="font-family: helvetica, arial, sans-serif;">Representante da Coordenadoria de Tecnologia da Informação</span></td>
-</tr>
-<tr class="row-15" style="height: 18px;">
-<td class="column-1" style="border-color: #000000; vertical-align: middle; height: 18px; text-align: center;"><span style="font-family: helvetica, arial, sans-serif;">Misael Sabino de Oliveira</span></td>
-<td class="column-2" style="border-color: #000000; vertical-align: middle; height: 18px; text-align: center;"><span style="font-family: helvetica, arial, sans-serif;">Representante da Coordenadoria de Apoio ao Ensino</span></td>
-</tr>
-<tr class="row-15" style="background-color: #ebebeb; height: 18px;">
-<td class="column-1" style="border-color: #000000; vertical-align: middle; height: 18px; text-align: center;"><span style="font-family: helvetica, arial, sans-serif;">Osiel Veigman Gomes</span></td>
-<td class="column-2" style="border-color: #000000; vertical-align: middle; height: 18px; text-align: center;"><span style="font-family: helvetica, arial, sans-serif;">Representante da Coordenadoria de Apoio ao Ensino</span></td>
-</tr>
-<tr class="row-15" style="height: 18px;">
-<td class="column-1" style="border-color: #000000; vertical-align: middle; height: 18px; text-align: center;"><span style="font-family: helvetica, arial, sans-serif;">Maria Irene Acquaviva de Carvalho</span></td>
-<td class="column-2" style="border-color: #000000; vertical-align: middle; height: 18px; text-align: center;"><span style="font-family: helvetica, arial, sans-serif;">Representante da Coordenadoria de Biblioteca</span></td>
-</tr>
-<tr class="row-15" style="background-color: #ebebeb; height: 18px;">
-<td class="column-1" style="border-color: #000000; vertical-align: middle; height: 18px; text-align: center;"><span style="font-family: helvetica, arial, sans-serif;"> Felipe Gobo Bruno</span></td>
-<td class="column-2" style="border-color: #000000; vertical-align: middle; height: 18px; text-align: center;"><span style="font-family: helvetica, arial, sans-serif;">Representante da Coordenadoria de Apoio a Direção</span></td>
-</tr>
-<tr class="row-15" style="height: 18px;">
-<td class="column-1" style="border-color: #000000; vertical-align: middle; height: 18px; text-align: center;"><span style="font-family: helvetica, arial, sans-serif;"> Rafael Augusto Rocha Maia</span></td>
-<td class="column-2" style="border-color: #000000; vertical-align: middle; height: 18px; text-align: center;"><span style="font-family: helvetica, arial, sans-serif;">Diretoria Adjunta de Administração</span></td>
-</tr>
-<tr class="row-15" style="background-color: #ebebeb; height: 18px;">
-<td class="column-1" style="border-color: #000000; vertical-align: middle; height: 18px; text-align: center;"><span style="font-family: helvetica, arial, sans-serif;">Samantha Aranda Carlos</span></td>
-<td class="column-2" style="border-color: #000000; vertical-align: middle; height: 18px; text-align: center;"><span style="font-family: helvetica, arial, sans-serif;">Representante Estudantil</span></td>
-</tr>
-<tr class="row-15" style="height: 18px;">
-<td class="column-1" style="border-color: #000000; vertical-align: middle; height: 18px; text-align: center;"><span style="font-family: helvetica, arial, sans-serif;">Micheli Cristina de Lima</span></td>
-<td class="column-2" style="border-color: #000000; vertical-align: middle; height: 18px; text-align: center;"><span style="font-family: helvetica, arial, sans-serif;">Representante da Comunidade Externa</span></td>
-</tr>
-</tbody>
-</table>
-<p> </p>
-<p style="text-align: justify;"><span style="font-family: helvetica, arial, sans-serif;"><strong>Portaria de Nomeação: <a href="https://drive.google.com/file/d/1Hgiy4f1rDDP0rTp6ykCoyzLOpUJMwqu8/view?usp=drive_link" target="_blank" rel="noopener noreferrer">Portaria nº 53/2025, de 21 de agosto de 2025.</a></strong></span></p>
-<p>{tab title="Público-Alvo"}</p>
-<p style="text-align: justify;"><span style="font-family: helvetica, arial, sans-serif;">Constitui-se público-alvo das ações inclusivas do Napne Campus Boituva os estudantes PAEE, conforme legislação vigente. Estudantes que apresentem alguma(as) das condições abaixo:</span></p>
-<ul style="text-align: justify;">
-<li><span style="font-size: 10pt; font-family: helvetica, arial, sans-serif;">Surdez</span></li>
-<li><span style="font-size: 10pt; font-family: helvetica, arial, sans-serif;">Cegueira</span></li>
-<li><span style="font-size: 10pt; font-family: helvetica, arial, sans-serif;">Deficiência múltipla</span></li>
-<li><span style="font-size: 10pt; font-family: helvetica, arial, sans-serif;">Deficiência física</span></li>
-<li><span style="font-size: 10pt; font-family: helvetica, arial, sans-serif;">Altas habilidades/superdotação</span></li>
-<li><span style="font-size: 10pt; font-family: helvetica, arial, sans-serif;">Deficiência Intelectual</span></li>
-<li><span style="font-size: 10pt; font-family: helvetica, arial, sans-serif;">Deficiência auditiva</span></li>
-<li><span style="font-size: 10pt; font-family: helvetica, arial, sans-serif;">Baixa visão</span></li>
-<li><span style="font-size: 10pt; font-family: helvetica, arial, sans-serif;">Autismo ou outro Transtorno Global do Desenvolvimento</span></li>
-<li><span style="font-size: 10pt; font-family: helvetica, arial, sans-serif;">Surdocegueira</span></li>
-<li><span style="font-size: 10pt; font-family: helvetica, arial, sans-serif;">Outras necessidades específicas.</span></li>
-</ul>
-<p>{tab title="Legislação"}</p>
-<div id="legislacao" class="tab-pane rl_tabs-pane nn_tabs-pane green">
-<p style="text-align: justify;"><span style="font-family: helvetica, arial, sans-serif;"><strong>Legislação Institucional – IFSP:</strong></span></p>
-<ul style="text-align: justify;">
-<li><span style="font-size: 10pt; font-family: helvetica, arial, sans-serif;"><a href="https://drive.ifsp.edu.br/s/sjtLYKEiXn7axhE" target="_blank" rel="noopener noreferrer">Portaria n° 38, de 16/02/2022</a> – Dispõe sobre o regulamento do Núcleo de Apoio às Pessoas com Necessidades Educacionais Específicas (Napne);</span></li>
-<li><span style="font-size: 10pt; font-family: helvetica, arial, sans-serif;"><a href="https://drive.ifsp.edu.br/s/Nus9EcYrdvpTreY" target="_blank" rel="noopener noreferrer">Instrução Normativa PRE n° 1, de 20/03/2017</a> Estabelece orientações para identificação e acompanhamento, pelo Napne, do estudante com necessidades específicas.</span></li>
-<li><span style="font-size: 10pt; font-family: helvetica, arial, sans-serif;"><a href="https://drive.ifsp.edu.br/s/KAJPvLogZ1uzXBH" target="_blank" rel="noopener noreferrer">Guia Materiais Acessíveis – Elaboração de materiais educativos acessíveis</a></span></li>
-</ul>
-<p style="text-align: justify;"><span style="font-family: helvetica, arial, sans-serif;"><strong>Legislação Nacional:</strong></span></p>
-<ul>
-<li style="font-weight: 400;"><span style="font-weight: 400; font-size: 10pt; font-family: helvetica, arial, sans-serif;"><a href="https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2021/lei/l14191.htm" target="_blank" rel="noopener noreferrer">Lei n° 14.191 (2021)</a> - que insere a Educação Bilíngue de Surdos na Lei Brasileira de Diretrizes e Bases da Educação Nacional.</span></li>
-<li style="font-weight: 400;"><span style="font-weight: 400; font-size: 10pt; font-family: helvetica, arial, sans-serif;"><a href="https://www.planalto.gov.br/ccivil_03/_Ato2023-2026/2023/Lei/L14704.htm" target="_blank" rel="noopener noreferrer">Lei nº 14.704 (2023)</a> - altera a Lei nº 12.319, de 1º de setembro de 2010, para dispor sobre o exercício profissional e as condições de trabalho do profissional tradutor, intérprete e guia-intérprete da Língua Brasileira de Sinais (Libras).</span></li>
-</ul>
-<p style="text-align: justify;"><span style="font-family: helvetica, arial, sans-serif;"><strong>Referências Nacionais:</strong></span></p>
-<ul style="text-align: justify;">
-<li><span style="font-size: 10pt; font-family: helvetica, arial, sans-serif;"><a href="http://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm" target="_blank" rel="noopener noreferrer">Constituição da República Federativa do Brasil</a> (1988) - No artigo 208, estabelece que é dever do Estado garantir “atendimento educacional especializado aos portadores de deficiência, preferencialmente na rede regular de ensino”;</span></li>
-<li><span style="font-size: 10pt; font-family: helvetica, arial, sans-serif;"><a href="http://www.planalto.gov.br/ccivil_03/leis/L7853.htm" target="_blank" rel="noopener noreferrer">Lei nº 7.853</a> (1989) - Dispõe sobre o apoio às pessoas portadoras de deficiência;</span></li>
-<li><span style="font-size: 10pt; font-family: helvetica, arial, sans-serif;"><a href="http://www.planalto.gov.br/ccivil_03/leis/l8069.htm" target="_blank" rel="noopener noreferrer">Lei nº 8.069</a> (1990) - Estatuto da Criança e do Adolescente;</span></li>
-<li><span style="font-size: 10pt; font-family: helvetica, arial, sans-serif;"><a href="http://www.planalto.gov.br/ccivil_03/leis/l9394.htm" target="_blank" rel="noopener noreferrer">Lei nº 9.394</a> (1996) - Lei de Diretrizes e Bases da Educação Nacional;</span></li>
-<li><span style="font-size: 10pt; font-family: helvetica, arial, sans-serif;"><a href="http://www.planalto.gov.br/ccivil_03/decreto/D3298.htm" target="_blank" rel="noopener noreferrer">Decreto nº 3.298</a> (1999) - Regulamenta a Lei nº7.853 e dispõe sobre a Política Nacional para a Integração da Pessoa Portadora de Deficiência;</span></li>
-<li><span style="font-size: 10pt; font-family: helvetica, arial, sans-serif;"><a href="http://www.planalto.gov.br/ccivil_03/leis/l10048.htm" target="_blank" rel="noopener noreferrer">Lei nº 10.048</a> (2000) - Dá prioridade de atendimento às pessoas que especifica, dentre elas pessoas com deficiência;</span></li>
-<li><span style="font-size: 10pt; font-family: helvetica, arial, sans-serif;"><a href="http://www.planalto.gov.br/ccivil_03/LEIS/L10098.htm" target="_blank" rel="noopener noreferrer">Lei nº 10.098</a> (2000) - Estabelece normas gerais e critérios básicos para a promoção da acessibilidade das pessoas portadoras de deficiência ou com mobilidade reduzida;</span></li>
-<li><span style="font-size: 10pt; font-family: helvetica, arial, sans-serif;"><a href="http://portal.mec.gov.br/seesp/arquivos/pdf/diretrizes.pdf" target="_blank" rel="noopener noreferrer">Diretrizes Nacionais para a Educação Especial na Educação Básica</a> (2001);</span></li>
-<li><span style="font-size: 10pt; font-family: helvetica, arial, sans-serif;"><a href="http://portal.mec.gov.br/cne/arquivos/pdf/rcp01_02.pdf" target="_blank" rel="noopener noreferrer">Resolução CNE/CP Nº1</a> (2002) - Institui Diretrizes Curriculares Nacionais para a Formação de Professores da Educação Básica, em nível superior, curso de licenciatura, de graduação plena;</span></li>
-<li><span style="font-size: 10pt; font-family: helvetica, arial, sans-serif;"><a href="http://www.planalto.gov.br/ccivil_03/leis/2002/l10436.htm" target="_blank" rel="noopener noreferrer">Lei nº 10.436</a> (2002) - Dispõe sobre a Língua Brasileira de Sinais - Libras;</span></li>
-<li><span style="font-size: 10pt; font-family: helvetica, arial, sans-serif;"><a href="http://www.planalto.gov.br/ccivil_03/_ato2004-2006/2004/decreto/d5296.htm" target="_blank" rel="noopener noreferrer">Decreto nº 5.296</a> (2004) - Regulamenta as normas gerais e critérios básicos para a promoção da acessibilidade das pessoas portadoras de deficiência ou com mobilidade reduzida;</span></li>
-<li><span style="font-size: 10pt; font-family: helvetica, arial, sans-serif;"><a href="http://www.planalto.gov.br/ccivil_03/_Ato2004-2006/2005/Decreto/D5626.htm" target="_blank" rel="noopener noreferrer">Decreto nº 5.626</a> (2005) - Regulamenta a Lei nº 10.436, que dispõe sobre a Língua Brasileira de Sinais - Libras;</span></li>
-<li><span style="font-size: 10pt; font-family: helvetica, arial, sans-serif;"><a href="http://portal.mec.gov.br/docman/2191-plano-nacional-pdf/file" target="_blank" rel="noopener noreferrer">Plano Nacional de Educação em Direitos Humanos</a> (2007);</span></li>
-<li><span style="font-size: 10pt; font-family: helvetica, arial, sans-serif;"><a href="http://portal.mec.gov.br/seesp/arquivos/pdf/politica.pdf" target="_blank" rel="noopener noreferrer">Política Nacional de Educação Especial na Perspectiva da Educação Inclusiva</a> (2008);</span></li>
-<li><span style="font-size: 10pt; font-family: helvetica, arial, sans-serif;"><a href="http://portal.mec.gov.br/dmdocuments/rceb004_09.pdf" target="_blank" rel="noopener noreferrer">Resolução Nº 4 CNE/CEB</a> (2009) - Institui Diretrizes Operacionais para o Atendimento Educacional Especializado na Educação Básica, modalidade Educação Especial;</span></li>
-<li><span style="font-size: 10pt; font-family: helvetica, arial, sans-serif;"><a href="http://www.planalto.gov.br/ccivil_03/_ato2011-2014/2011/decreto/d7611.htm" target="_blank" rel="noopener noreferrer">Decreto nº 7.611</a> (2011) - Dispõe sobre a educação especial e o atendimento educacional especializado;</span></li>
-<li><span style="font-size: 10pt; font-family: helvetica, arial, sans-serif;"><a href="http://www.planalto.gov.br/ccivil_03/_ato2011-2014/2012/lei/l12764.htm" target="_blank" rel="noopener noreferrer">Lei nº 12.764</a> (2012) - Institui a Política Nacional de Proteção dos Direitos da Pessoa com Transtorno do Espectro Autista;</span></li>
-<li><span style="font-size: 10pt; font-family: helvetica, arial, sans-serif;"><a href="http://portal.mec.gov.br/index.php?option=com_docman&amp;view=download&amp;alias=15898-nott04-secadi-dpee-23012014&amp;category_slug=julho-2014-pdf&amp;Itemid=30192" target="_blank" rel="noopener noreferrer">Nota Técnica nº 04 / 2014 / MEC / SECADI / DPEE</a> - Orientação quanto a documentos comprobatórios de alunos com deficiência, transtornos globais do desenvolvimento e altas habilidades/superdotação no Censo Escolar;</span></li>
-<li><span style="font-size: 10pt; font-family: helvetica, arial, sans-serif;"><a href="http://www.planalto.gov.br/CCIVIL_03/_Ato2011-2014/2014/Lei/L13005.htm" target="_blank" rel="noopener noreferrer">Plano Nacional de Educação</a> (2014);</span></li>
-<li><span style="font-size: 10pt; font-family: helvetica, arial, sans-serif;"><a href="http://www.planalto.gov.br/ccivil_03/_ato2015-2018/2015/lei/l13146.htm" target="_blank" rel="noopener noreferrer">Lei nº 13.146</a> (2015) - Institui a Lei Brasileira de Inclusão da Pessoa com Deficiência (Estatuto da Pessoa com Deficiência);</span></li>
-<li><span style="font-size: 10pt; font-family: helvetica, arial, sans-serif;"><a href="http://basenacionalcomum.mec.gov.br/images/BNCC_EI_EF_110518_versaofinal_site.pdf" target="_blank" rel="noopener noreferrer">Base Nacional Comum Curricular</a> (2018);</span></li>
-<li><span style="font-size: 10pt; font-family: helvetica, arial, sans-serif;"><a href="http://www.in.gov.br/materia/-/asset_publisher/Kujrw0TZC2Mb/content/id/57633286" target="_blank" rel="noopener noreferrer">Decreto nº 9.465</a> (2019) - Aprova a Estrutura Regimental e o Quadro Demonstrativo dos Cargos em Comissão e das Funções de Confiança do Ministério da Educação, criando a Secretaria de Modalidades Especializadas de Educação, extinguindo a Secretaria de Educação Continuada, Alfabetização, Diversidade e Inclusão (Secadi). A nova pasta é composta por três frentes: Diretoria de Acessibilidade, Mobilidade, Inclusão e Apoio a Pessoas com Deficiência; Diretoria de Políticas de Educação Bilíngue de Surdos; e Diretoria de Políticas para Modalidades Especializadas de Educação e Tradições Culturais Brasileiras.</span></li>
-</ul>
-<p style="text-align: justify;"><span style="font-family: helvetica, arial, sans-serif;"><strong>Legislação Internacional:</strong></span></p>
-<ul style="text-align: justify;">
-<li><span style="font-size: 10pt; font-family: helvetica, arial, sans-serif;"><a href="https://unesdoc.unesco.org/ark:/48223/pf0000086291_por" target="_blank" rel="noopener noreferrer">Declaração Mundial de Educação Para Todos</a> (1990);</span></li>
-<li><span style="font-size: 10pt; font-family: helvetica, arial, sans-serif;"><a href="http://portal.mec.gov.br/seesp/arquivos/pdf/salamanca.pdf" target="_blank" rel="noopener noreferrer">Declaração de Salamanca</a> (1994) - Sobre Princípios, Políticas e Práticas na Área das Necessidades Educativas Especiais;</span></li>
-<li><span style="font-size: 10pt; font-family: helvetica, arial, sans-serif;"><a href="http://www.planalto.gov.br/ccivil_03/decreto/2001/D3956.htm" target="_blank" rel="noopener noreferrer">Decreto nº 3.956</a> (2001) - Promulga a Convenção Interamericana para a Eliminação de Todas as Formas de Discriminação contra as Pessoas Portadoras de Deficiência;</span></li>
-<li><span style="font-size: 10pt; font-family: helvetica, arial, sans-serif;"><a href="http://legislacao.planalto.gov.br/legisla/legislacao.nsf/Viw_Identificacao/DEC 6.949-2009?OpenDocument" target="_blank" rel="noopener noreferrer">Decreto nº 6.949</a> (2009) - Promulga a Convenção Internacional sobre os Direitos das Pessoas com Deficiência e seu Protocolo Facultativo, assinados em Nova York, em 30 de março de 2007;</span></li>
-<li><span style="font-size: 10pt; font-family: helvetica, arial, sans-serif;"><a href="https://unesdoc.unesco.org/ark:/48223/pf0000243278_por" target="_blank" rel="noopener noreferrer">Declaração de Incheon</a> (2015) - Rumo a uma educação de qualidade inclusiva e equitativa e à educação ao longo da vida para todos;</span></li>
-<li><span style="font-size: 10pt; font-family: helvetica, arial, sans-serif;"><a href="http://www.itamaraty.gov.br/images/ed_desenvsust/20160119-ODS.pdf" target="_blank" rel="noopener noreferrer">Objetivos de Desenvolvimento Sustentável</a> (2015) - Propõe como objetivo assegurar a educação inclusiva e equitativa de qualidade, e promover oportunidades de aprendizagem ao longo da vida para todos.</span></li>
-</ul>
+<div style="display: flex; flex-wrap: wrap; gap: 14px; justify-content: space-between; width: 100%; box-sizing: border-box; background-color: transparent; padding: 10px; font-family: Arial, sans-serif; font-size: 14px;">
+
+  <!-- Card de Contato -->
+  <div style="display: flex; align-items: center; width: 100%; padding: 14px 18px; background-color: #f5f5f5; border: 1px solid #e0e0e0; border-left: 5px solid #757575; border-radius: 8px; box-shadow: 0 2px 5px rgba(0,0,0,0.04); box-sizing: border-box;">
+    <span style="display: inline-block;">
+      <span style="display: block; font-family: Arial, sans-serif; font-size: 14px; font-weight: bold; color: #616161; text-transform: uppercase; margin-bottom: 4px;">Contato</span>
+      <span style="display: block; font-family: Arial, sans-serif; font-size: 14px; color: #000000; line-height: 1.4;">
+        <strong>E-mail:</strong> <a href="mailto:napne.btv@ifsp.edu.br" style="color: #000000; text-decoration: none;">napne.btv@ifsp.edu.br</a> &nbsp;|&nbsp; 
+        <strong>Telefone:</strong> <a href="tel:1534146918" style="color: #000000; text-decoration: none;">(15) 3414-6918</a>
+      </span>
+    </span>
+  </div>
+
+  <!-- 1. Apresentação -->
+  <a href="#apresentacao" style="display: flex; align-items: center; justify-content: space-between; width: 100%; min-width: 280px; max-width: 48%; padding: 14px 18px; background-color: #ffffff; border: 1px solid #e0e0e0; border-left: 5px solid #2E8B57; border-radius: 8px; box-shadow: 0 2px 5px rgba(0,0,0,0.04); text-decoration: none; box-sizing: border-box; flex: 1 1 280px;">
+    <span style="display: inline-block;">
+      <span style="display: block; font-family: Arial, sans-serif; font-size: 14px; font-weight: bold; color: #2E8B57; text-transform: uppercase;">Apresentação</span>
+      <span style="display: block; font-family: Arial, sans-serif; font-size: 14px; color: #000000; line-height: 1.3;">Visão geral, objetivos institucionais e diretrizes gerais dos serviços oferecidos.</span>
+    </span>
+  </a>
+
+  <!-- 2. Atribuições -->
+  <a href="#atribuicoes" style="display: flex; align-items: center; justify-content: space-between; width: 100%; min-width: 280px; max-width: 48%; padding: 14px 18px; background-color: #ffffff; border: 1px solid #e0e0e0; border-left: 5px solid #2E8B57; border-radius: 8px; box-shadow: 0 2px 5px rgba(0,0,0,0.04); text-decoration: none; box-sizing: border-box; flex: 1 1 280px;">
+    <span style="display: inline-block;">
+      <span style="display: block; font-family: Arial, sans-serif; font-size: 14px; font-weight: bold; color: #2E8B57; text-transform: uppercase;">Atribuições</span>
+      <span style="display: block; font-family: Arial, sans-serif; font-size: 14px; color: #000000; line-height: 1.3;">Funções, responsabilidades e escopo de atuação técnica e pedagógica.</span>
+    </span>
+  </a>
+
+  <!-- 3. Equipe -->
+  <a href="#equipe" style="display: flex; align-items: center; justify-content: space-between; width: 100%; min-width: 280px; max-width: 48%; padding: 14px 18px; background-color: #ffffff; border: 1px solid #e0e0e0; border-left: 5px solid #2E8B57; border-radius: 8px; box-shadow: 0 2px 5px rgba(0,0,0,0.04); text-decoration: none; box-sizing: border-box; flex: 1 1 280px;">
+    <span style="display: inline-block;">
+      <span style="display: block; font-family: Arial, sans-serif; font-size: 14px; font-weight: bold; color: #2E8B57; text-transform: uppercase;">Equipe</span>
+      <span style="display: block; font-family: Arial, sans-serif; font-size: 14px; color: #000000; line-height: 1.3;">Profissionais responsáveis, especialidades e canais de contato direto.</span>
+    </span>
+  </a>
+
+  <!-- 4. Público-Alvo -->
+  <a href="#publico-alvo" style="display: flex; align-items: center; justify-content: space-between; width: 100%; min-width: 280px; max-width: 48%; padding: 14px 18px; background-color: #ffffff; border: 1px solid #e0e0e0; border-left: 5px solid #2E8B57; border-radius: 8px; box-shadow: 0 2px 5px rgba(0,0,0,0.04); text-decoration: none; box-sizing: border-box; flex: 1 1 280px;">
+    <span style="display: inline-block;">
+      <span style="display: block; font-family: Arial, sans-serif; font-size: 14px; font-weight: bold; color: #2E8B57; text-transform: uppercase;">Público-Alvo</span>
+      <span style="display: block; font-family: Arial, sans-serif; font-size: 14px; color: #000000; line-height: 1.3;">Perfil dos estudantes e usuários atendidos pelas ações de inclusão e apoio.</span>
+    </span>
+  </a>
+
+  <!-- 5. Legislação -->
+  <a href="#legislacao" style="display: flex; align-items: center; justify-content: space-between; width: 100%; min-width: 280px; max-width: 48%; padding: 14px 18px; background-color: #ffffff; border: 1px solid #e0e0e0; border-left: 5px solid #2E8B57; border-radius: 8px; box-shadow: 0 2px 5px rgba(0,0,0,0.04); text-decoration: none; box-sizing: border-box; flex: 1 1 280px;">
+    <span style="display: inline-block;">
+      <span style="display: block; font-family: Arial, sans-serif; font-size: 14px; font-weight: bold; color: #2E8B57; text-transform: uppercase;">Legislação</span>
+      <span style="display: block; font-family: Arial, sans-serif; font-size: 14px; color: #000000; line-height: 1.3;">Marcos legais, decretos, portarias e normas técnicas aplicáveis.</span>
+    </span>
+  </a>
+
+  <!-- 6. Plano Educacional Individualizado -->
+  <a href="#pei" style="display: flex; align-items: center; justify-content: space-between; width: 100%; min-width: 280px; max-width: 48%; padding: 14px 18px; background-color: #ffffff; border: 1px solid #e0e0e0; border-left: 5px solid #2E8B57; border-radius: 8px; box-shadow: 0 2px 5px rgba(0,0,0,0.04); text-decoration: none; box-sizing: border-box; flex: 1 1 280px;">
+    <span style="display: inline-block;">
+      <span style="display: block; font-family: Arial, sans-serif; font-size: 14px; font-weight: bold; color: #2E8B57; text-transform: uppercase;">Plano Educacional Individualizado</span>
+      <span style="display: block; font-family: Arial, sans-serif; font-size: 14px; color: #000000; line-height: 1.3;">Modelos, diretrizes de elaboração, metas de aprendizagem e acompanhamento (PEI).</span>
+    </span>
+  </a>
+
+  <!-- 7. Conteúdos Recomendados -->
+  <a href="#conteudos-recomendados" style="display: flex; align-items: center; justify-content: space-between; width: 100%; min-width: 280px; max-width: 48%; padding: 14px 18px; background-color: #ffffff; border: 1px solid #e0e0e0; border-left: 5px solid #2E8B57; border-radius: 8px; box-shadow: 0 2px 5px rgba(0,0,0,0.04); text-decoration: none; box-sizing: border-box; flex: 1 1 280px;">
+    <span style="display: inline-block;">
+      <span style="display: block; font-family: Arial, sans-serif; font-size: 14px; font-weight: bold; color: #2E8B57; text-transform: uppercase;">Conteúdos Recomendados</span>
+      <span style="display: block; font-family: Arial, sans-serif; font-size: 14px; color: #000000; line-height: 1.3;">Artigos, materiais pedagógicos, guias instrucionais e referências formativas.</span>
+    </span>
+  </a>
+
+  <!-- 8. Aplicativos Recomendados -->
+  <a href="#aplicativos-recomendados" style="display: flex; align-items: center; justify-content: space-between; width: 100%; min-width: 280px; max-width: 48%; padding: 14px 18px; background-color: #ffffff; border: 1px solid #e0e0e0; border-left: 5px solid #2E8B57; border-radius: 8px; box-shadow: 0 2px 5px rgba(0,0,0,0.04); text-decoration: none; box-sizing: border-box; flex: 1 1 280px;">
+    <span style="display: inline-block;">
+      <span style="display: block; font-family: Arial, sans-serif; font-size: 14px; font-weight: bold; color: #2E8B57; text-transform: uppercase;">Aplicativos Recomendados</span>
+      <span style="display: block; font-family: Arial, sans-serif; font-size: 14px; color: #000000; line-height: 1.3;">Ferramentas de tecnologia assistiva, softwares de acessibilidade e recursos digitais.</span>
+    </span>
+  </a>
+
 </div>
-<div class="tab-pane rl_tabs-pane nn_tabs-pane green" style="text-align: justify;"> </div>
-<p>{tab title="PEI"}</p>
-<p><span style="font-family: helvetica, arial, sans-serif;"><b>PEI - Plano Educacional Individualizado</b></span></p>
-<p><span style="font-family: helvetica, arial, sans-serif;"><span style="font-weight: 400;">O Plano Educacional Individualizado, mais conhecido pela sigla PEI, é uma ferramenta fundamental para garantir a inclusão de estudantes com deficiência e necessidades específicas no processo educacional. Conforme o Art. 58 da LDB, entende-se por educação especial educandos com deficiência, transtornos globais do desenvolvimento, altas habilidades ou superdotação, </span><span style="font-weight: 400;">ou com dificuldades de aprendizagem.</span></span></p>
-<p><span style="font-weight: 400; font-family: helvetica, arial, sans-serif;">O PEI é um plano personalizado que toma como base avaliações aprofundadas dos pontos fortes dos discentes, como também das necessidades que afetam suas habilidades ou comportamentos para aprender, proporcionando-lhes uma educação de qualidade e adaptada às suas competências e limitações.</span></p>
-<p><span style="font-weight: 400; font-family: helvetica, arial, sans-serif;">A importância desse plano reside em sua capacidade de promover a inclusão e a igualdade de oportunidades para todos os estudantes, independentemente de suas deficiências ou necessidades específicas. Ao desenvolver um plano educacional individualizado, os profissionais da educação podem criar estratégias para superar os desafios e potencializar as habilidades desses alunos.</span></p>
-<p><span style="font-weight: 400; font-family: helvetica, arial, sans-serif;">A efetiva aplicação do PEI depende de uma abordagem colaborativa e interdisciplinar. É fundamental que todos os envolvidos estejam comprometidos em trabalhar juntos para garantir que este documento seja implementado de forma eficaz e que os objetivos estabelecidos sejam alcançados.</span></p>
-<p><span style="font-weight: 400; font-family: helvetica, arial, sans-serif;">Neste contexto, é essencial discutir a relevância e a execução do PEI, destacando seus benefícios e desafios, bem como as estratégias para superar os obstáculos e garantir o sucesso educacional de todos os alunos.</span></p>
-<p>{tab title="Sites sobre Inclusão e Acessibilidade"}</p>
-<p><span style="font-family: helvetica, arial, sans-serif;">SURDEZ E LIBRAS</span></p>
-<ul>
-<li style="font-weight: 400;"><span style="font-weight: 400; font-size: 10pt; font-family: helvetica, arial, sans-serif;"><a href="https://cronicasdasurdez.com/" target="_blank" rel="noopener noreferrer">https://cronicasdasurdez.com/</a> <br /></span></li>
-<li style="font-weight: 400;"><span style="font-weight: 400; font-size: 10pt; font-family: helvetica, arial, sans-serif;"><a href="https://www.amigodosurdo.com/" target="_blank" rel="noopener noreferrer">https://www.amigodosurdo.com/</a> <br /></span></li>
-<li style="font-weight: 400;"><span style="font-weight: 400; font-size: 10pt; font-family: helvetica, arial, sans-serif;"><a href="https://www.libras.com.br/" target="_blank" rel="noopener noreferrer">https://www.libras.com.br/</a> <br /></span></li>
-<li style="font-weight: 400;"><span style="font-weight: 400; font-size: 10pt; font-family: helvetica, arial, sans-serif;"><a href="https://www.librasol.com.br/" target="_blank" rel="noopener noreferrer">https://www.librasol.com.br/</a> <br /></span></li>
-<li style="font-weight: 400;"><span style="font-weight: 400; font-size: 10pt; font-family: helvetica, arial, sans-serif;"><a href="https://www.gov.br/ines/pt-br" target="_blank" rel="noopener noreferrer">https://www.gov.br/ines/pt-br</a> <br /></span></li>
-<li style="font-weight: 400;"><span style="font-weight: 400; font-family: helvetica, arial, sans-serif;"><span style="font-size: 10pt;"><a href="http://www.acessibilidadebrasil.org.br/libras_3/" target="_blank" rel="noopener noreferrer">http://www.acessibilidadebrasil.org.br/libras_3/</a> </span><br /></span></li>
-</ul>
-<p><span style="font-family: helvetica, arial, sans-serif;">TEA - TRANSTORNO DO ESPECTRO AUTISTA</span></p>
-<ul>
-<li style="font-weight: 400;"><span style="font-weight: 400; font-size: 10pt; font-family: helvetica, arial, sans-serif;"><a href="https://ama.org.br/site/autismo/" target="_blank" rel="noopener noreferrer">https://ama.org.br/site/autismo/</a>  <br /></span></li>
-<li style="font-weight: 400;"><span style="font-weight: 400; font-size: 10pt; font-family: helvetica, arial, sans-serif;"><a href="https://www.conexasaude.com.br/blog/tipos-de-autismo/" target="_blank" rel="noopener noreferrer">https://www.conexasaude.com.br/blog/tipos-de-autismo/</a>  <br /></span></li>
-<li style="font-weight: 400;"><span style="font-weight: 400; font-size: 10pt; font-family: helvetica, arial, sans-serif;"><a href="https://www.autismspeaks.org/" target="_blank" rel="noopener noreferrer">https://www.autismspeaks.org/</a>  <br /></span></li>
-<li style="font-weight: 400;"><span style="font-weight: 400; font-size: 10pt; font-family: helvetica, arial, sans-serif;"><a href="https://www.who.int/news-room/fact-sheets/detail/autism-spectrum-disorders" target="_blank" rel="noopener noreferrer">https://www.who.int/news-room/fact-sheets/detail/autism-spectrum-disorders</a>  <br /></span></li>
-<li style="font-weight: 400;"><span style="font-weight: 400; font-size: 10pt; font-family: helvetica, arial, sans-serif;"><a href="https://autismsociety.org/the-autism-experience/" target="_blank" rel="noopener noreferrer">https://autismsociety.org/the-autism-experience/</a>   <br /></span></li>
-<li style="font-weight: 400;"><span style="font-weight: 400; font-size: 10pt; font-family: helvetica, arial, sans-serif;"><a href="https://www.autism.org.uk/advice-and-guidance/what-is-autism" target="_blank" rel="noopener noreferrer">https://www.autism.org.uk/advice-and-guidance/what-is-autism</a> <br /></span></li>
-<li style="font-weight: 400;"><span style="font-weight: 400; font-size: 10pt; font-family: helvetica, arial, sans-serif;"><a href="https://www.amesuamente.org.br/blog/autismo-na-escola-a-problematica-por-tras-da-inclusao/" target="_blank" rel="noopener noreferrer">https://www.amesuamente.org.br/blog/autismo-na-escola-a-problematica-por-tras-da-inclusao/</a>  <br /></span></li>
-<li style="font-weight: 400;"><span style="font-weight: 400; font-family: helvetica, arial, sans-serif;"><span style="font-size: 10pt;"><a href="https://fazeducacao.com.br/autismo-na-escola-6-praticas-para-apoiar-a-aprendizagem-de-alunos-com-tea/" target="_blank" rel="noopener noreferrer">https://fazeducacao.com.br/autismo-na-escola-6-praticas-para-apoiar-a-aprendizagem-de-alunos-com-tea/</a> </span><br /></span></li>
-</ul>
-<p><span style="font-family: helvetica, arial, sans-serif;">DI - DEFICIÊNCIA INTELECTUAL</span></p>
-<ul>
-<li style="font-weight: 400;"><span style="font-weight: 400; font-size: 10pt; font-family: helvetica, arial, sans-serif;"><a href="https://institutoneurosaber.com.br/artigos/deficiencia-intelectual-e-suas-comorbidades-compreendendo-os-desafios-e-solucoes/" target="_blank" rel="noopener noreferrer">https://institutoneurosaber.com.br/artigos/deficiencia-intelectual-e-suas-comorbidades-compreendendo-os-desafios-e-solucoes/</a>  <br /></span></li>
-<li style="font-weight: 400;"><span style="font-weight: 400; font-size: 10pt; font-family: helvetica, arial, sans-serif;"><a href="https://novaescola.org.br/conteudo/271/o-que-e-deficiencia-intelectual?gad_source=1&amp;gclid=" target="_blank" rel="noopener noreferrer">https://novaescola.org.br/conteudo/271/o-que-e-deficiencia-intelectual?gad_source=1&amp;gclid=</a>  <br /></span></li>
-<li style="font-weight: 400;"><span style="font-weight: 400; font-size: 10pt; font-family: helvetica, arial, sans-serif;"><a href="https://institutoitard.com.br/como-trabalhar-com-alunos-com-deficiencia-intelectual/" target="_blank" rel="noopener noreferrer">https://institutoitard.com.br/como-trabalhar-com-alunos-com-deficiencia-intelectual/</a>  <br /></span></li>
-<li style="font-weight: 400;"><span style="font-weight: 400; font-family: helvetica, arial, sans-serif;"><span style="font-size: 10pt;"><a href="https://ijc.org.br/Paginas/deficiencia-intelectual.aspx" target="_blank" rel="noopener noreferrer">https://ijc.org.br/Paginas/deficiencia-intelectual.aspx</a> </span> <br /></span></li>
-</ul>
-<p><span style="font-family: helvetica, arial, sans-serif;">TDAH - TRANSTORNO DO DÉFICIT DE ATENÇÃO COM HIPERATIVIDADE</span></p>
-<ul>
-<li style="font-weight: 400;"><span style="font-weight: 400; font-size: 10pt; font-family: helvetica, arial, sans-serif;"><a href="https://tdah.org.br/" target="_blank" rel="noopener noreferrer">https://tdah.org.br/</a>  <br /></span></li>
-<li style="font-weight: 400;"><span style="font-weight: 400; font-size: 10pt; font-family: helvetica, arial, sans-serif;"><a href="https://www.tdahbrasil.com.br/" target="_blank" rel="noopener noreferrer">https://www.tdahbrasil.com.br/</a>  <br /></span></li>
-<li style="font-weight: 400;"><span style="font-weight: 400; font-family: helvetica, arial, sans-serif;"><span style="font-size: 10pt;"><a href="https://playmove.com.br/estrategias-pedagogicas-alunos-tdah/" target="_blank" rel="noopener noreferrer">https://playmove.com.br/estrategias-pedagogicas-alunos-tdah/</a> </span> <br /></span></li>
-</ul>
-<p><span style="font-family: helvetica, arial, sans-serif;">INCLUSÃO E ACESSIBILIDADE</span></p>
-<ul>
-<li style="font-weight: 400;"><span style="font-weight: 400; font-size: 10pt; font-family: helvetica, arial, sans-serif;"><a href="https://ijc.org.br/" target="_blank" rel="noopener noreferrer">https://ijc.org.br/</a> <br /></span></li>
-<li style="font-weight: 400;"><span style="font-weight: 400; font-size: 10pt; font-family: helvetica, arial, sans-serif;"><a href="https://www.acessibilidadenotrabalho.org/" target="_blank" rel="noopener noreferrer">https://www.acessibilidadenotrabalho.org/</a>  <br /></span></li>
-<li style="font-weight: 400;"><span style="font-weight: 400; font-size: 10pt; font-family: helvetica, arial, sans-serif;"><a href="https://institutoitard.com.br/" target="_blank" rel="noopener noreferrer">https://institutoitard.com.br/</a>  <br /></span></li>
-<li style="font-weight: 400;"><span style="font-weight: 400; font-size: 10pt; font-family: helvetica, arial, sans-serif;"><a href="https://www.inclutopia.com.br/sobre-nos/" target="_blank" rel="noopener noreferrer">https://www.inclutopia.com.br/sobre-nos/</a>  <br /></span></li>
-<li style="font-weight: 400;"><span style="font-weight: 400; font-size: 10pt; font-family: helvetica, arial, sans-serif;"><a href="https://proincluir.org/" target="_blank" rel="noopener noreferrer">https://proincluir.org/</a>  <br /></span></li>
-<li style="font-weight: 400;"><span style="font-weight: 400; font-size: 10pt; font-family: helvetica, arial, sans-serif;"><a href="https://www.domlexia.org.br/" target="_blank" rel="noopener noreferrer">https://www.domlexia.org.br/</a>  <br /></span></li>
-<li style="font-weight: 400;"><span style="font-weight: 400; font-size: 10pt; font-family: helvetica, arial, sans-serif;"><a href="https://www.amesuamente.org.br/" target="_blank" rel="noopener noreferrer">https://www.amesuamente.org.br/</a>  <br /></span></li>
-<li style="font-weight: 400;"><span style="font-weight: 400; font-family: helvetica, arial, sans-serif; font-size: 10pt;"><a href="https://institutoneurosaber.com.br/artigos/category/artigos/" target="_blank" rel="noopener noreferrer">https://institutoneurosaber.com.br/artigos/category/artigos/</a>  </span></li>
-</ul>
-<p>{tab title="Aplicativos sobre Inclusão e Acessibilidade"}</p>
-<ul>
-<li style="font-weight: 400;"><span style="font-weight: 400; font-size: 10pt; font-family: helvetica, arial, sans-serif;">Spreadthesign (Para aprendizado de LIBRAS); </span></li>
-<li style="font-weight: 400;"><span style="font-weight: 400; font-size: 10pt; font-family: helvetica, arial, sans-serif;">khan Academy (Cursos e disciplinas diversas);</span></li>
-<li style="font-weight: 400;"><span style="font-weight: 400; font-size: 10pt; font-family: helvetica, arial, sans-serif;">Duolingo (Estudo de idiomas);</span></li>
-<li style="font-weight: 400;"><span style="font-weight: 400; font-size: 10pt; font-family: helvetica, arial, sans-serif;">Quizlet (Flashcards e ferramentas para estudo);</span></li>
-<li style="font-weight: 400;"><span style="font-weight: 400; font-size: 10pt; font-family: helvetica, arial, sans-serif;">Cisco Networking Academy (Curso sobre conteúdo base para Redes de Computadores);</span></li>
-<li style="font-weight: 400;"><span style="font-weight: 400; font-size: 10pt; font-family: helvetica, arial, sans-serif;">Calculadora gráfica GeoGebra ( Para o ensino e compreensão dos gráficos de função);</span></li>
-<li style="font-weight: 400;"><span style="font-weight: 400; font-size: 10pt; font-family: helvetica, arial, sans-serif;">Hand talk Tradutor p’ LIBRAS (Ensino de LIBRAS);</span></li>
-<li style="font-weight: 400;"><span style="font-weight: 400; font-size: 10pt; font-family: helvetica, arial, sans-serif;">Demos (Calculadora de gráficos no qual o aluno deposita a função e a visualiza);</span></li>
-<li style="font-weight: 400;"><span style="font-weight: 400; font-size: 10pt; font-family: helvetica, arial, sans-serif;">GraphoGame (Alfabetização);</span></li>
-<li style="font-weight: 400;"><span style="font-weight: 400; font-size: 10pt; font-family: helvetica, arial, sans-serif;">Trello (Ajudar a organizar tarefas e projetos);</span></li>
-<li style="font-weight: 400;"><span style="font-size: 10pt; font-family: helvetica, arial, sans-serif;"><span style="font-weight: 400;">Jogo - Alquímico (</span><span style="font-weight: 400;">Reações orgânicas e formações de compostos);</span></span></li>
-<li style="font-weight: 400;"><span style="font-weight: 400; font-size: 10pt; font-family: helvetica, arial, sans-serif;">Jogo - Trevo SA (Análise combinatória);</span></li>
-<li style="font-weight: 400;"><span style="font-weight: 400; font-size: 10pt; font-family: helvetica, arial, sans-serif;">Jogo - BRT Espacial (Notação Científica);</span></li>
-<li style="font-weight: 400;"><span style="font-weight: 400; font-size: 10pt; font-family: helvetica, arial, sans-serif;">Jogo - Função Resgate (Funções);</span></li>
-<li style="font-weight: 400;"><span style="font-weight: 400; font-size: 10pt; font-family: helvetica, arial, sans-serif;">Inshot (edição de vídeos).</span></li>
-</ul>
-<p>{tab title="Canais do Youtube sobre Inclusão e Acessibilidade"}</p>
-<ol>
-<li><span style="font-size: 10pt; font-family: helvetica, arial, sans-serif;"><span style="font-weight: 400;">INES (Vídeos em Libras)   </span><a href="https://www.youtube.com/@tvines.oficial" target="_blank" rel="noopener noreferrer"><span style="font-weight: 400;">https://www.youtube.com/@tvines.oficial</span></a><span style="font-weight: 400;"> <br /></span></span></li>
-<li><span style="font-size: 10pt; font-family: helvetica, arial, sans-serif;"><span style="font-weight: 400;">Descomplica (Explicação resumida sobre vários conteúdo)  </span><a href="https://www.youtube.com/@descomplica/featured" target="_blank" rel="noopener noreferrer"><span style="font-weight: 400;">https://www.youtube.com/@descomplica/featured</span></a><span style="font-weight: 400;"> <br /></span></span></li>
-<li><span style="font-size: 10pt; font-family: helvetica, arial, sans-serif;"><span style="font-weight: 400;">Khan academy Brasil (Vídeos educativos de diversas disciplinas) </span><a href="https://www.youtube.com/@khanacademyportugues" target="_blank" rel="noopener noreferrer"><span style="font-weight: 400;">https://www.youtube.com/@khanacademyportugues</span></a><span style="font-weight: 400;"> <br /></span></span></li>
-<li><span style="font-size: 10pt; font-family: helvetica, arial, sans-serif;"><span style="font-weight: 400;">Ciência fácil (Conteúdo acessível sobre elétrica) </span><a href="https://www.youtube.com/@Cienciafacil1974" target="_blank" rel="noopener noreferrer"><span style="font-weight: 400;">https://www.youtube.com/@Cienciafacil1974</span></a><span style="font-weight: 400;"> <br /></span></span></li>
-<li><span style="font-size: 10pt; font-family: helvetica, arial, sans-serif;"><span style="font-weight: 400;">Profº Fabricio Breve (Conteúdo sobre Redes de Computadores) </span><a href="https://www.youtube.com/@FabricioBreve/playlists" target="_blank" rel="noopener noreferrer"><span style="font-weight: 400;">https://www.youtube.com/@FabricioBreve/playlists</span></a><span style="font-weight: 400;"> <br /></span></span></li>
-<li><span style="font-size: 10pt; font-family: helvetica, arial, sans-serif;"><span style="font-weight: 400;">Profº Sandro Curió (Conteúdos de Matemática) </span><a href="http://www.youtube.com/@sandrocuriodicasdemat" target="_blank" rel="noopener noreferrer"><span style="font-weight: 400;">www.youtube.com/@sandrocuriodicasdemat</span></a></span></li>
-<li><span style="font-size: 10pt; font-family: helvetica, arial, sans-serif;"><span style="font-weight: 400;">Youtube EDU (Conteúdos sobre diversas disciplinas) </span><a href="http://www.youtube.com/@YouTubeEdu" target="_blank" rel="noopener noreferrer"><span style="font-weight: 400;">http://www.youtube.com/@YouTubeEdu</span></a><span style="font-weight: 400;"> <br /></span></span></li>
-<li><span style="font-size: 10pt; font-family: helvetica, arial, sans-serif;"><span style="font-weight: 400;">Germano Dutra Junior (Vídeos em LIBRAS sobre cinema) </span><a href="http://www.youtube.com/@germanodutrajr" target="_blank" rel="noopener noreferrer"><span style="font-weight: 400;">http://www.youtube.com/@germanodutrajr</span></a><span style="font-weight: 400;"> <br /></span></span></li>
-<li><span style="font-size: 10pt; font-family: helvetica, arial, sans-serif;"><span style="font-weight: 400;">Canal LIBRAS BR (Conteúdos diversos da comunidade surda) </span><a href="http://www.youtube.com/@canallibrasbr" target="_blank" rel="noopener noreferrer"><span style="font-weight: 400;">http://www.youtube.com/@canallibrasbr</span></a><span style="font-weight: 400;"> <br /></span></span></li>
-<li><span style="font-size: 10pt; font-family: helvetica, arial, sans-serif;"><span style="font-weight: 400;"> Gis com Giz Matemática (Conteúdo de Matemática) </span><a href="https://www.youtube.com/@Giscomgiz" target="_blank" rel="noopener noreferrer"><span style="font-weight: 400;">https://www.youtube.com/@Giscomgiz</span></a><span style="font-weight: 400;"> <br /></span></span></li>
-<li><span style="font-size: 10pt; font-family: helvetica, arial, sans-serif;"><span style="font-weight: 400;"> Impérios ad (Conteúdo sobre História) </span><a href="https://www.youtube.com/@ImperiosAD" target="_blank" rel="noopener noreferrer"><span style="font-weight: 400;">https://www.youtube.com/@ImperiosAD</span></a><span style="font-weight: 400;"> <br /></span></span></li>
-<li><span style="font-size: 10pt; font-family: helvetica, arial, sans-serif;"><span style="font-weight: 400;"> Ciência todo dia (Conteúdo sobre Física) </span><a href="https://youtu.be/3VLPyOLC1nc?si=plaKbilnJ6Tf2NHT" target="_blank" rel="noopener noreferrer"><span style="font-weight: 400;">https://youtu.be/3VLPyOLC1nc?si=plaKbilnJ6Tf2NHT</span></a><span style="font-weight: 400;"> (playlists curso de física básica).</span></span></li>
-<li><span style="font-size: 10pt; font-family: helvetica, arial, sans-serif;"><span style="font-weight: 400;"> Débora Aladim (Conteúdo sobre História e Enem) </span><a href="https://www.youtube.com/@deboraaladim" target="_blank" rel="noopener noreferrer"><span style="font-weight: 400;">https://www.youtube.com/@deboraaladim</span></a><span style="font-weight: 400;"> <br /></span></span></li>
-<li><span style="font-size: 10pt; font-family: helvetica, arial, sans-serif;"><span style="font-weight: 400;"> Beto Cajeston (Conteúdos em LIBRAS de história e curiosidades) </span><a href="http://www.youtube.com/@BetoCastejon" target="_blank" rel="noopener noreferrer"><span style="font-weight: 400;">http://www.youtube.com/@BetoCastejon</span></a><span style="font-weight: 400;"> <br /></span></span></li>
-<li><span style="font-size: 10pt; font-family: helvetica, arial, sans-serif;"><span style="font-weight: 400;"> Geobrasil (Conteúdos sobre Geografia) </span><a href="https://www.youtube.com/@Geobrasil/playlists" target="_blank" rel="noopener noreferrer"><span style="font-weight: 400;">https://www.youtube.com/@Geobrasil/playlists</span></a><span style="font-weight: 400;"> <br /></span></span></li>
-<li><span style="font-size: 10pt; font-family: helvetica, arial, sans-serif;"><span style="font-weight: 400;"> Brasil Escola Oficial (Vídeos sobre conteúdos de disciplinas diversas) </span><a href="http://www.youtube.com/@brasilescola" target="_blank" rel="noopener noreferrer"><span style="font-weight: 400;">http://www.youtube.com/@brasilescola</span></a><span style="font-weight: 400;"> <br /></span></span></li>
-<li><span style="font-size: 10pt; font-family: helvetica, arial, sans-serif;"><span style="font-weight: 400;">Paulo Alves Dev. (Programação HTML , CSS </span><span style="font-weight: 400;">&amp;  </span><span style="font-weight: 400;">JS) </span><a href="https://www.youtube.com/@pauloalvesdev4397/playlists" target="_blank" rel="noopener noreferrer"><span style="font-weight: 400;">https://www.youtube.com/@pauloalvesdev4397/playlists</span></a><span style="font-weight: 400;"> <br /></span></span></li>
-<li><span style="font-size: 10pt; font-family: helvetica, arial, sans-serif;"><span style="font-weight: 400;"> Programação Web (Curso auxiliar completo de HTML) </span><a href="https://www.youtube.com/@pauloalvesdev4397/playlists" target="_blank" rel="noopener noreferrer"><span style="font-weight: 400;">https://www.youtube.com/@pauloalvesdev4397/playlists</span></a><span style="font-weight: 400;">  <br /></span></span></li>
-<li><span style="font-size: 10pt; font-family: helvetica, arial, sans-serif;"><span style="font-weight: 400;"> Manual do mundo (Conteúdos diversos da ciência) </span><a href="http://www.youtube.com/@manualdomundo" target="_blank" rel="noopener noreferrer"><span style="font-weight: 400;">http://www.youtube.com/@manualdomundo</span></a><span style="font-weight: 400;"> <br /></span></span></li>
-<li><span style="font-size: 10pt; font-family: helvetica, arial, sans-serif;"><span style="font-weight: 400;"> Matemática Rio com Profº Rafael Procopio (Conteúdo de matemática) </span><a href="http://www.youtube.com/@MatematicaRio" target="_blank" rel="noopener noreferrer"><span style="font-weight: 400;">http://www.youtube.com/@MatematicaRio</span></a><span style="font-weight: 400;"> <br /></span></span></li>
-<li><span style="font-size: 10pt; font-family: helvetica, arial, sans-serif;"><span style="font-weight: 400;"> Feneis (Vídeos em LIBRAS) </span><a href="https://www.youtube.com/@feneisbr/playlists" target="_blank" rel="noopener noreferrer"><span style="font-weight: 400;">https://www.youtube.com/@feneisbr/playlists</span></a><span style="font-weight: 400;"> <br /></span></span></li>
-<li><span style="font-size: 10pt; font-family: helvetica, arial, sans-serif;"><span style="font-weight: 400;"> Real Libras (Vídeos em Libras) </span><a href="https://www.youtube.com/@real_libras" target="_blank" rel="noopener noreferrer"><span style="font-weight: 400;">https://www.youtube.com/@real_libras</span></a></span></li>
-<li><span style="font-size: 10pt; font-family: helvetica, arial, sans-serif;"><span style="font-weight: 400;">IFSP FILOLIBRAS (Filosofia em Libras) </span><a href="https://www.youtube.com/@IFSPFILOLIBRAS" target="_blank" rel="noopener noreferrer"><span style="font-weight: 400;">https://www.youtube.com/@IFSPFILOLIBRAS</span></a></span></li>
-<li><span style="font-size: 10pt; font-family: helvetica, arial, sans-serif;"><span style="font-weight: 400;">SignaEdu (Vídeos em Libras) </span><a href="https://www.youtube.com/@signaedu.oficial" target="_blank" rel="noopener noreferrer"><span style="font-weight: 400;">https://www.youtube.com/@signaedu.oficial</span></a></span></li>
-<li><span style="font-size: 10pt; font-family: helvetica, arial, sans-serif;"><span style="font-weight: 400;">Luna ABA (Vídeos sobre TEA - Transtorno do Espectro Autista) </span><a href="https://www.youtube.com/@lunaaba" target="_blank" rel="noopener noreferrer"><span style="font-weight: 400;">https://www.youtube.com/@lunaaba</span></a></span></li>
-<li><span style="font-size: 10pt; font-family: helvetica, arial, sans-serif;"><span style="font-weight: 400;">Coisas De Cego (Vídeos de apoio para pessoas com cegueira e baixa visão) </span><a href="https://www.youtube.com/@CoisasDeCegoOficial/videos" target="_blank" rel="noopener noreferrer"><span style="font-weight: 400;">https://www.youtube.com/@CoisasDeCegoOficial/videos</span></a></span></li>
-<li><span style="font-size: 10pt; font-family: helvetica, arial, sans-serif;"><span style="font-weight: 400;">Visurdo (Conteúdo para os Surdos) </span><a href="https://www.youtube.com/user/andreiborges1" target="_blank" rel="noopener noreferrer"><span style="font-weight: 400;">https://www.youtube.com/user/andreiborges1</span></a></span></li>
-<li><span style="font-size: 10pt; font-family: helvetica, arial, sans-serif;"><span style="font-weight: 400;">Mundo Autista (Vídeos sobre TEA) </span><a href="https://www.youtube.com/channel/UCqF3BLbPXpNGNgsV3oJvDlw" target="_blank" rel="noopener noreferrer"><span style="font-weight: 400;">https://www.youtube.com/channel/UCqF3BLbPXpNGNgsV3oJvDlw</span></a></span></li>
-<li><span style="font-size: 10pt; font-family: helvetica, arial, sans-serif;"><span style="font-weight: 400;">Diário de um autista (Vídeos sobre TEA) </span><a href="https://www.youtube.com/channel/UCbhT_vtlwr7X2wG6q_0mWVQ" target="_blank" rel="noopener noreferrer"><span style="font-weight: 400;">https://www.youtube.com/channel/UCbhT_vtlwr7X2wG6q_0mWVQ</span></a></span></li>
-<li><span style="font-size: 10pt; font-family: helvetica, arial, sans-serif;"><span style="font-weight: 400;">Libraria News (Notícias em Libras) </span><a href="https://www.youtube.com/@LibrariaNews" target="_blank" rel="noopener noreferrer"><span style="font-weight: 400;">https://www.youtube.com/@LibrariaNews</span></a></span></li>
-</ol>
-<p>{/tabs}</p>
-</div>
-<div id="meta" class="tab-pane rl_tabs-pane nn_tabs-pane green"> </div>
