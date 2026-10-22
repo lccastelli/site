@@ -4,7 +4,7 @@
   <div style="display: flex; flex-wrap: wrap; gap: 16px; margin-bottom: 28px; box-sizing: border-box;">
 
     <!-- História do Campus -->
-    <a style="display: flex; align-items: center; justify-content: space-between; flex: 1 1 260px; max-width: 360px; padding: 14px 18px; background: #f4f8f6; border: 1px solid #d0e1d4; border-left: 4px solid #00695c; border-radius: 8px; text-decoration: none; box-sizing: border-box; min-height: 64px; box-shadow: 0 2px 6px rgba(0,0,0,0.03);" href="index.php/historia-do-campus">
+    <a style="display: flex; align-items: center; justify-content: space-between; flex: 1 1 260px; max-width: 360px; padding: 14px 18px; background: #f4f8f6; border: 1px solid #d0e1d4; border-left: 4px solid #00695c; border-radius: 8px; text-decoration: none; box-sizing: border-box; min-height: 64px; box-shadow: 0 2px 6px rgba(0,0,0,0.03);" href="index.php/component/content/article/58-institucional/100-sobre-o-campus/4928-historia-do-campus">
       <span style="font-size: 14px; font-weight: 600; color: #11281a; line-height: 1.3;">
         História do Campus
       </span>
@@ -14,7 +14,7 @@
     </a>
 
     <!-- Formas de Chegar -->
-    <a style="display: flex; align-items: center; justify-content: space-between; flex: 1 1 260px; max-width: 360px; padding: 14px 18px; background: #f4f8f6; border: 1px solid #d0e1d4; border-left: 4px solid #00695c; border-radius: 8px; text-decoration: none; box-sizing: border-box; min-height: 64px; box-shadow: 0 2px 6px rgba(0,0,0,0.03);" href="index.php/formas-de-chegar">
+    <a style="display: flex; align-items: center; justify-content: space-between; flex: 1 1 260px; max-width: 360px; padding: 14px 18px; background: #f4f8f6; border: 1px solid #d0e1d4; border-left: 4px solid #00695c; border-radius: 8px; text-decoration: none; box-sizing: border-box; min-height: 64px; box-shadow: 0 2px 6px rgba(0,0,0,0.03);" href="index.php/component/content/article/58-institucional/100-sobre-o-campus/4929-como-chegar">
       <span style="font-size: 14px; font-weight: 600; color: #11281a; line-height: 1.3;">
         Formas de Chegar
       </span>
