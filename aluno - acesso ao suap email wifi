@@ -1,6 +1,46 @@
-<p><span style="font-family: arial, helvetica, sans-serif; font-size: 12pt;">► Primeiro passo - crie seu acesso ao SUAP.  Acesse o link:</span><br /><span style="font-family: arial, helvetica, sans-serif; font-size: 12pt;"><a href="https://manuais.ifsp.edu.br/books/primeiro-acesso-ao-moodle/page/primeiro-acesso-ao-suap" target="_blank" rel="noopener noreferrer">https://manuais.ifsp.edu.br/books/primeiro-acesso-ao-moodle/page/primeiro-acesso-ao-suap</a></span></p>
-<p><span style="font-family: arial, helvetica, sans-serif; font-size: 12pt;"> </span></p>
-<p><span style="font-family: arial, helvetica, sans-serif; font-size: 12pt;">► Com seu prontuário e senha já é possível realizar seu acesso ao Wi-Fi (eduroam). Para isso, siga os passos do link: </span><br /><span style="font-family: arial, helvetica, sans-serif; font-size: 12pt;"><a href="https://manuais.ifsp.edu.br/books/sistemas-utilizados-em-gru/page/acesso-%C3%A0-rede-sem-fio---eduroam" target="_blank" rel="noopener noreferrer">https://manuais.ifsp.edu.br/books/sistemas-utilizados-em-gru/page/acesso-%C3%A0-rede-sem-fio---eduroam</a></span></p>
-<p><span style="font-family: arial, helvetica, sans-serif; font-size: 12pt;"> </span></p>
-<p><span style="font-family: arial, helvetica, sans-serif; font-size: 12pt;"><strong>OBS: Após realizar seu primeiro acesso ao SUAP, pode demorar algumas horas para sincronizar as informações.<br /><br /></strong></span></p>
-<p><span style="font-family: arial, helvetica, sans-serif; font-size: 12pt;">► Para criar seu E-mail acadêmico siga os passos do link abaixo: </span><br /><span style="font-family: arial, helvetica, sans-serif; font-size: 12pt;"><a href="https://www.ifsp.edu.br/component/content/article/17-ultimas-noticias/609-e-mail-do-ifsp-para-alunos-e-simples-e-rapido" target="_blank" rel="noopener noreferrer">https://www.ifsp.edu.br/component/content/article/17-ultimas-noticias/609-e-mail-do-ifsp-para-alunos-e-simples-e-rapido</a></span></p>
+<div style="display: flex; flex-wrap: wrap; gap: 14px; justify-content: space-between; width: 100%; box-sizing: border-box; background-color: transparent; padding: 10px; font-family: Arial, sans-serif; font-size: 14px;">
+
+  <!-- Card 1: Primeiro acesso ao SUAP -->
+  <a href="https://manuais.ifsp.edu.br/books/primeiro-acesso-ao-moodle/page/primeiro-acesso-ao-suap" target="_blank" rel="noopener noreferrer" style="display: flex; align-items: center; justify-content: space-between; width: 100%; min-width: 280px; padding: 14px 18px; background-color: #ffffff; border: 1px solid #e0e0e0; border-left: 5px solid #2E8B57; border-radius: 8px; box-shadow: 0 2px 5px rgba(0,0,0,0.04); text-decoration: none; box-sizing: border-box; flex: 1 1 100%;">
+      <span style="display: flex; align-items: center; gap: 14px;">
+          <span style="display: inline-block;">
+              <span style="display: block; font-family: Arial, sans-serif; font-size: 14px; font-weight: bold; color: #2E8B57; text-transform: uppercase;">Acesso ao SUAP</span>
+              <span style="display: block; font-family: Arial, sans-serif; font-size: 14px; color: #000000; line-height: 1.3;">Primeiro passo - crie seu acesso ao SUAP.</span>
+          </span>
+      </span>
+      <span style="display: inline-block; color: #2E8B57; font-size: 16px; font-weight: bold; padding-left: 10px;">&#10140;</span>
+  </a>
+
+  <!-- Card 2: Acesso ao Wi-Fi (eduroam) -->
+  <a href="https://manuais.ifsp.edu.br/books/sistemas-utilizados-em-gru/page/acesso-%C3%A0-rede-sem-fio---eduroam" target="_blank" rel="noopener noreferrer" style="display: flex; align-items: center; justify-content: space-between; width: 100%; min-width: 280px; padding: 14px 18px; background-color: #ffffff; border: 1px solid #e0e0e0; border-left: 5px solid #2E8B57; border-radius: 8px; box-shadow: 0 2px 5px rgba(0,0,0,0.04); text-decoration: none; box-sizing: border-box; flex: 1 1 100%;">
+      <span style="display: flex; align-items: center; gap: 14px;">
+          <span style="display: inline-block;">
+              <span style="display: block; font-family: Arial, sans-serif; font-size: 14px; font-weight: bold; color: #2E8B57; text-transform: uppercase;">Wi-Fi (eduroam)</span>
+              <span style="display: block; font-family: Arial, sans-serif; font-size: 14px; color: #000000; line-height: 1.3;">Com seu prontuário e senha já é possível realizar seu acesso ao Wi-Fi.</span>
+          </span>
+      </span>
+      <span style="display: inline-block; color: #2E8B57; font-size: 16px; font-weight: bold; padding-left: 10px;">&#10140;</span>
+  </a>
+
+  <!-- Card Informativo: OBS (Modificado para cores vermelhas) -->
+  <div style="display: flex; align-items: center; width: 100%; padding: 14px 18px; background-color: #fde8e8; border-top: 1px solid #e0e0e0; border-bottom: 1px solid #e0e0e0; border-left: 5px solid #8b0000; border-right: 5px solid #8b0000; border-radius: 8px; box-shadow: 0 2px 5px rgba(0,0,0,0.04); box-sizing: border-box;">
+      <span style="display: flex; align-items: center; gap: 14px;">
+          <span style="display: inline-block;">
+              <span style="display: block; font-family: Arial, sans-serif; font-size: 14px; font-weight: bold; color: #8b0000; text-transform: uppercase;">Observação Importante</span>
+              <span style="display: block; font-family: Arial, sans-serif; font-size: 14px; color: #c81e1e; line-height: 1.3;">Após realizar seu primeiro acesso ao SUAP, pode demorar algumas horas para sincronizar as informações.</span>
+          </span>
+      </span>
+  </div>
+
+  <!-- Card 3: E-mail acadêmico -->
+  <a href="https://www.ifsp.edu.br/component/content/article/17-ultimas-noticias/609-e-mail-do-ifsp-para-alunos-e-simples-e-rapido" target="_blank" rel="noopener noreferrer" style="display: flex; align-items: center; justify-content: space-between; width: 100%; min-width: 280px; padding: 14px 18px; background-color: #ffffff; border: 1px solid #e0e0e0; border-left: 5px solid #2E8B57; border-radius: 8px; box-shadow: 0 2px 5px rgba(0,0,0,0.04); text-decoration: none; box-sizing: border-box; flex: 1 1 100%;">
+      <span style="display: flex; align-items: center; gap: 14px;">
+          <span style="display: inline-block;">
+              <span style="display: block; font-family: Arial, sans-serif; font-size: 14px; font-weight: bold; color: #2E8B57; text-transform: uppercase;">E-mail Acadêmico</span>
+              <span style="display: block; font-family: Arial, sans-serif; font-size: 14px; color: #000000; line-height: 1.3;">Para criar seu e-mail acadêmico siga os passos do link.</span>
+          </span>
+      </span>
+      <span style="display: inline-block; color: #2E8B57; font-size: 16px; font-weight: bold; padding-left: 10px;">&#10140;</span>
+  </a>
+
+</div>
