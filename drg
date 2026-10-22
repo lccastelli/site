@@ -1,112 +1,154 @@
 <div style="display: flex; flex-wrap: wrap; gap: 14px; justify-content: space-between; width: 100%; box-sizing: border-box; background-color: transparent; padding: 10px; font-family: Arial, sans-serif; font-size: 14px;">
-
+  
   <!-- Card do Diretor Geral -->
   <div style="display: flex; align-items: center; width: 100%; padding: 14px 18px; background-color: #f5f5f5; border: 1px solid #e0e0e0; border-left: 5px solid #757575; border-radius: 8px; box-shadow: 0 2px 5px rgba(0,0,0,0.04); box-sizing: border-box;">
-      <span style="display: flex; align-items: center; gap: 14px;">
-          <span style="display: inline-block;">
-              <span style="display: block; font-family: Arial, sans-serif; font-size: 14px; font-weight: bold; color: #616161; text-transform: uppercase;">Diretor Geral</span>
-              <span style="display: block; font-family: Arial, sans-serif; font-size: 14px; color: #000000; line-height: 1.3;">Prof. Felipe Augusto Ferreira de Almeida</span>
-          </span>
+    <span style="display: flex; align-items: center; gap: 14px;">
+      <span style="display: inline-block;">
+        <span style="display: block; font-family: Arial, sans-serif; font-size: 14px; font-weight: bold; color: #616161; text-transform: uppercase;">Diretor Geral</span>
+        <span style="display: block; font-family: Arial, sans-serif; font-size: 14px; color: #000000; line-height: 1.3;">Prof. Felipe Augusto Ferreira de Almeida</span>
       </span>
+    </span>
   </div>
 
   <!-- 1. Estrutura Organizacional -->
-  <a title="Estrutura Organizacional" href="index.php/direcao-geral/estrutura-organizacional" style="display: flex; align-items: center; justify-content: space-between; width: 100%; min-width: 280px; max-width: 48%; padding: 14px 18px; background-color: #ffffff; border: 1px solid #e0e0e0; border-left: 5px solid #2E8B57; border-radius: 8px; box-shadow: 0 2px 5px rgba(0,0,0,0.04); text-decoration: none; box-sizing: border-box; flex: 1 1 280px;">
-      <span style="display: flex; align-items: center; gap: 14px;">
-          <span style="display: inline-block;">
-              <span style="display: block; font-family: Arial, sans-serif; font-size: 14px; font-weight: bold; color: #2E8B57; text-transform: uppercase;">Estrutura Organizacional</span>
-              <span style="display: block; font-family: Arial, sans-serif; font-size: 14px; color: #555555; margin-top: 4px;">Informações sobre a organização e organograma da direção.</span>
-          </span>
+  <a style="display: flex; align-items: center; justify-content: space-between; width: 100%; min-width: 280px; max-width: 48%; padding: 14px 18px; background-color: #ffffff; border: 1px solid #e0e0e0; border-left: 5px solid #2E8B57; border-radius: 8px; box-shadow: 0 2px 5px rgba(0,0,0,0.04); text-decoration: none; box-sizing: border-box; flex: 1 1 280px;" title="Estrutura Organizacional" href="index.php/direcao-geral/estrutura-organizacional">
+    <span style="display: flex; align-items: center; gap: 14px;">
+      <span style="display: inline-block;">
+        <span style="display: block; font-family: Arial, sans-serif; font-size: 14px; font-weight: bold; color: #2e8b57; text-transform: uppercase;">Estrutura Organizacional</span>
+        <span style="display: block; font-family: Arial, sans-serif; font-size: 14px; color: #555555; margin-top: 4px;">Informações sobre a organização e organograma da direção.</span>
       </span>
-      <span style="display: inline-block; color: #2E8B57; font-size: 16px; font-weight: bold; padding-left: 10px;">&#10140;</span>
+    </span>
+    <span style="display: inline-block; color: #2e8b57; font-size: 16px; font-weight: bold; padding-left: 10px;">➜</span>
   </a>
 
   <!-- 2. Sobre o Diretor -->
-  <a title="Sobre o Diretor" href="index.php/direcao-geral/sobre-o-diretor" style="display: flex; align-items: center; justify-content: space-between; width: 100%; min-width: 280px; max-width: 48%; padding: 14px 18px; background-color: #ffffff; border: 1px solid #e0e0e0; border-left: 5px solid #2E8B57; border-radius: 8px; box-shadow: 0 2px 5px rgba(0,0,0,0.04); text-decoration: none; box-sizing: border-box; flex: 1 1 280px;">
-      <span style="display: flex; align-items: center; gap: 14px;">
-          <span style="display: inline-block;">
-              <span style="display: block; font-family: Arial, sans-serif; font-size: 14px; font-weight: bold; color: #2E8B57; text-transform: uppercase;">Sobre o Diretor</span>
-              <span style="display: block; font-family: Arial, sans-serif; font-size: 14px; color: #555555; margin-top: 4px;">Perfil e trajetória profissional do Diretor Geral.</span>
-          </span>
+  <a style="display: flex; align-items: center; justify-content: space-between; width: 100%; min-width: 280px; max-width: 48%; padding: 14px 18px; background-color: #ffffff; border: 1px solid #e0e0e0; border-left: 5px solid #2E8B57; border-radius: 8px; box-shadow: 0 2px 5px rgba(0,0,0,0.04); text-decoration: none; box-sizing: border-box; flex: 1 1 280px;" title="Sobre o Diretor" href="index.php/direcao-geral/sobre-o-diretor">
+    <span style="display: flex; align-items: center; gap: 14px;">
+      <span style="display: inline-block;">
+        <span style="display: block; font-family: Arial, sans-serif; font-size: 14px; font-weight: bold; color: #2e8b57; text-transform: uppercase;">Sobre o Diretor</span>
+        <span style="display: block; font-family: Arial, sans-serif; font-size: 14px; color: #555555; margin-top: 4px;">Perfil e trajetória profissional do Diretor Geral.</span>
       </span>
-      <span style="display: inline-block; color: #2E8B57; font-size: 16px; font-weight: bold; padding-left: 10px;">&#10140;</span>
+    </span>
+    <span style="display: inline-block; color: #2e8b57; font-size: 16px; font-weight: bold; padding-left: 10px;">➜</span>
   </a>
 
   <!-- 3. Agenda -->
-  <a title="Agenda" target="_blank" href="https://eagendas.cgu.gov.br/?_token=5m3GphdBVTEyDZzRTkKTcBwULg4Nfl0UZo5ju6c6&amp;filtro_orgao=1097&amp;filtro_cargo=DIRETOR-GERAL&amp;filtro_servidor=1290" style="display: flex; align-items: center; justify-content: space-between; width: 100%; min-width: 280px; max-width: 48%; padding: 14px 18px; background-color: #ffffff; border: 1px solid #e0e0e0; border-left: 5px solid #2E8B57; border-radius: 8px; box-shadow: 0 2px 5px rgba(0,0,0,0.04); text-decoration: none; box-sizing: border-box; flex: 1 1 280px;">
-      <span style="display: flex; align-items: center; gap: 14px;">
-          <span style="display: inline-block;">
-              <span style="display: block; font-family: Arial, sans-serif; font-size: 14px; font-weight: bold; color: #2E8B57; text-transform: uppercase;">Agenda</span>
-              <span style="display: block; font-family: Arial, sans-serif; font-size: 14px; color: #555555; margin-top: 4px;">Compromissos e atividades oficiais da Direção.</span>
-          </span>
+  <a style="display: flex; align-items: center; justify-content: space-between; width: 100%; min-width: 280px; max-width: 48%; padding: 14px 18px; background-color: #ffffff; border: 1px solid #e0e0e0; border-left: 5px solid #2E8B57; border-radius: 8px; box-shadow: 0 2px 5px rgba(0,0,0,0.04); text-decoration: none; box-sizing: border-box; flex: 1 1 280px;" title="Agenda" href="https://eagendas.cgu.gov.br/?_token=5m3GphdBVTEyDZzRTkKTcBwULg4Nfl0UZo5ju6c6&amp;filtro_orgao=1097&amp;filtro_cargo=DIRETOR-GERAL&amp;filtro_servidor=1290" target="_blank" rel="noopener noreferrer">
+    <span style="display: flex; align-items: center; gap: 14px;">
+      <span style="display: inline-block;">
+        <span style="display: block; font-family: Arial, sans-serif; font-size: 14px; font-weight: bold; color: #2e8b57; text-transform: uppercase;">Agenda</span>
+        <span style="display: block; font-family: Arial, sans-serif; font-size: 14px; color: #555555; margin-top: 4px;">Compromissos e atividades oficiais da Direção.</span>
       </span>
-      <span style="display: inline-block; color: #2E8B57; font-size: 16px; font-weight: bold; padding-left: 10px;">&#10140;</span>
+    </span>
+    <span style="display: inline-block; color: #2e8b57; font-size: 16px; font-weight: bold; padding-left: 10px;">➜</span>
   </a>
 
   <!-- 4. Planejamento -->
-  <a title="Planejamento" target="_blank" href="https://drive.ifsp.edu.br/s/Zy2RLENVSiUnMOZ" style="display: flex; align-items: center; justify-content: space-between; width: 100%; min-width: 280px; max-width: 48%; padding: 14px 18px; background-color: #ffffff; border: 1px solid #e0e0e0; border-left: 5px solid #2E8B57; border-radius: 8px; box-shadow: 0 2px 5px rgba(0,0,0,0.04); text-decoration: none; box-sizing: border-box; flex: 1 1 280px;">
-      <span style="display: flex; align-items: center; gap: 14px;">
-          <span style="display: inline-block;">
-              <span style="display: block; font-family: Arial, sans-serif; font-size: 14px; font-weight: bold; color: #2E8B57; text-transform: uppercase;">Planejamento</span>
-              <span style="display: block; font-family: Arial, sans-serif; font-size: 14px; color: #555555; margin-top: 4px;">Planos de ação e metas institucionais.</span>
-          </span>
+  <a style="display: flex; align-items: center; justify-content: space-between; width: 100%; min-width: 280px; max-width: 48%; padding: 14px 18px; background-color: #ffffff; border: 1px solid #e0e0e0; border-left: 5px solid #2E8B57; border-radius: 8px; box-shadow: 0 2px 5px rgba(0,0,0,0.04); text-decoration: none; box-sizing: border-box; flex: 1 1 280px;" title="Planejamento" href="https://drive.ifsp.edu.br/s/Zy2RLENVSiUnMOZ" target="_blank" rel="noopener noreferrer">
+    <span style="display: flex; align-items: center; gap: 14px;">
+      <span style="display: inline-block;">
+        <span style="display: block; font-family: Arial, sans-serif; font-size: 14px; font-weight: bold; color: #2e8b57; text-transform: uppercase;">Planejamento</span>
+        <span style="display: block; font-family: Arial, sans-serif; font-size: 14px; color: #555555; margin-top: 4px;">Planos de ação e metas institucionais.</span>
       </span>
-      <span style="display: inline-block; color: #2E8B57; font-size: 16px; font-weight: bold; padding-left: 10px;">&#10140;</span>
+    </span>
+    <span style="display: inline-block; color: #2e8b57; font-size: 16px; font-weight: bold; padding-left: 10px;">➜</span>
   </a>
 
   <!-- 5. Ações -->
-  <a title="Ações" target="_blank" href="https://drive.ifsp.edu.br/s/wJVZJ2moBGcjIJE" style="display: flex; align-items: center; justify-content: space-between; width: 100%; min-width: 280px; max-width: 48%; padding: 14px 18px; background-color: #ffffff; border: 1px solid #e0e0e0; border-left: 5px solid #2E8B57; border-radius: 8px; box-shadow: 0 2px 5px rgba(0,0,0,0.04); text-decoration: none; box-sizing: border-box; flex: 1 1 280px;">
-      <span style="display: flex; align-items: center; gap: 14px;">
-          <span style="display: inline-block;">
-              <span style="display: block; font-family: Arial, sans-serif; font-size: 14px; font-weight: bold; color: #2E8B57; text-transform: uppercase;">Ações</span>
-              <span style="display: block; font-family: Arial, sans-serif; font-size: 14px; color: #555555; margin-top: 4px;">Principais projetos e iniciativas em andamento.</span>
-          </span>
+  <a style="display: flex; align-items: center; justify-content: space-between; width: 100%; min-width: 280px; max-width: 48%; padding: 14px 18px; background-color: #ffffff; border: 1px solid #e0e0e0; border-left: 5px solid #2E8B57; border-radius: 8px; box-shadow: 0 2px 5px rgba(0,0,0,0.04); text-decoration: none; box-sizing: border-box; flex: 1 1 280px;" title="Ações" href="https://drive.ifsp.edu.br/s/wJVZJ2moBGcjIJE" target="_blank" rel="noopener noreferrer">
+    <span style="display: flex; align-items: center; gap: 14px;">
+      <span style="display: inline-block;">
+        <span style="display: block; font-family: Arial, sans-serif; font-size: 14px; font-weight: bold; color: #2e8b57; text-transform: uppercase;">Ações</span>
+        <span style="display: block; font-family: Arial, sans-serif; font-size: 14px; color: #555555; margin-top: 4px;">Principais projetos e iniciativas em andamento.</span>
       </span>
-      <span style="display: inline-block; color: #2E8B57; font-size: 16px; font-weight: bold; padding-left: 10px;">&#10140;</span>
+    </span>
+    <span style="display: inline-block; color: #2e8b57; font-size: 16px; font-weight: bold; padding-left: 10px;">➜</span>
   </a>
 
   <!-- 6. Documentos -->
-  <a title="Documentos" target="_blank" href="https://drive.google.com/drive/folders/1XwqgTmNQiakcSdYuvbwXoe6qTs0k-V-1?usp=share_link" style="display: flex; align-items: center; justify-content: space-between; width: 100%; min-width: 280px; max-width: 48%; padding: 14px 18px; background-color: #ffffff; border: 1px solid #e0e0e0; border-left: 5px solid #2E8B57; border-radius: 8px; box-shadow: 0 2px 5px rgba(0,0,0,0.04); text-decoration: none; box-sizing: border-box; flex: 1 1 280px;">
-      <span style="display: flex; align-items: center; gap: 14px;">
-          <span style="display: inline-block;">
-              <span style="display: block; font-family: Arial, sans-serif; font-size: 14px; font-weight: bold; color: #2E8B57; text-transform: uppercase;">Documentos</span>
-              <span style="display: block; font-family: Arial, sans-serif; font-size: 14px; color: #555555; margin-top: 4px;">Acesso aos documentos e arquivos institucionais.</span>
-          </span>
+  <a style="display: flex; align-items: center; justify-content: space-between; width: 100%; min-width: 280px; max-width: 48%; padding: 14px 18px; background-color: #ffffff; border: 1px solid #e0e0e0; border-left: 5px solid #2E8B57; border-radius: 8px; box-shadow: 0 2px 5px rgba(0,0,0,0.04); text-decoration: none; box-sizing: border-box; flex: 1 1 280px;" title="Documentos" href="https://drive.google.com/drive/folders/1XwqgTmNQiakcSdYuvbwXoe6qTs0k-V-1?usp=share_link" target="_blank" rel="noopener noreferrer">
+    <span style="display: flex; align-items: center; gap: 14px;">
+      <span style="display: inline-block;">
+        <span style="display: block; font-family: Arial, sans-serif; font-size: 14px; font-weight: bold; color: #2e8b57; text-transform: uppercase;">Documentos</span>
+        <span style="display: block; font-family: Arial, sans-serif; font-size: 14px; color: #555555; margin-top: 4px;">Acesso aos documentos e arquivos institucionais.</span>
       </span>
-      <span style="display: inline-block; color: #2E8B57; font-size: 16px; font-weight: bold; padding-left: 10px;">&#10140;</span>
+    </span>
+    <span style="display: inline-block; color: #2e8b57; font-size: 16px; font-weight: bold; padding-left: 10px;">➜</span>
   </a>
 
   <!-- 7. Portarias -->
-  <a title="Portarias" target="_blank" href="https://drive.google.com/drive/folders/1NX5kRKEGV3t5X0k_wb3RJHNbCLASiiiw?usp=share_link" style="display: flex; align-items: center; justify-content: space-between; width: 100%; min-width: 280px; max-width: 48%; padding: 14px 18px; background-color: #ffffff; border: 1px solid #e0e0e0; border-left: 5px solid #2E8B57; border-radius: 8px; box-shadow: 0 2px 5px rgba(0,0,0,0.04); text-decoration: none; box-sizing: border-box; flex: 1 1 280px;">
-      <span style="display: flex; align-items: center; gap: 14px;">
-          <span style="display: inline-block;">
-              <span style="display: block; font-family: Arial, sans-serif; font-size: 14px; font-weight: bold; color: #2E8B57; text-transform: uppercase;">Portarias</span>
-              <span style="display: block; font-family: Arial, sans-serif; font-size: 14px; color: #555555; margin-top: 4px;">Atos normativos e portarias emitidas.</span>
-          </span>
+  <a style="display: flex; align-items: center; justify-content: space-between; width: 100%; min-width: 280px; max-width: 48%; padding: 14px 18px; background-color: #ffffff; border: 1px solid #e0e0e0; border-left: 5px solid #2E8B57; border-radius: 8px; box-shadow: 0 2px 5px rgba(0,0,0,0.04); text-decoration: none; box-sizing: border-box; flex: 1 1 280px;" title="Portarias" href="https://drive.google.com/drive/folders/1NX5kRKEGV3t5X0k_wb3RJHNbCLASiiiw?usp=share_link" target="_blank" rel="noopener noreferrer">
+    <span style="display: flex; align-items: center; gap: 14px;">
+      <span style="display: inline-block;">
+        <span style="display: block; font-family: Arial, sans-serif; font-size: 14px; font-weight: bold; color: #2e8b57; text-transform: uppercase;">Portarias</span>
+        <span style="display: block; font-family: Arial, sans-serif; font-size: 14px; color: #555555; margin-top: 4px;">Atos normativos e portarias emitidas.</span>
       </span>
-      <span style="display: inline-block; color: #2E8B57; font-size: 16px; font-weight: bold; padding-left: 10px;">&#10140;</span>
+    </span>
+    <span style="display: inline-block; color: #2e8b57; font-size: 16px; font-weight: bold; padding-left: 10px;">➜</span>
   </a>
 
   <!-- 8. Editais -->
-  <a title="Editais" target="_blank" href="https://drive.google.com/drive/folders/1DkcrpTptqqwcSvHep37Cw60OYm27Tuo-?usp=share_link" style="display: flex; align-items: center; justify-content: space-between; width: 100%; min-width: 280px; max-width: 48%; padding: 14px 18px; background-color: #ffffff; border: 1px solid #e0e0e0; border-left: 5px solid #2E8B57; border-radius: 8px; box-shadow: 0 2px 5px rgba(0,0,0,0.04); text-decoration: none; box-sizing: border-box; flex: 1 1 280px;">
-      <span style="display: flex; align-items: center; gap: 14px;">
-          <span style="display: inline-block;">
-              <span style="display: block; font-family: Arial, sans-serif; font-size: 14px; font-weight: bold; color: #2E8B57; text-transform: uppercase;">Editais</span>
-              <span style="display: block; font-family: Arial, sans-serif; font-size: 14px; color: #555555; margin-top: 4px;">Publicações de interesse do campus.</span>
-          </span>
+  <a style="display: flex; align-items: center; justify-content: space-between; width: 100%; min-width: 280px; max-width: 48%; padding: 14px 18px; background-color: #ffffff; border: 1px solid #e0e0e0; border-left: 5px solid #2E8B57; border-radius: 8px; box-shadow: 0 2px 5px rgba(0,0,0,0.04); text-decoration: none; box-sizing: border-box; flex: 1 1 280px;" title="Editais" href="https://drive.google.com/drive/folders/1DkcrpTptqqwcSvHep37Cw60OYm27Tuo-?usp=share_link" target="_blank" rel="noopener noreferrer">
+    <span style="display: flex; align-items: center; gap: 14px;">
+      <span style="display: inline-block;">
+        <span style="display: block; font-family: Arial, sans-serif; font-size: 14px; font-weight: bold; color: #2e8b57; text-transform: uppercase;">Editais</span>
+        <span style="display: block; font-family: Arial, sans-serif; font-size: 14px; color: #555555; margin-top: 4px;">Publicações de interesse do campus.</span>
       </span>
-      <span style="display: inline-block; color: #2E8B57; font-size: 16px; font-weight: bold; padding-left: 10px;">&#10140;</span>
+    </span>
+    <span style="display: inline-block; color: #2e8b57; font-size: 16px; font-weight: bold; padding-left: 10px;">➜</span>
   </a>
 
   <!-- 9. Eleições -->
-  <a title="Eleições" href="index.php/direcao-geral/eleicoes" style="display: flex; align-items: center; justify-content: space-between; width: 100%; min-width: 280px; max-width: 48%; padding: 14px 18px; background-color: #ffffff; border: 1px solid #e0e0e0; border-left: 5px solid #2E8B57; border-radius: 8px; box-shadow: 0 2px 5px rgba(0,0,0,0.04); text-decoration: none; box-sizing: border-box; flex: 1 1 280px;">
-      <span style="display: flex; align-items: center; gap: 14px;">
-          <span style="display: inline-block;">
-              <span style="display: block; font-family: Arial, sans-serif; font-size: 14px; font-weight: bold; color: #2E8B57; text-transform: uppercase;">Eleições</span>
-              <span style="display: block; font-family: Arial, sans-serif; font-size: 14px; color: #555555; margin-top: 4px;">Informações sobre processos eleitorais.</span>
-          </span>
+  <a style="display: flex; align-items: center; justify-content: space-between; width: 100%; min-width: 280px; max-width: 48%; padding: 14px 18px; background-color: #ffffff; border: 1px solid #e0e0e0; border-left: 5px solid #2E8B57; border-radius: 8px; box-shadow: 0 2px 5px rgba(0,0,0,0.04); text-decoration: none; box-sizing: border-box; flex: 1 1 280px;" title="Eleições" href="index.php/direcao-geral/eleicoes">
+    <span style="display: flex; align-items: center; gap: 14px;">
+      <span style="display: inline-block;">
+        <span style="display: block; font-family: Arial, sans-serif; font-size: 14px; font-weight: bold; color: #2e8b57; text-transform: uppercase;">Eleições</span>
+        <span style="display: block; font-family: Arial, sans-serif; font-size: 14px; color: #555555; margin-top: 4px;">Informações sobre processos eleitorais.</span>
       </span>
-      <span style="display: inline-block; color: #2E8B57; font-size: 16px; font-weight: bold; padding-left: 10px;">&#10140;</span>
+    </span>
+    <span style="display: inline-block; color: #2e8b57; font-size: 16px; font-weight: bold; padding-left: 10px;">➜</span>
+  </a>
+
+  <!-- Card de Separação: Setores Subordinados -->
+  <div style="display: flex; align-items: center; width: 100%; padding: 14px 18px; background-color: #f5f5f5; border: 1px solid #e0e0e0; border-left: 5px solid #757575; border-radius: 8px; box-shadow: 0 2px 5px rgba(0,0,0,0.04); box-sizing: border-box; margin-top: 10px;">
+    <span style="display: flex; align-items: center; gap: 14px;">
+      <span style="display: inline-block;">
+        <span style="display: block; font-family: Arial, sans-serif; font-size: 14px; font-weight: bold; color: #616161; text-transform: uppercase;">SETORES SUBORDINADOS À DRG</span>
+      </span>
+    </span>
+  </div>
+
+  <!-- 10. Coordenadoria de Gestão de Pessoas -->
+  <a style="display: flex; align-items: center; justify-content: space-between; width: 100%; min-width: 280px; max-width: 48%; padding: 14px 18px; background-color: #ffffff; border: 1px solid #e0e0e0; border-left: 5px solid #2E8B57; border-radius: 8px; box-shadow: 0 2px 5px rgba(0,0,0,0.04); text-decoration: none; box-sizing: border-box; flex: 1 1 280px;" title="COORDENADORIA DE GESTÃO DE PESSOAS" href="index.php/gestao-de-pessoas">
+    <span style="display: flex; align-items: center; gap: 14px;">
+      <span style="display: inline-block;">
+        <span style="display: block; font-family: Arial, sans-serif; font-size: 14px; font-weight: bold; color: #2e8b57; text-transform: uppercase;">COORDENADORIA DE GESTÃO DE PESSOAS</span>
+        <span style="display: block; font-family: Arial, sans-serif; font-size: 14px; color: #555555; margin-top: 4px;">Coordenação dos recursos humanos.</span>
+      </span>
+    </span>
+    <span style="display: inline-block; color: #2e8b57; font-size: 16px; font-weight: bold; padding-left: 10px;">➜</span>
+  </a>
+
+  <!-- 11. Coordenadoria de Tecnologia da Informação -->
+  <a style="display: flex; align-items: center; justify-content: space-between; width: 100%; min-width: 280px; max-width: 48%; padding: 14px 18px; background-color: #ffffff; border: 1px solid #e0e0e0; border-left: 5px solid #2E8B57; border-radius: 8px; box-shadow: 0 2px 5px rgba(0,0,0,0.04); text-decoration: none; box-sizing: border-box; flex: 1 1 280px;" title="COORDENADORIA DE TECNOLOGIA DA INFORMAÇÃO" href="index.php/coordenadoria-de-tecnologia-da-informacao">
+    <span style="display: flex; align-items: center; gap: 14px;">
+      <span style="display: inline-block;">
+        <span style="display: block; font-family: Arial, sans-serif; font-size: 14px; font-weight: bold; color: #2e8b57; text-transform: uppercase;">COORDENADORIA DE TECNOLOGIA DA INFORMAÇÃO</span>
+        <span style="display: block; font-family: Arial, sans-serif; font-size: 14px; color: #555555; margin-top: 4px;">Suporte tecnológico, infraestrutura de redes e sistemas de informação.</span>
+      </span>
+    </span>
+    <span style="display: inline-block; color: #2e8b57; font-size: 16px; font-weight: bold; padding-left: 10px;">➜</span>
+  </a>
+
+  <!-- 12. NAPNE -->
+  <a style="display: flex; align-items: center; justify-content: space-between; width: 100%; min-width: 280px; max-width: 48%; padding: 14px 18px; background-color: #ffffff; border: 1px solid #e0e0e0; border-left: 5px solid #2E8B57; border-radius: 8px; box-shadow: 0 2px 5px rgba(0,0,0,0.04); text-decoration: none; box-sizing: border-box; flex: 1 1 280px;" title="NAPNE" href="index.php/napne-nucleo">
+    <span style="display: flex; align-items: center; gap: 14px;">
+      <span style="display: inline-block;">
+        <span style="display: block; font-family: Arial, sans-serif; font-size: 14px; font-weight: bold; color: #2e8b57; text-transform: uppercase;">NAPNE</span>
+        <span style="display: block; font-family: Arial, sans-serif; font-size: 14px; color: #555555; margin-top: 4px;">Núcleo de Apoio às Pessoas com Necessidades Educacionais Específicas</span>
+      </span>
+    </span>
+    <span style="display: inline-block; color: #2e8b57; font-size: 16px; font-weight: bold; padding-left: 10px;">➜</span>
   </a>
 
 </div>
