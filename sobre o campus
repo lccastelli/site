@@ -1,70 +1,33 @@
 <div style="width: 100%; max-width: 1000px; margin: 0 auto; font-family: Arial, sans-serif; font-size: 14px; box-sizing: border-box;">
+<!-- Botões de Acesso Rápido -->
+<div style="display: flex; flex-wrap: wrap; gap: 16px; margin-bottom: 28px; box-sizing: border-box;">
+<!-- História do Campus --> 
+<a style="display: flex; align-items: center; justify-content: space-between; flex: 1 1 260px; max-width: 360px; padding: 14px 18px; background: #e2ece5; border: 1px solid #b2d3bd; border-left: 4px solid #00695c; border-radius: 8px; text-decoration: none; box-sizing: border-box; min-height: 64px; box-shadow: 0 2px 6px rgba(0,0,0,0.03);" href="index.php/component/content/article/58-institucional/100-sobre-o-campus/4928-historia-do-campus"> 
+<span style="font-size: 14px; font-weight: 600; color: #11281a; line-height: 1.3;"> História do Campus </span> 
+<span style="display: flex; align-items: center; gap: 6px; font-size: 14px; font-weight: bold; color: #00695c; white-space: nowrap; margin-left: 12px;"> Clique Aqui <span style="display: inline-block;">➔</span> </span> 
+</a> 
 
-  <!-- Botões de Acesso Rápido -->
-  <div style="display: flex; flex-wrap: wrap; gap: 16px; margin-bottom: 28px; box-sizing: border-box;">
+<!-- Formas de Chegar --> 
+<a style="display: flex; align-items: center; justify-content: space-between; flex: 1 1 260px; max-width: 360px; padding: 14px 18px; background: #e2ece5; border: 1px solid #b2d3bd; border-left: 4px solid #00695c; border-radius: 8px; text-decoration: none; box-sizing: border-box; min-height: 64px; box-shadow: 0 2px 6px rgba(0,0,0,0.03);" href="index.php/component/content/article/58-institucional/100-sobre-o-campus/4929-como-chegar"> 
+<span style="font-size: 14px; font-weight: 600; color: #11281a; line-height: 1.3;"> Formas de Chegar </span> 
+<span style="display: flex; align-items: center; gap: 6px; font-size: 14px; font-weight: bold; color: #00695c; white-space: nowrap; margin-left: 12px;"> Clique Aqui <span style="display: inline-block;">➔</span> </span> 
+</a>
+</div>
 
-    <!-- História do Campus -->
-    <a style="display: flex; align-items: center; justify-content: space-between; flex: 1 1 260px; max-width: 360px; padding: 14px 18px; background: #f4f8f6; border: 1px solid #d0e1d4; border-left: 4px solid #00695c; border-radius: 8px; text-decoration: none; box-sizing: border-box; min-height: 64px; box-shadow: 0 2px 6px rgba(0,0,0,0.03);" href="index.php/component/content/article/58-institucional/100-sobre-o-campus/4928-historia-do-campus">
-      <span style="font-size: 14px; font-weight: 600; color: #11281a; line-height: 1.3;">
-        História do Campus
-      </span>
-      <span style="display: flex; align-items: center; gap: 6px; font-size: 14px; font-weight: 700; color: #00695c; white-space: nowrap; margin-left: 12px;">
-        Clique Aqui <span style="display: inline-block;">➔</span>
-      </span>
-    </a>
+<!-- Mapa Google Maps -->
+<div style="width: 100% !important; height: 380px !important; border: 1px solid #cbd5e1; border-radius: 8px; overflow: hidden; background-color: #f1f5f9; margin-bottom: 16px;">
+<iframe style="width: 100% !important; height: 100% !important; min-width: 100% !important; border: 0 !important; display: block !important;" title="Mapa IFSP Campus Boituva" src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3664.753661728714!2d-47.654397685027426!3d-23.28839898481895!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x94c5e3a5f0457a7d%3A0x84def45b8b2f8734!2sInstituto+Federal+de+Educa%C3%A7%C3%A3o%2C+Ci%C3%AAncia+e+Tecnologia+de+S%C3%A3o+Paulo+-+IFSP+Campus+Boituva!5e0!3m2!1spt-BR!2sbr!4v1520549755673" width="100%" height="380" allowfullscreen="allowfullscreen"></iframe>
+</div>
 
-    <!-- Formas de Chegar -->
-    <a style="display: flex; align-items: center; justify-content: space-between; flex: 1 1 260px; max-width: 360px; padding: 14px 18px; background: #f4f8f6; border: 1px solid #d0e1d4; border-left: 4px solid #00695c; border-radius: 8px; text-decoration: none; box-sizing: border-box; min-height: 64px; box-shadow: 0 2px 6px rgba(0,0,0,0.03);" href="index.php/component/content/article/58-institucional/100-sobre-o-campus/4929-como-chegar">
-      <span style="font-size: 14px; font-weight: 600; color: #11281a; line-height: 1.3;">
-        Formas de Chegar
-      </span>
-      <span style="display: flex; align-items: center; gap: 6px; font-size: 14px; font-weight: 700; color: #00695c; white-space: nowrap; margin-left: 12px;">
-        Clique Aqui <span style="display: inline-block;">➔</span>
-      </span>
-    </a>
+<!-- Bloco de Endereço e Contatos -->
+<div style="background-color: #e2ece5; border: 1px solid #b2d3bd; border-left: 4px solid #00695c; border-radius: 8px; padding: 18px 20px; margin-bottom: 28px; color: #11281a; font-size: 14px; line-height: 1.6;">
+<div style="margin-bottom: 6px;"><strong>Endereço:</strong> Av. Zélia de Lima Rosa, 100 - Recanto das Primaveras I - CEP 18.552-252 - Boituva/SP (<a style="color: #00695c; text-decoration: underline; font-weight: 600;" href="https://goo.gl/maps/fZYKFfgTcuG2" target="_blank" rel="noopener noreferrer">Abrir no Google Maps ➔</a>)</div>
+<div style="margin-bottom: 6px;"><strong>Telefone:</strong> (15) 3414-6900</div>
+<div><strong>Portal Oficial:</strong> <a style="color: #00695c; text-decoration: underline; font-weight: 600;" href="http://btv.ifsp.edu.br" target="_blank" rel="noopener noreferrer">btv.ifsp.edu.br</a></div>
+</div>
 
-  </div>
-
-  <!-- Título Localização -->
- <!-- <h2 style="font-size: 18px; font-weight: 700; color: #00695c; text-transform: uppercase; margin: 24px 0 12px 0; letter-spacing: 0.5px;">LOCALIZAÇÃO</h2>-->
-  
-  <!-- Mapa Google Maps -->
-  <div style="width: 100% !important; height: 380px !important; border: 1px solid #cbd5e1; border-radius: 8px; overflow: hidden; background-color: #f1f5f9; margin-bottom: 16px;">
-    <iframe
-      src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3664.753661728714!2d-47.654397685027426!3d-23.28839898481895!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x94c5e3a5f0457a7d%3A0x84def45b8b2f8734!2sInstituto+Federal+de+Educa%C3%A7%C3%A3o%2C+Ci%C3%AAncia+e+Tecnologia+de+S%C3%A3o+Paulo+-+IFSP+Campus+Boituva!5e0!3m2!1spt-BR!2sbr!4v1520549755673"
-      width="100%"
-      height="380"
-      style="width: 100% !important; height: 100% !important; min-width: 100% !important; border: 0 !important; display: block !important;"
-      allowfullscreen=""
-      loading="lazy"
-      title="Mapa IFSP Campus Boituva"
-    ></iframe>
-  </div>
-
-  <!-- Bloco de Endereço e Contatos -->
-  <div style="background-color: #f8fafc; border: 1px solid #cbd5e1; border-left: 4px solid #00695c; border-radius: 8px; padding: 18px 20px; margin-bottom: 28px; color: #334155; font-size: 14px; line-height: 1.6;">
-    <div style="margin-bottom: 6px;"><strong>Endereço:</strong> Av. Zélia de Lima Rosa, 100 - Recanto das Primaveras I - CEP 18.552-252 - Boituva/SP (<a href="https://goo.gl/maps/fZYKFfgTcuG2" target="_blank" rel="noopener noreferrer" style="color: #00695c; text-decoration: underline; font-weight: 600;">Abrir no Google Maps ➔</a>)</div>
-    <div style="margin-bottom: 6px;"><strong>Telefone:</strong> (15) 3414-6900</div>
-    <div><strong>Portal Oficial:</strong> <a href="http://btv.ifsp.edu.br" target="_blank" rel="noopener noreferrer" style="color: #00695c; text-decoration: underline; font-weight: 600;">btv.ifsp.edu.br</a></div>
-  </div>
-
-  <!-- Título Vídeo -->
-  <!-- <h2 style="font-size: 18px; font-weight: 700; color: #00695c; text-transform: uppercase; margin: 24px 0 12px 0; letter-spacing: 0.5px;">VÍDEO INSTITUCIONAL</h2>-->
-
-  <!-- Vídeo YouTube -->
-  <div style="width: 100% !important; height: 420px !important; border: 1px solid #cbd5e1; border-radius: 8px; overflow: hidden; background-color: #000000; margin-bottom: 20px;">
-    <iframe
-      title="IFSP INSTITUCIONAL 2025"
-      src="https://www.youtube.com/embed/qFFtJlplxsQ"
-      width="100%"
-      height="420"
-      style="width: 100% !important; height: 100% !important; min-width: 100% !important; border: 0 !important; display: block !important;"
-      allowfullscreen=""
-      loading="lazy"
-    ></iframe>
-  </div>
-
-  <!-- Tag de CMS -->
-  <div style="margin-top: 16px;">{/tabs}</div>
-
+<!-- Vídeo YouTube -->
+<div style="width: 100% !important; height: 420px !important; border: 1px solid #cbd5e1; border-radius: 8px; overflow: hidden; background-color: #000000; margin-bottom: 20px;">
+<iframe style="width: 100% !important; height: 100% !important; min-width: 100% !important; border: 0 !important; display: block !important;" title="IFSP INSTITUCIONAL 2025" src="https://www.youtube.com/embed/qFFtJlplxsQ" width="100%" height="420" allowfullscreen="allowfullscreen"></iframe>
+</div>
 </div>
