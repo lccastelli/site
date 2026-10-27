@@ -9,7 +9,7 @@
     </span>
   </div>
 
-  <!-- 1. Apresentação -->
+  <!-- Apresentação -->
   <a style="display: flex; align-items: center; justify-content: space-between; width: 100%; min-width: 280px; max-width: 48%; padding: 14px 18px; background-color: #ffffff; border: 1px solid #e0e0e0; border-left: 5px solid #2E8B57; border-radius: 8px; box-shadow: 0 2px 5px rgba(0,0,0,0.04); text-decoration: none; box-sizing: border-box; flex: 1 1 280px;" title="Apresentação" href="index.php/diretoria-adjunta-educacional/apresentacao">
     <span style="display: flex; align-items: center; gap: 14px;">
       <span style="display: inline-block;">
@@ -20,7 +20,7 @@
     <span style="display: inline-block; color: #2e8b57; font-size: 16px; font-weight: bold; padding-left: 10px;">➜</span>
   </a>
 
-  <!-- 2. Estrutura Organizacional -->
+  <!-- Estrutura Organizacional -->
   <a style="display: flex; align-items: center; justify-content: space-between; width: 100%; min-width: 280px; max-width: 48%; padding: 14px 18px; background-color: #ffffff; border: 1px solid #e0e0e0; border-left: 5px solid #2E8B57; border-radius: 8px; box-shadow: 0 2px 5px rgba(0,0,0,0.04); text-decoration: none; box-sizing: border-box; flex: 1 1 280px;" title="Estrutura Organizacional" href="index.php/diretoria-adjunta-educacional/estrutura-organizacional">
     <span style="display: flex; align-items: center; gap: 14px;">
       <span style="display: inline-block;">
@@ -31,7 +31,7 @@
     <span style="display: inline-block; color: #2e8b57; font-size: 16px; font-weight: bold; padding-left: 10px;">➜</span>
   </a>
 
-  <!-- 3. Comissões -->
+  <!-- Comissões -->
   <a style="display: flex; align-items: center; justify-content: space-between; width: 100%; min-width: 280px; max-width: 48%; padding: 14px 18px; background-color: #ffffff; border: 1px solid #e0e0e0; border-left: 5px solid #2E8B57; border-radius: 8px; box-shadow: 0 2px 5px rgba(0,0,0,0.04); text-decoration: none; box-sizing: border-box; flex: 1 1 280px;" title="Comissões" href="index.php/diretoria-adjunta-educacional/comissoes">
     <span style="display: flex; align-items: center; gap: 14px;">
       <span style="display: inline-block;">
@@ -42,7 +42,7 @@
     <span style="display: inline-block; color: #2e8b57; font-size: 16px; font-weight: bold; padding-left: 10px;">➜</span>
   </a>
 
-  <!-- 4. Legislação Educacional -->
+  <!-- Legislação Educacional -->
   <a style="display: flex; align-items: center; justify-content: space-between; width: 100%; min-width: 280px; max-width: 48%; padding: 14px 18px; background-color: #ffffff; border: 1px solid #e0e0e0; border-left: 5px solid #2E8B57; border-radius: 8px; box-shadow: 0 2px 5px rgba(0,0,0,0.04); text-decoration: none; box-sizing: border-box; flex: 1 1 280px;" title="Legislação Educacional" href="index.php/diretoria-adjunta-educacional/legislacao-educacional">
     <span style="display: flex; align-items: center; gap: 14px;">
       <span style="display: inline-block;">
@@ -53,12 +53,34 @@
     <span style="display: inline-block; color: #2e8b57; font-size: 16px; font-weight: bold; padding-left: 10px;">➜</span>
   </a>
 
-  <!-- 5. Bolsas de Ensino -->
+  <!-- Bolsas de Ensino -->
   <a style="display: flex; align-items: center; justify-content: space-between; width: 100%; min-width: 280px; max-width: 48%; padding: 14px 18px; background-color: #ffffff; border: 1px solid #e0e0e0; border-left: 5px solid #2E8B57; border-radius: 8px; box-shadow: 0 2px 5px rgba(0,0,0,0.04); text-decoration: none; box-sizing: border-box; flex: 1 1 280px;" title="Bolsas de Ensino" href="index.php/diretoria-adjunta-educacional/bolsas-de-ensino">
     <span style="display: flex; align-items: center; gap: 14px;">
       <span style="display: inline-block;">
         <span style="display: block; font-family: Arial, sans-serif; font-size: 14px; font-weight: bold; color: #2e8b57; text-transform: uppercase;">Bolsas de Ensino</span>
         <span style="display: block; font-family: Arial, sans-serif; font-size: 14px; color: #616161; margin-top: 4px;">Editais e outras informações sobre auxílio estudantil.</span>
+      </span>
+    </span>
+    <span style="display: inline-block; color: #2e8b57; font-size: 16px; font-weight: bold; padding-left: 10px;">➜</span>
+  </a>
+
+  <!-- Calendário Escolar -->
+  <a style="display: flex; align-items: center; justify-content: space-between; width: 100%; min-width: 280px; max-width: 48%; padding: 14px 18px; background-color: #ffffff; border: 1px solid #dceede; border-left: 5px solid #2E8B57; border-radius: 8px; box-shadow: 0 2px 5px rgba(0,0,0,0.04); text-decoration: none; box-sizing: border-box; flex: 1 1 280px;" title="Calendário Escolar" href="https://drive.google.com/drive/folders/1uyTTRbP-4_WG8lXRMf8Xssr68vUzbkrc?usp=sharing" target="_blank" rel="noopener noreferrer">
+    <span style="display: flex; align-items: center; gap: 14px;">
+      <span style="display: inline-block;">
+        <span style="display: block; font-family: Arial, sans-serif; font-size: 14px; font-weight: bold; color: #2e8b57; text-transform: uppercase;">Calendário Escolar</span>
+        <span style="display: block; font-family: Arial, sans-serif; font-size: 14px; color: #000000; line-height: 1.3;">Consulte datas e prazos do ano letivo.</span>
+      </span>
+    </span>
+    <span style="display: inline-block; color: #2e8b57; font-size: 16px; font-weight: bold; padding-left: 10px;">➜</span>
+  </a>
+
+  <!-- Horário por Turma / Sala -->
+  <a style="display: flex; align-items: center; justify-content: space-between; width: 100%; min-width: 280px; max-width: 48%; padding: 14px 18px; background-color: #ffffff; border: 1px solid #dceede; border-left: 5px solid #2E8B57; border-radius: 8px; box-shadow: 0 2px 5px rgba(0,0,0,0.04); text-decoration: none; box-sizing: border-box; flex: 1 1 280px;" title="Horário por Turma / Sala" href="https://drive.google.com/drive/folders/1mAZqPG56l_p7l7z-qI83rCQhGmyyJ-VU?usp=sharing" target="_blank" rel="noopener noreferrer">
+    <span style="display: flex; align-items: center; gap: 14px;">
+      <span style="display: inline-block;">
+        <span style="display: block; font-family: Arial, sans-serif; font-size: 14px; font-weight: bold; color: #2e8b57; text-transform: uppercase;">Horário por Turma / Sala</span>
+        <span style="display: block; font-family: Arial, sans-serif; font-size: 14px; color: #000000; line-height: 1.3;">Veja a grade de horários e salas de aula.</span>
       </span>
     </span>
     <span style="display: inline-block; color: #2e8b57; font-size: 16px; font-weight: bold; padding-left: 10px;">➜</span>
@@ -73,7 +95,7 @@
     </span>
   </div>
 
-  <!-- 6. Biblioteca (CBI) -->
+  <!-- Biblioteca (CBI) -->
   <a style="display: flex; align-items: center; justify-content: space-between; width: 100%; min-width: 280px; max-width: 48%; padding: 14px 18px; background-color: #ffffff; border: 1px solid #e0e0e0; border-left: 5px solid #2E8B57; border-radius: 8px; box-shadow: 0 2px 5px rgba(0,0,0,0.04); text-decoration: none; box-sizing: border-box; flex: 1 1 280px;" title="Biblioteca (CBI)" href="index.php/diretoria-adjunta-educacional/biblioteca">
     <span style="display: flex; align-items: center; gap: 14px;">
       <span style="display: inline-block;">
@@ -84,7 +106,7 @@
     <span style="display: inline-block; color: #2e8b57; font-size: 16px; font-weight: bold; padding-left: 10px;">➜</span>
   </a>
 
-  <!-- 7. Apoio ao Ensino (CAE) -->
+  <!-- Apoio ao Ensino (CAE) -->
   <a style="display: flex; align-items: center; justify-content: space-between; width: 100%; min-width: 280px; max-width: 48%; padding: 14px 18px; background-color: #ffffff; border: 1px solid #e0e0e0; border-left: 5px solid #2E8B57; border-radius: 8px; box-shadow: 0 2px 5px rgba(0,0,0,0.04); text-decoration: none; box-sizing: border-box; flex: 1 1 280px;" title="Apoio ao Ensino (CAE)" href="index.php/diretoria-adjunta-educacional/cae">
     <span style="display: flex; align-items: center; gap: 14px;">
       <span style="display: inline-block;">
@@ -95,7 +117,7 @@
     <span style="display: inline-block; color: #2e8b57; font-size: 16px; font-weight: bold; padding-left: 10px;">➜</span>
   </a>
 
-  <!-- 8. Secretaria (CRA) -->
+  <!-- Secretaria (CRA) -->
   <a style="display: flex; align-items: center; justify-content: space-between; width: 100%; min-width: 280px; max-width: 48%; padding: 14px 18px; background-color: #ffffff; border: 1px solid #e0e0e0; border-left: 5px solid #2E8B57; border-radius: 8px; box-shadow: 0 2px 5px rgba(0,0,0,0.04); text-decoration: none; box-sizing: border-box; flex: 1 1 280px;" title="Secretaria (CRA)" href="index.php/diretoria-adjunta-educacional/secretaria-cra">
     <span style="display: flex; align-items: center; gap: 14px;">
       <span style="display: inline-block;">
@@ -106,7 +128,7 @@
     <span style="display: inline-block; color: #2e8b57; font-size: 16px; font-weight: bold; padding-left: 10px;">➜</span>
   </a>
 
-  <!-- 9. Sociopedagógico (CSP) -->
+  <!-- Sociopedagógico (CSP) -->
   <a style="display: flex; align-items: center; justify-content: space-between; width: 100%; min-width: 280px; max-width: 48%; padding: 14px 18px; background-color: #ffffff; border: 1px solid #e0e0e0; border-left: 5px solid #2E8B57; border-radius: 8px; box-shadow: 0 2px 5px rgba(0,0,0,0.04); text-decoration: none; box-sizing: border-box; flex: 1 1 280px;" title="Sociopedagógico (CSP)" href="index.php/diretoria-adjunta-educacional/coord-sociopedagogica">
     <span style="display: flex; align-items: center; gap: 14px;">
       <span style="display: inline-block;">
