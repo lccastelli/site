@@ -1,17 +1,163 @@
-<div style="display: flex; flex-wrap: wrap; gap: 16px; margin: 20px 0; font-family: Arial, sans-serif; box-sizing: border-box;"><!-- ========================================== --> <!-- BARRA: ENSINO MÉDIO INTEGRADO              --> <!-- ========================================== -->
-<div style="margin: 28px 0 14px 0; padding: 12px 18px; width: 100%; border-radius: 8px; background-color: #e8f5e9; border: 1px solid #a5d6a7; border-left: 6px solid #2e7d32; box-shadow: 0 1px 3px rgba(0,0,0,0.06); box-sizing: border-box;">
-<h3 style="margin: 0; padding: 0; font-size: 1.15rem; font-weight: bold; color: #1b5e20; border: none;">Ensino Médio Integrado</h3>
+<div style="display: flex; flex-direction: column; gap: 12px; margin: 20px 0; font-family: Arial, Helvetica, sans-serif; box-sizing: border-box;">
+
+  <!-- ========================================== -->
+  <!-- BARRA: ENSINO MÉDIO INTEGRADO              -->
+  <!-- ========================================== -->
+  <div style="margin: 24px 0 4px 0; padding: 14px 20px; width: 100%; border-radius: 8px; background-color: #ecfdf5; border: 1px solid #a7f3d0; border-left: 6px solid #1b5e20; box-shadow: 0 1px 2px rgba(0,0,0,0.04); box-sizing: border-box;">
+    <h3 style="margin: 0; padding: 0; font-size: 1.2125rem; font-weight: bold; color: #1b5e20; letter-spacing: 0.2px; border: none;">Ensino Médio Integrado</h3>
+  </div>
+
+  <!-- Técnico em Automação Industrial Integrado -->
+  <a style="display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 16px; width: 100%; padding: 18px 22px; background-color: #ffffff; border: 1px solid #e2e8f0; border-left: 5px solid #1b5e20; border-radius: 8px; box-shadow: 0 2px 4px rgba(0,0,0,0.04); text-decoration: none; box-sizing: border-box;" href="index.php/tecnico-em-automacao-industrial-integrado-ao-ensino-medio">
+    <span style="display: flex; flex-direction: column; gap: 6px; flex: 1 1 300px;">
+      <span style="display: inline-block; align-self: flex-start; padding: 3px 8px; background-color: #e8f5e9; color: #1b5e20; font-size: 12px; font-weight: bold; text-transform: uppercase; letter-spacing: 0.6px; border-radius: 4px;">Ensino Médio Integrado</span>
+      <span style="display: block; font-size: 18px; font-weight: bold; color: #1e293b; line-height: 1.35;">Técnico em Automação Industrial</span>
+    </span>
+    <span style="display: inline-flex; align-items: center; justify-content: center; padding: 8px 16px; background-color: #f1f8f1; border: 1px solid #c8e6c9; border-radius: 6px; font-size: 14px; font-weight: bold; color: #1b5e20; white-space: nowrap;">
+      Acessar curso →
+    </span>
+  </a>
+
+  <!-- Técnico em Redes de Computadores Integrado -->
+  <a style="display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 16px; width: 100%; padding: 18px 22px; background-color: #ffffff; border: 1px solid #e2e8f0; border-left: 5px solid #1b5e20; border-radius: 8px; box-shadow: 0 2px 4px rgba(0,0,0,0.04); text-decoration: none; box-sizing: border-box;" href="index.php/tecnico-em-redes-de-computadores-integrado-ao-ensino-medio">
+    <span style="display: flex; flex-direction: column; gap: 6px; flex: 1 1 300px;">
+      <span style="display: inline-block; align-self: flex-start; padding: 3px 8px; background-color: #e8f5e9; color: #1b5e20; font-size: 12px; font-weight: bold; text-transform: uppercase; letter-spacing: 0.6px; border-radius: 4px;">Ensino Médio Integrado</span>
+      <span style="display: block; font-size: 18px; font-weight: bold; color: #1e293b; line-height: 1.35;">Técnico em Redes de Computadores</span>
+    </span>
+    <span style="display: inline-flex; align-items: center; justify-content: center; padding: 8px 16px; background-color: #f1f8f1; border: 1px solid #c8e6c9; border-radius: 6px; font-size: 14px; font-weight: bold; color: #1b5e20; white-space: nowrap;">
+      Acessar curso →
+    </span>
+  </a>
+
+  <!-- ========================================== -->
+  <!-- BARRA: ENSINO TÉCNICO                      -->
+  <!-- ========================================== -->
+  <div style="margin: 28px 0 4px 0; padding: 14px 20px; width: 100%; border-radius: 8px; background-color: #eff6ff; border: 1px solid #bfdbfe; border-left: 6px solid #0d47a1; box-shadow: 0 1px 2px rgba(0,0,0,0.04); box-sizing: border-box;">
+    <h3 style="margin: 0; padding: 0; font-size: 1.2125rem; font-weight: bold; color: #0d47a1; letter-spacing: 0.2px; border: none;">Ensino Técnico</h3>
+  </div>
+
+  <!-- Técnico em Administração -->
+  <a style="display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 16px; width: 100%; padding: 18px 22px; background-color: #ffffff; border: 1px solid #e2e8f0; border-left: 5px solid #0d47a1; border-radius: 8px; box-shadow: 0 2px 4px rgba(0,0,0,0.04); text-decoration: none; box-sizing: border-box;" href="index.php/tecnico-em-administracao">
+    <span style="display: flex; flex-direction: column; gap: 6px; flex: 1 1 300px;">
+      <span style="display: inline-block; align-self: flex-start; padding: 3px 8px; background-color: #e3f2fd; color: #0d47a1; font-size: 12px; font-weight: bold; text-transform: uppercase; letter-spacing: 0.6px; border-radius: 4px;">Ensino Técnico</span>
+      <span style="display: block; font-size: 18px; font-weight: bold; color: #1e293b; line-height: 1.35;">Técnico em Administração</span>
+    </span>
+    <span style="display: inline-flex; align-items: center; justify-content: center; padding: 8px 16px; background-color: #f0f7ff; border: 1px solid #bbdefb; border-radius: 6px; font-size: 14px; font-weight: bold; color: #0d47a1; white-space: nowrap;">
+      Acessar curso →
+    </span>
+  </a>
+
+  <!-- Técnico em Automação Industrial -->
+  <a style="display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 16px; width: 100%; padding: 18px 22px; background-color: #ffffff; border: 1px solid #e2e8f0; border-left: 5px solid #0d47a1; border-radius: 8px; box-shadow: 0 2px 4px rgba(0,0,0,0.04); text-decoration: none; box-sizing: border-box;" href="index.php/tecnico-em-automacao-industrial">
+    <span style="display: flex; flex-direction: column; gap: 6px; flex: 1 1 300px;">
+      <span style="display: inline-block; align-self: flex-start; padding: 3px 8px; background-color: #e3f2fd; color: #0d47a1; font-size: 12px; font-weight: bold; text-transform: uppercase; letter-spacing: 0.6px; border-radius: 4px;">Ensino Técnico</span>
+      <span style="display: block; font-size: 18px; font-weight: bold; color: #1e293b; line-height: 1.35;">Técnico em Automação Industrial</span>
+    </span>
+    <span style="display: inline-flex; align-items: center; justify-content: center; padding: 8px 16px; background-color: #f0f7ff; border: 1px solid #bbdefb; border-radius: 6px; font-size: 14px; font-weight: bold; color: #0d47a1; white-space: nowrap;">
+      Acessar curso →
+    </span>
+  </a>
+
+  <!-- Técnico em Sistemas de Energia Renovável -->
+  <a style="display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 16px; width: 100%; padding: 18px 22px; background-color: #ffffff; border: 1px solid #e2e8f0; border-left: 5px solid #0d47a1; border-radius: 8px; box-shadow: 0 2px 4px rgba(0,0,0,0.04); text-decoration: none; box-sizing: border-box;" href="index.php/tecnico-em-sistemas-de-energia-renovavel">
+    <span style="display: flex; flex-direction: column; gap: 6px; flex: 1 1 300px;">
+      <span style="display: inline-block; align-self: flex-start; padding: 3px 8px; background-color: #e3f2fd; color: #0d47a1; font-size: 12px; font-weight: bold; text-transform: uppercase; letter-spacing: 0.6px; border-radius: 4px;">Ensino Técnico</span>
+      <span style="display: block; font-size: 18px; font-weight: bold; color: #1e293b; line-height: 1.35;">Técnico em Sistemas de Energia Renovável</span>
+    </span>
+    <span style="display: inline-flex; align-items: center; justify-content: center; padding: 8px 16px; background-color: #f0f7ff; border: 1px solid #bbdefb; border-radius: 6px; font-size: 14px; font-weight: bold; color: #0d47a1; white-space: nowrap;">
+      Acessar curso →
+    </span>
+  </a>
+
+  <!-- Técnico em Secretaria Escolar EaD -->
+  <a style="display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 16px; width: 100%; padding: 18px 22px; background-color: #ffffff; border: 1px solid #e2e8f0; border-left: 5px solid #0d47a1; border-radius: 8px; box-shadow: 0 2px 4px rgba(0,0,0,0.04); text-decoration: none; box-sizing: border-box;" href="index.php/ead-tecnico-em-secretaria-escolar">
+    <span style="display: flex; flex-direction: column; gap: 6px; flex: 1 1 300px;">
+      <span style="display: inline-block; align-self: flex-start; padding: 3px 8px; background-color: #e3f2fd; color: #0d47a1; font-size: 12px; font-weight: bold; text-transform: uppercase; letter-spacing: 0.6px; border-radius: 4px;">Ensino Técnico • EaD</span>
+      <span style="display: block; font-size: 18px; font-weight: bold; color: #1e293b; line-height: 1.35;">Técnico em Secretaria Escolar - EAD</span>
+    </span>
+    <span style="display: inline-flex; align-items: center; justify-content: center; padding: 8px 16px; background-color: #f0f7ff; border: 1px solid #bbdefb; border-radius: 6px; font-size: 14px; font-weight: bold; color: #0d47a1; white-space: nowrap;">
+      Acessar curso →
+    </span>
+  </a>
+
+  <!-- ========================================== -->
+  <!-- BARRA: CURSOS SUPERIORES                   -->
+  <!-- ========================================== -->
+  <div style="margin: 28px 0 4px 0; padding: 14px 20px; width: 100%; border-radius: 8px; background-color: #fef2f2; border: 1px solid #fecaca; border-left: 6px solid #b71c1c; box-shadow: 0 1px 2px rgba(0,0,0,0.04); box-sizing: border-box;">
+    <h3 style="margin: 0; padding: 0; font-size: 1.2125rem; font-weight: bold; color: #991b1b; letter-spacing: 0.2px; border: none;">Cursos Superiores</h3>
+  </div>
+
+  <!-- Bacharelado em Engenharia de Produção -->
+  <a style="display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 16px; width: 100%; padding: 18px 22px; background-color: #ffffff; border: 1px solid #e2e8f0; border-left: 5px solid #b71c1c; border-radius: 8px; box-shadow: 0 2px 4px rgba(0,0,0,0.04); text-decoration: none; box-sizing: border-box;" href="index.php/bacharelado-em-engenharia-de-producao">
+    <span style="display: flex; flex-direction: column; gap: 6px; flex: 1 1 300px;">
+      <span style="display: inline-block; align-self: flex-start; padding: 3px 8px; background-color: #ffebee; color: #b71c1c; font-size: 12px; font-weight: bold; text-transform: uppercase; letter-spacing: 0.6px; border-radius: 4px;">Graduação</span>
+      <span style="display: block; font-size: 18px; font-weight: bold; color: #1e293b; line-height: 1.35;">Bacharelado em Engenharia de Produção</span>
+    </span>
+    <span style="display: inline-flex; align-items: center; justify-content: center; padding: 8px 16px; background-color: #fff5f5; border: 1px solid #ffcdd2; border-radius: 6px; font-size: 14px; font-weight: bold; color: #b71c1c; white-space: nowrap;">
+      Acessar curso →
+    </span>
+  </a>
+
+  <!-- Tecnologia em Análise e Desenvolvimento de Sistemas -->
+  <a style="display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 16px; width: 100%; padding: 18px 22px; background-color: #ffffff; border: 1px solid #e2e8f0; border-left: 5px solid #b71c1c; border-radius: 8px; box-shadow: 0 2px 4px rgba(0,0,0,0.04); text-decoration: none; box-sizing: border-box;" href="index.php/curso-superior-de-tecnologia-em-analise-e-desenvolvimento-de-sistemas">
+    <span style="display: flex; flex-direction: column; gap: 6px; flex: 1 1 300px;">
+      <span style="display: inline-block; align-self: flex-start; padding: 3px 8px; background-color: #ffebee; color: #b71c1c; font-size: 12px; font-weight: bold; text-transform: uppercase; letter-spacing: 0.6px; border-radius: 4px;">Graduação</span>
+      <span style="display: block; font-size: 18px; font-weight: bold; color: #1e293b; line-height: 1.35;">Tecnologia em Análise e Desenvolvimento de Sistemas</span>
+    </span>
+    <span style="display: inline-flex; align-items: center; justify-content: center; padding: 8px 16px; background-color: #fff5f5; border: 1px solid #ffcdd2; border-radius: 6px; font-size: 14px; font-weight: bold; color: #b71c1c; white-space: nowrap;">
+      Acessar curso →
+    </span>
+  </a>
+
+  <!-- Tecnologia em Processos Gerenciais -->
+  <a style="display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 16px; width: 100%; padding: 18px 22px; background-color: #ffffff; border: 1px solid #e2e8f0; border-left: 5px solid #b71c1c; border-radius: 8px; box-shadow: 0 2px 4px rgba(0,0,0,0.04); text-decoration: none; box-sizing: border-box;" href="index.php/curso-superior-de-tecnologia-em-processos-gerenciais">
+    <span style="display: flex; flex-direction: column; gap: 6px; flex: 1 1 300px;">
+      <span style="display: inline-block; align-self: flex-start; padding: 3px 8px; background-color: #ffebee; color: #b71c1c; font-size: 12px; font-weight: bold; text-transform: uppercase; letter-spacing: 0.6px; border-radius: 4px;">Graduação</span>
+      <span style="display: block; font-size: 18px; font-weight: bold; color: #1e293b; line-height: 1.35;">Tecnologia em Processos Gerenciais</span>
+    </span>
+    <span style="display: inline-flex; align-items: center; justify-content: center; padding: 8px 16px; background-color: #fff5f5; border: 1px solid #ffcdd2; border-radius: 6px; font-size: 14px; font-weight: bold; color: #b71c1c; white-space: nowrap;">
+      Acessar curso →
+    </span>
+  </a>
+
+  <!-- Licenciatura em Pedagogia -->
+  <a style="display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 16px; width: 100%; padding: 18px 22px; background-color: #ffffff; border: 1px solid #e2e8f0; border-left: 5px solid #b71c1c; border-radius: 8px; box-shadow: 0 2px 4px rgba(0,0,0,0.04); text-decoration: none; box-sizing: border-box;" href="index.php/licenciatura-em-pedagogia">
+    <span style="display: flex; flex-direction: column; gap: 6px; flex: 1 1 300px;">
+      <span style="display: inline-block; align-self: flex-start; padding: 3px 8px; background-color: #ffebee; color: #b71c1c; font-size: 12px; font-weight: bold; text-transform: uppercase; letter-spacing: 0.6px; border-radius: 4px;">Graduação</span>
+      <span style="display: block; font-size: 18px; font-weight: bold; color: #1e293b; line-height: 1.35;">Licenciatura em Pedagogia</span>
+    </span>
+    <span style="display: inline-flex; align-items: center; justify-content: center; padding: 8px 16px; background-color: #fff5f5; border: 1px solid #ffcdd2; border-radius: 6px; font-size: 14px; font-weight: bold; color: #b71c1c; white-space: nowrap;">
+      Acessar curso →
+    </span>
+  </a>
+
+  <!-- Licenciatura em Pedagogia EaD -->
+  <a style="display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 16px; width: 100%; padding: 18px 22px; background-color: #ffffff; border: 1px solid #e2e8f0; border-left: 5px solid #b71c1c; border-radius: 8px; box-shadow: 0 2px 4px rgba(0,0,0,0.04); text-decoration: none; box-sizing: border-box;" href="index.php/ead-licenciatura-em-pedagogia-e-ept">
+    <span style="display: flex; flex-direction: column; gap: 6px; flex: 1 1 300px;">
+      <span style="display: inline-block; align-self: flex-start; padding: 3px 8px; background-color: #ffebee; color: #b71c1c; font-size: 12px; font-weight: bold; text-transform: uppercase; letter-spacing: 0.6px; border-radius: 4px;">Graduação • EaD</span>
+      <span style="display: block; font-size: 18px; font-weight: bold; color: #1e293b; line-height: 1.35;">Licenciatura em Pedagogia e EPT - EAD</span>
+    </span>
+    <span style="display: inline-flex; align-items: center; justify-content: center; padding: 8px 16px; background-color: #fff5f5; border: 1px solid #ffcdd2; border-radius: 6px; font-size: 14px; font-weight: bold; color: #b71c1c; white-space: nowrap;">
+      Acessar curso →
+    </span>
+  </a>
+
+  <!-- ========================================== -->
+  <!-- BARRA: PÓS-GRADUAÇÃO                       -->
+  <!-- ========================================== -->
+  <div style="margin: 28px 0 4px 0; padding: 14px 20px; width: 100%; border-radius: 8px; background-color: #faf5ff; border: 1px solid #e9d5ff; border-left: 6px solid #4a148c; box-shadow: 0 1px 2px rgba(0,0,0,0.04); box-sizing: border-box;">
+    <h3 style="margin: 0; padding: 0; font-size: 1.2125rem; font-weight: bold; color: #4a148c; letter-spacing: 0.2px; border: none;">Pós-Graduação</h3>
+  </div>
+
+  <!-- Especialização em Gestão da TI -->
+  <a style="display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 16px; width: 100%; padding: 18px 22px; background-color: #ffffff; border: 1px solid #e2e8f0; border-left: 5px solid #4a148c; border-radius: 8px; box-shadow: 0 2px 4px rgba(0,0,0,0.04); text-decoration: none; box-sizing: border-box;" href="index.php/especializacao-em-gestao-da-tecnologia-da-informacao">
+    <span style="display: flex; flex-direction: column; gap: 6px; flex: 1 1 300px;">
+      <span style="display: inline-block; align-self: flex-start; padding: 3px 8px; background-color: #f3e5f5; color: #4a148c; font-size: 12px; font-weight: bold; text-transform: uppercase; letter-spacing: 0.6px; border-radius: 4px;">Pós-Graduação</span>
+      <span style="display: block; font-size: 18px; font-weight: bold; color: #1e293b; line-height: 1.35;">Especialização em Gestão da Tecnologia da Informação</span>
+    </span>
+    <span style="display: inline-flex; align-items: center; justify-content: center; padding: 8px 16px; background-color: #faf5ff; border: 1px solid #e1bee7; border-radius: 6px; font-size: 14px; font-weight: bold; color: #4a148c; white-space: nowrap;">
+      Acessar curso →
+    </span>
+  </a>
+
 </div>
-<!-- Técnico em Automação Industrial Integrado --> <a style="display: flex; flex-direction: column; justify-content: space-between; flex: 1 1 280px; max-width: 360px; padding: 16px; background-color: #f8f9fa; border: 1px solid #dcdfe6; border-top: 4px solid #1b5e20; border-radius: 6px; text-decoration: none; box-sizing: border-box; min-height: 110px;" href="index.php/tecnico-em-automacao-industrial-integrado-ao-ensino-medio"> <span style="display: block;"> <span style="display: block; font-size: 11px; font-weight: bold; color: #1b5e20; text-transform: uppercase; letter-spacing: 0.5px; margin-bottom: 6px;">Ensino Médio Integrado</span> <span style="display: block; font-size: 16px; font-weight: bold; color: #212529; line-height: 1.3;">Técnico em Automação Industrial</span> </span> <span style="display: flex; align-items: center; justify-content: flex-end; font-size: 12px; font-weight: bold; color: #1b5e20; margin-top: 14px;"> Acessar curso </span> </a> <!-- Técnico em Redes de Computadores Integrado --> <a style="display: flex; flex-direction: column; justify-content: space-between; flex: 1 1 280px; max-width: 360px; padding: 16px; background-color: #f8f9fa; border: 1px solid #dcdfe6; border-top: 4px solid #1b5e20; border-radius: 6px; text-decoration: none; box-sizing: border-box; min-height: 110px;" href="index.php/tecnico-em-redes-de-computadores-integrado-ao-ensino-medio"> <span style="display: block;"> <span style="display: block; font-size: 11px; font-weight: bold; color: #1b5e20; text-transform: uppercase; letter-spacing: 0.5px; margin-bottom: 6px;">Ensino Médio Integrado</span> <span style="display: block; font-size: 16px; font-weight: bold; color: #212529; line-height: 1.3;">Técnico em Redes de Computadores</span> </span> <span style="display: flex; align-items: center; justify-content: flex-end; font-size: 12px; font-weight: bold; color: #1b5e20; margin-top: 14px;"> Acessar curso </span> </a> <!-- ========================================== --> <!-- BARRA: ENSINO TÉCNICO                      --> <!-- ========================================== -->
-<div style="margin: 28px 0 14px 0; padding: 12px 18px; width: 100%; border-radius: 8px; background-color: #e0f2fe; border: 1px solid #bae6fd; border-left: 6px solid #0284c7; box-shadow: 0 1px 3px rgba(0,0,0,0.06); box-sizing: border-box;">
-<h3 style="margin: 0; padding: 0; font-size: 1.15rem; font-weight: bold; color: #0369a1; border: none;">Ensino Técnico</h3>
-</div>
-<!-- Técnico em Administração --> <a style="display: flex; flex-direction: column; justify-content: space-between; flex: 1 1 280px; max-width: 360px; padding: 16px; background-color: #f8f9fa; border: 1px solid #dcdfe6; border-top: 4px solid #0d47a1; border-radius: 6px; text-decoration: none; box-sizing: border-box; min-height: 110px;" href="index.php/tecnico-em-administracao"> <span style="display: block;"> <span style="display: block; font-size: 11px; font-weight: bold; color: #0d47a1; text-transform: uppercase; letter-spacing: 0.5px; margin-bottom: 6px;">Ensino Técnico</span> <span style="display: block; font-size: 16px; font-weight: bold; color: #212529; line-height: 1.3;">Técnico em Administração</span> </span> <span style="display: flex; align-items: center; justify-content: flex-end; font-size: 12px; font-weight: bold; color: #0d47a1; margin-top: 14px;"> Acessar curso </span> </a> <!-- Técnico em Automação Industrial --> <a style="display: flex; flex-direction: column; justify-content: space-between; flex: 1 1 280px; max-width: 360px; padding: 16px; background-color: #f8f9fa; border: 1px solid #dcdfe6; border-top: 4px solid #0d47a1; border-radius: 6px; text-decoration: none; box-sizing: border-box; min-height: 110px;" href="index.php/tecnico-em-automacao-industrial"> <span style="display: block;"> <span style="display: block; font-size: 11px; font-weight: bold; color: #0d47a1; text-transform: uppercase; letter-spacing: 0.5px; margin-bottom: 6px;">Ensino Técnico</span> <span style="display: block; font-size: 16px; font-weight: bold; color: #212529; line-height: 1.3;">Técnico em Automação Industrial</span> </span> <span style="display: flex; align-items: center; justify-content: flex-end; font-size: 12px; font-weight: bold; color: #0d47a1; margin-top: 14px;"> Acessar curso </span> </a> <!-- Técnico em Sistemas de Energia Renovável --> <a style="display: flex; flex-direction: column; justify-content: space-between; flex: 1 1 280px; max-width: 360px; padding: 16px; background-color: #f8f9fa; border: 1px solid #dcdfe6; border-top: 4px solid #0d47a1; border-radius: 6px; text-decoration: none; box-sizing: border-box; min-height: 110px;" href="index.php/tecnico-em-sistemas-de-energia-renovavel"> <span style="display: block;"> <span style="display: block; font-size: 11px; font-weight: bold; color: #0d47a1; text-transform: uppercase; letter-spacing: 0.5px; margin-bottom: 6px;">Ensino Técnico</span> <span style="display: block; font-size: 16px; font-weight: bold; color: #212529; line-height: 1.3;">Técnico em Sistemas de Energia Renovável</span> </span> <span style="display: flex; align-items: center; justify-content: flex-end; font-size: 12px; font-weight: bold; color: #0d47a1; margin-top: 14px;"> Acessar curso </span> </a> <!-- Técnico em Secretaria Escolar EaD --> <a style="display: flex; flex-direction: column; justify-content: space-between; flex: 1 1 280px; max-width: 360px; padding: 16px; background-color: #f8f9fa; border: 1px solid #dcdfe6; border-top: 4px solid #0d47a1; border-radius: 6px; text-decoration: none; box-sizing: border-box; min-height: 110px;" href="index.php/ead-tecnico-em-secretaria-escolar"> <span style="display: block;"> <span style="display: block; font-size: 11px; font-weight: bold; color: #0d47a1; text-transform: uppercase; letter-spacing: 0.5px; margin-bottom: 6px;">Ensino Técnico EaD</span> <span style="display: block; font-size: 16px; font-weight: bold; color: #212529; line-height: 1.3;">Técnico em Secretaria Escolar - EAD</span> </span> <span style="display: flex; align-items: center; justify-content: flex-end; font-size: 12px; font-weight: bold; color: #0d47a1; margin-top: 14px;"> Acessar curso </span> </a> <!-- ========================================== --> <!-- BARRA: CURSOS SUPERIORES                   --> <!-- ========================================== -->
-<div style="margin: 28px 0 14px 0; padding: 12px 18px; width: 100%; border-radius: 8px; background-color: #fef3c7; border: 1px solid #fde68a; border-left: 6px solid #d97706; box-shadow: 0 1px 3px rgba(0,0,0,0.06); box-sizing: border-box;">
-<h3 style="margin: 0; padding: 0; font-size: 1.15rem; font-weight: bold; color: #92400e; border: none;">Cursos Superiores</h3>
-</div>
-<!-- Bacharelado em Engenharia de Produção --> <a style="display: flex; flex-direction: column; justify-content: space-between; flex: 1 1 280px; max-width: 360px; padding: 16px; background-color: #f8f9fa; border: 1px solid #dcdfe6; border-top: 4px solid #b71c1c; border-radius: 6px; text-decoration: none; box-sizing: border-box; min-height: 110px;" href="index.php/bacharelado-em-engenharia-de-producao"> <span style="display: block;"> <span style="display: block; font-size: 11px; font-weight: bold; color: #b71c1c; text-transform: uppercase; letter-spacing: 0.5px; margin-bottom: 6px;">Graduação</span> <span style="display: block; font-size: 16px; font-weight: bold; color: #212529; line-height: 1.3;">Bacharelado em Engenharia de Produção</span> </span> <span style="display: flex; align-items: center; justify-content: flex-end; font-size: 12px; font-weight: bold; color: #b71c1c; margin-top: 14px;"> Acessar curso </span> </a> <!-- Tecnologia em Análise e Desenvolvimento de Sistemas --> <a style="display: flex; flex-direction: column; justify-content: space-between; flex: 1 1 280px; max-width: 360px; padding: 16px; background-color: #f8f9fa; border: 1px solid #dcdfe6; border-top: 4px solid #b71c1c; border-radius: 6px; text-decoration: none; box-sizing: border-box; min-height: 110px;" href="index.php/curso-superior-de-tecnologia-em-analise-e-desenvolvimento-de-sistemas"> <span style="display: block;"> <span style="display: block; font-size: 11px; font-weight: bold; color: #b71c1c; text-transform: uppercase; letter-spacing: 0.5px; margin-bottom: 6px;">Graduação</span> <span style="display: block; font-size: 16px; font-weight: bold; color: #212529; line-height: 1.3;">Tecnologia em Análise e Desenvolvimento de Sistemas</span> </span> <span style="display: flex; align-items: center; justify-content: flex-end; font-size: 12px; font-weight: bold; color: #b71c1c; margin-top: 14px;"> Acessar curso </span> </a> <!-- Tecnologia em Processos Gerenciais --> <a style="display: flex; flex-direction: column; justify-content: space-between; flex: 1 1 280px; max-width: 360px; padding: 16px; background-color: #f8f9fa; border: 1px solid #dcdfe6; border-top: 4px solid #b71c1c; border-radius: 6px; text-decoration: none; box-sizing: border-box; min-height: 110px;" href="index.php/curso-superior-de-tecnologia-em-processos-gerenciais"> <span style="display: block;"> <span style="display: block; font-size: 11px; font-weight: bold; color: #b71c1c; text-transform: uppercase; letter-spacing: 0.5px; margin-bottom: 6px;">Graduação</span> <span style="display: block; font-size: 16px; font-weight: bold; color: #212529; line-height: 1.3;">Tecnologia em Processos Gerenciais</span> </span> <span style="display: flex; align-items: center; justify-content: flex-end; font-size: 12px; font-weight: bold; color: #b71c1c; margin-top: 14px;"> Acessar curso </span> </a> <!-- Licenciatura em Pedagogia --> <a style="display: flex; flex-direction: column; justify-content: space-between; flex: 1 1 280px; max-width: 360px; padding: 16px; background-color: #f8f9fa; border: 1px solid #dcdfe6; border-top: 4px solid #b71c1c; border-radius: 6px; text-decoration: none; box-sizing: border-box; min-height: 110px;" href="index.php/licenciatura-em-pedagogia"> <span style="display: block;"> <span style="display: block; font-size: 11px; font-weight: bold; color: #b71c1c; text-transform: uppercase; letter-spacing: 0.5px; margin-bottom: 6px;">Graduação</span> <span style="display: block; font-size: 16px; font-weight: bold; color: #212529; line-height: 1.3;">Licenciatura em Pedagogia</span> </span> <span style="display: flex; align-items: center; justify-content: flex-end; font-size: 12px; font-weight: bold; color: #b71c1c; margin-top: 14px;"> Acessar curso </span> </a> <!-- Licenciatura em Pedagogia EaD --> <a style="display: flex; flex-direction: column; justify-content: space-between; flex: 1 1 280px; max-width: 360px; padding: 16px; background-color: #f8f9fa; border: 1px solid #dcdfe6; border-top: 4px solid #b71c1c; border-radius: 6px; text-decoration: none; box-sizing: border-box; min-height: 110px;" href="index.php/ead-licenciatura-em-pedagogia-e-ept"> <span style="display: block;"> <span style="display: block; font-size: 11px; font-weight: bold; color: #b71c1c; text-transform: uppercase; letter-spacing: 0.5px; margin-bottom: 6px;">Graduação EaD</span> <span style="display: block; font-size: 16px; font-weight: bold; color: #212529; line-height: 1.3;">Licenciatura em Pedagogia e EPT - EAD</span> </span> <span style="display: flex; align-items: center; justify-content: flex-end; font-size: 12px; font-weight: bold; color: #b71c1c; margin-top: 14px;"> Acessar curso </span> </a> <!-- ========================================== --> <!-- BARRA: PÓS-GRADUAÇÃO                        --> <!-- ========================================== -->
-<div style="margin: 28px 0 14px 0; padding: 12px 18px; width: 100%; border-radius: 8px; background-color: #f3e8ff; border: 1px solid #e9d5ff; border-left: 6px solid #9333ea; box-shadow: 0 1px 3px rgba(0,0,0,0.06); box-sizing: border-box;">
-<h3 style="margin: 0; padding: 0; font-size: 1.15rem; font-weight: bold; color: #6b21a8; border: none;">Pós-Graduação</h3>
-</div>
-<!-- Especialização em Gestão da TI --> <a style="display: flex; flex-direction: column; justify-content: space-between; flex: 1 1 280px; max-width: 360px; padding: 16px; background-color: #f8f9fa; border: 1px solid #dcdfe6; border-top: 4px solid #4a148c; border-radius: 6px; text-decoration: none; box-sizing: border-box; min-height: 110px;" href="index.php/especializacao-em-gestao-da-tecnologia-da-informacao"> <span style="display: block;"> <span style="display: block; font-size: 11px; font-weight: bold; color: #4a148c; text-transform: uppercase; letter-spacing: 0.5px; margin-bottom: 6px;">Pós-Graduação</span> <span style="display: block; font-size: 16px; font-weight: bold; color: #212529; line-height: 1.3;">Especialização em Gestão da Tecnologia da Informação</span> </span> <span style="display: flex; align-items: center; justify-content: flex-end; font-size: 12px; font-weight: bold; color: #4a148c; margin-top: 14px;"> Acessar curso </span> </a></div>
