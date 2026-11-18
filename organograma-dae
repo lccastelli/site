@@ -1,0 +1,62 @@
+<p>&nbsp;</p>
+<!-- ===== ORGANOGRAMA DRG/BTV ===== -->
+<p>&nbsp;</p>
+
+<div class="org-container">
+  <!-- Level 4 -->
+  <div class="level-4 org-level">
+    <a class="org-box" title="Diretoria Adjunta Educacional" href="index.php/diretoria-adjunta-educacional">
+      <span class="material-icons">school</span>DAE-BTV
+    </a>
+  </div>
+
+  <div class="org-connector">&nbsp;</div>
+
+  <div class="org-level">
+    <a class="org-box" title="Coordenadoria de Biblioteca" href="index.php/biblioteca">
+      <span class="material-icons">menu_book</span>CBI-BTV
+    </a>
+    <a class="org-box" title="Coordenadoria Sociopedagógica" href="index.php/diretoria-adjunta-educacional/coord-sociopedagogica">
+      <span class="material-icons">psychology</span>CSP-BTV
+    </a>
+    <a class="org-box" title="Coordenadoria de Registros Acadêmicos" href="index.php/diretoria-adjunta-educacional/secretaria-cra">
+      <span class="material-icons">folder_shared</span>CRA-BTV
+    </a>
+    <a class="org-box" title="Coordenadoria de Apoio ao Ensino" href="index.php/diretoria-adjunta-educacional/cae">
+      <span class="material-icons">support</span>CAE-BTV
+    </a>
+    <a class="org-box" title="Curso Técnico em Automação Industrial" href="index.php/tecnico-em-automacao-industrial">
+      <span class="material-icons">precision_manufacturing</span>CAI-BTV
+    </a>
+    <a class="org-box" title="Curso Superior de ADS" href="index.php/curso-superior-de-tecnologia-em-analise-e-desenvolvimento-de-sistemas">
+      <span class="material-icons">code</span>CDS-BTV
+    </a>
+    <a class="org-box" title="Curso de Secretaria Escolar" href="index.php/ead-tecnico-em-secretaria-escolar">
+      <span class="material-icons">assignment_ind</span>CSE-BTV
+    </a>
+    <a class="org-box" title="Curso Técnico Integrado em Redes" href="index.php/tecnico-em-redes-de-computadores-integrado-ao-ensino-medio">
+      <span class="material-icons">router</span>CTIN-BTV
+    </a>
+    <a class="org-box" title="Curso Superior de Tecnologia em Processos Gerenciais" href="index.php/curso-superior-de-tecnologia-em-processos-gerenciais">
+      <span class="material-icons">engineering</span>CPG-BTV
+    </a>
+    <a class="org-box" title="Curso Superior de Tecnologia em Gestão da Produção Industrial" href="index.php/curso-superior-de-tecnologia-em-gestao-da-producao-industrial">
+      <span class="material-icons">engineering</span>CGPI-BTV
+    </a>
+    <a class="org-box" title="Curso Engenharia da Produção" href="index.php/bacharelado-em-engenharia-de-producao">
+      <span class="material-icons">engineering</span>CEP-BTV
+    </a>
+    <a class="org-box" title="Curso de Pedagogia" href="index.php/licenciatura-em-pedagogia">
+      <span class="material-icons">engineering</span>CPE-BTV
+    </a>
+    <a class="org-box" title="Curso Técnico em Energia Renovável" href="index.php/tecnico-em-sistemas-de-energia-renovavel">
+      <span class="material-icons">solar_power</span>TSER-BTV
+    </a>
+    <a class="org-box" title="Curso Técnico em Administração" href="index.php/tecnico-em-administracao">
+      <span class="material-icons">apartment</span>TADM-BTV
+    </a>
+  </div>
+</div>
+
+<!-- ===== FIM DO ORGANOGRAMA ===== -->
+<p>&nbsp;</p>
