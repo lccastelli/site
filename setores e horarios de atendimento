@@ -1,16 +1,17 @@
 <div style="display: flex; flex-wrap: wrap; gap: 14px; justify-content: space-between; width: 100%; box-sizing: border-box; background-color: transparent; padding: 10px; font-family: Arial, sans-serif; font-size: 14px;">
+
   <!-- Cabeçalho Informativo -->
-  <div style="display: flex; align-items: center; width: 100%; padding: 14px 18px; background-color: #f5f5f5; border: 1px solid #e0e0e0; border-left: 5px solid #757575; border-radius: 8px; box-shadow: 0 2px 5px rgba(0,0,0,0.04); box-sizing: border-box; font-family: Arial, sans-serif; font-size: 14px;">
+  <div style="display: flex; align-items: center; width: 100%; padding: 14px 18px; background-color: #1f5c3a; border: 1px solid #16442a; border-left: 5px solid #123822; border-radius: 8px; box-shadow: 0 2px 5px rgba(0,0,0,0.04); box-sizing: border-box; font-family: Arial, sans-serif; font-size: 14px;">
     <span style="display: flex; align-items: center; gap: 14px; font-family: Arial, sans-serif; font-size: 14px;">
       <span style="display: inline-block; font-family: Arial, sans-serif; font-size: 14px;">
-        <span style="display: block; font-family: Arial, sans-serif; font-size: 14px; font-weight: bold; color: #616161; text-transform: uppercase;">Horários de Atendimento</span>
-        <span style="display: block; font-family: Arial, sans-serif; font-size: 14px; color: #000000; line-height: 1.3;">Clique nos setores administrativos abaixo para visualizar seus horários:</span>
+        <span style="display: block; font-family: Arial, sans-serif; font-size: 14px; font-weight: bold; color: #ffffff; text-transform: uppercase;">Horários de Atendimento</span>
+        <span style="display: block; font-family: Arial, sans-serif; font-size: 14px; color: #e8f5ee; line-height: 1.3;">Clique nos setores administrativos abaixo para visualizar seus horários:</span>
       </span>
     </span>
   </div>
 
   <!-- 1. CAE -->
-  <a style="display: flex; align-items: center; justify-content: space-between; width: 100%; min-width: 280px; max-width: 48%; padding: 14px 18px; background-color: #ffffff; border: 1px solid #e0e0e0; border-left: 5px solid #2E8B57; border-radius: 8px; box-shadow: 0 2px 5px rgba(0,0,0,0.04); text-decoration: none; box-sizing: border-box; flex: 1 1 280px; font-family: Arial, sans-serif; font-size: 14px;" href="https://docs.google.com/spreadsheets/d/16Yy67O-9qXMyhWp6pbuxA4ymHJ0Nhvbc/edit?usp=sharing&amp;ouid=112856488425781925239&amp;rtpof=true&amp;sd=true" target="_blank" rel="noopener noreferrer">
+  <a style="display: flex; align-items: center; justify-content: space-between; width: 100%; min-width: 280px; max-width: 48%; padding: 14px 18px; background-color: #f1f8f4; border: 1px solid #d5e8dd; border-left: 5px solid #2E8B57; border-radius: 8px; box-shadow: 0 2px 5px rgba(0,0,0,0.04); text-decoration: none; box-sizing: border-box; flex: 1 1 280px; font-family: Arial, sans-serif; font-size: 14px;" href="https://docs.google.com/spreadsheets/d/16Yy67O-9qXMyhWp6pbuxA4ymHJ0Nhvbc/edit?usp=sharing&amp;ouid=112856488425781925239&amp;rtpof=true&amp;sd=true" target="_blank" rel="noopener noreferrer">
     <span style="display: flex; align-items: center; gap: 14px; font-family: Arial, sans-serif; font-size: 14px;">
       <span style="display: inline-block; font-family: Arial, sans-serif; font-size: 14px;">
         <span style="display: block; font-family: Arial, sans-serif; font-size: 14px; font-weight: bold; color: #2e8b57; text-transform: uppercase;">CAE</span>
@@ -21,7 +22,7 @@
   </a>
 
   <!-- 2. CAP -->
-  <a style="display: flex; align-items: center; justify-content: space-between; width: 100%; min-width: 280px; max-width: 48%; padding: 14px 18px; background-color: #ffffff; border: 1px solid #e0e0e0; border-left: 5px solid #2E8B57; border-radius: 8px; box-shadow: 0 2px 5px rgba(0,0,0,0.04); text-decoration: none; box-sizing: border-box; flex: 1 1 280px; font-family: Arial, sans-serif; font-size: 14px;" href="https://docs.google.com/spreadsheets/d/1NdctC2X3Rv84f-jme0tMtEuT87kauhFi/edit?usp=sharing&amp;ouid=112856488425781925239&amp;rtpof=true&amp;sd=true" target="_blank" rel="noopener noreferrer">
+  <a style="display: flex; align-items: center; justify-content: space-between; width: 100%; min-width: 280px; max-width: 48%; padding: 14px 18px; background-color: #f1f8f4; border: 1px solid #d5e8dd; border-left: 5px solid #2E8B57; border-radius: 8px; box-shadow: 0 2px 5px rgba(0,0,0,0.04); text-decoration: none; box-sizing: border-box; flex: 1 1 280px; font-family: Arial, sans-serif; font-size: 14px;" href="https://docs.google.com/spreadsheets/d/1NdctC2X3Rv84f-jme0tMtEuT87kauhFi/edit?usp=sharing&amp;ouid=112856488425781925239&amp;rtpof=true&amp;sd=true" target="_blank" rel="noopener noreferrer">
     <span style="display: flex; align-items: center; gap: 14px; font-family: Arial, sans-serif; font-size: 14px;">
       <span style="display: inline-block; font-family: Arial, sans-serif; font-size: 14px;">
         <span style="display: block; font-family: Arial, sans-serif; font-size: 14px; font-weight: bold; color: #2e8b57; text-transform: uppercase;">CAP</span>
@@ -32,7 +33,7 @@
   </a>
 
   <!-- 3. CBI -->
-  <a style="display: flex; align-items: center; justify-content: space-between; width: 100%; min-width: 280px; max-width: 48%; padding: 14px 18px; background-color: #ffffff; border: 1px solid #e0e0e0; border-left: 5px solid #2E8B57; border-radius: 8px; box-shadow: 0 2px 5px rgba(0,0,0,0.04); text-decoration: none; box-sizing: border-box; flex: 1 1 280px; font-family: Arial, sans-serif; font-size: 14px;" href="https://docs.google.com/spreadsheets/d/1EAZopsO7NyAhxleX4W37PVMHbOuaaXtW/edit?usp=sharing&amp;ouid=112856488425781925239&amp;rtpof=true&amp;sd=true" target="_blank" rel="noopener noreferrer">
+  <a style="display: flex; align-items: center; justify-content: space-between; width: 100%; min-width: 280px; max-width: 48%; padding: 14px 18px; background-color: #f1f8f4; border: 1px solid #d5e8dd; border-left: 5px solid #2E8B57; border-radius: 8px; box-shadow: 0 2px 5px rgba(0,0,0,0.04); text-decoration: none; box-sizing: border-box; flex: 1 1 280px; font-family: Arial, sans-serif; font-size: 14px;" href="https://docs.google.com/spreadsheets/d/1EAZopsO7NyAhxleX4W37PVMHbOuaaXtW/edit?usp=sharing&amp;ouid=112856488425781925239&amp;rtpof=true&amp;sd=true" target="_blank" rel="noopener noreferrer">
     <span style="display: flex; align-items: center; gap: 14px; font-family: Arial, sans-serif; font-size: 14px;">
       <span style="display: inline-block; font-family: Arial, sans-serif; font-size: 14px;">
         <span style="display: block; font-family: Arial, sans-serif; font-size: 14px; font-weight: bold; color: #2e8b57; text-transform: uppercase;">CBI</span>
@@ -43,7 +44,7 @@
   </a>
 
   <!-- 4. CCF -->
-  <a style="display: flex; align-items: center; justify-content: space-between; width: 100%; min-width: 280px; max-width: 48%; padding: 14px 18px; background-color: #ffffff; border: 1px solid #e0e0e0; border-left: 5px solid #2E8B57; border-radius: 8px; box-shadow: 0 2px 5px rgba(0,0,0,0.04); text-decoration: none; box-sizing: border-box; flex: 1 1 280px; font-family: Arial, sans-serif; font-size: 14px;" href="https://docs.google.com/spreadsheets/d/1U-cpLJ0MUoxOFEjKYYMLL75T4RUORh9Q/edit?usp=sharing&amp;ouid=112856488425781925239&amp;rtpof=true&amp;sd=true" target="_blank" rel="noopener noreferrer">
+  <a style="display: flex; align-items: center; justify-content: space-between; width: 100%; min-width: 280px; max-width: 48%; padding: 14px 18px; background-color: #f1f8f4; border: 1px solid #d5e8dd; border-left: 5px solid #2E8B57; border-radius: 8px; box-shadow: 0 2px 5px rgba(0,0,0,0.04); text-decoration: none; box-sizing: border-box; flex: 1 1 280px; font-family: Arial, sans-serif; font-size: 14px;" href="https://docs.google.com/spreadsheets/d/1U-cpLJ0MUoxOFEjKYYMLL75T4RUORh9Q/edit?usp=sharing&amp;ouid=112856488425781925239&amp;rtpof=true&amp;sd=true" target="_blank" rel="noopener noreferrer">
     <span style="display: flex; align-items: center; gap: 14px; font-family: Arial, sans-serif; font-size: 14px;">
       <span style="display: inline-block; font-family: Arial, sans-serif; font-size: 14px;">
         <span style="display: block; font-family: Arial, sans-serif; font-size: 14px; font-weight: bold; color: #2e8b57; text-transform: uppercase;">CCF</span>
@@ -54,7 +55,7 @@
   </a>
 
   <!-- 5. CDI -->
-  <a style="display: flex; align-items: center; justify-content: space-between; width: 100%; min-width: 280px; max-width: 48%; padding: 14px 18px; background-color: #ffffff; border: 1px solid #e0e0e0; border-left: 5px solid #2E8B57; border-radius: 8px; box-shadow: 0 2px 5px rgba(0,0,0,0.04); text-decoration: none; box-sizing: border-box; flex: 1 1 280px; font-family: Arial, sans-serif; font-size: 14px;" href="https://docs.google.com/spreadsheets/d/1zx0tj5lsUK77laL3sC4-rrZZTIoca5yN/edit?usp=sharing&amp;ouid=112856488425781925239&amp;rtpof=true&amp;sd=true" target="_blank" rel="noopener noreferrer">
+  <a style="display: flex; align-items: center; justify-content: space-between; width: 100%; min-width: 280px; max-width: 48%; padding: 14px 18px; background-color: #f1f8f4; border: 1px solid #d5e8dd; border-left: 5px solid #2E8B57; border-radius: 8px; box-shadow: 0 2px 5px rgba(0,0,0,0.04); text-decoration: none; box-sizing: border-box; flex: 1 1 280px; font-family: Arial, sans-serif; font-size: 14px;" href="https://docs.google.com/spreadsheets/d/1zx0tj5lsUK77laL3sC4-rrZZTIoca5yN/edit?usp=sharing&amp;ouid=112856488425781925239&amp;rtpof=true&amp;sd=true" target="_blank" rel="noopener noreferrer">
     <span style="display: flex; align-items: center; gap: 14px; font-family: Arial, sans-serif; font-size: 14px;">
       <span style="display: inline-block; font-family: Arial, sans-serif; font-size: 14px;">
         <span style="display: block; font-family: Arial, sans-serif; font-size: 14px; font-weight: bold; color: #2e8b57; text-transform: uppercase;">CDI</span>
@@ -65,7 +66,7 @@
   </a>
 
   <!-- 6. CEX -->
-  <a style="display: flex; align-items: center; justify-content: space-between; width: 100%; min-width: 280px; max-width: 48%; padding: 14px 18px; background-color: #ffffff; border: 1px solid #e0e0e0; border-left: 5px solid #2E8B57; border-radius: 8px; box-shadow: 0 2px 5px rgba(0,0,0,0.04); text-decoration: none; box-sizing: border-box; flex: 1 1 280px; font-family: Arial, sans-serif; font-size: 14px;" href="https://docs.google.com/spreadsheets/d/1mU0tCTw_1zRk5UUTelfIaIb14dK9AW8z/edit?usp=sharing&amp;ouid=112856488425781925239&amp;rtpof=true&amp;sd=true" target="_blank" rel="noopener noreferrer">
+  <a style="display: flex; align-items: center; justify-content: space-between; width: 100%; min-width: 280px; max-width: 48%; padding: 14px 18px; background-color: #f1f8f4; border: 1px solid #d5e8dd; border-left: 5px solid #2E8B57; border-radius: 8px; box-shadow: 0 2px 5px rgba(0,0,0,0.04); text-decoration: none; box-sizing: border-box; flex: 1 1 280px; font-family: Arial, sans-serif; font-size: 14px;" href="https://docs.google.com/spreadsheets/d/1mU0tCTw_1zRk5UUTelfIaIb14dK9AW8z/edit?usp=sharing&amp;ouid=112856488425781925239&amp;rtpof=true&amp;sd=true" target="_blank" rel="noopener noreferrer">
     <span style="display: flex; align-items: center; gap: 14px; font-family: Arial, sans-serif; font-size: 14px;">
       <span style="display: inline-block; font-family: Arial, sans-serif; font-size: 14px;">
         <span style="display: block; font-family: Arial, sans-serif; font-size: 14px; font-weight: bold; color: #2e8b57; text-transform: uppercase;">CEX</span>
@@ -76,7 +77,7 @@
   </a>
 
   <!-- 7. CGP -->
-  <a style="display: flex; align-items: center; justify-content: space-between; width: 100%; min-width: 280px; max-width: 48%; padding: 14px 18px; background-color: #ffffff; border: 1px solid #e0e0e0; border-left: 5px solid #2E8B57; border-radius: 8px; box-shadow: 0 2px 5px rgba(0,0,0,0.04); text-decoration: none; box-sizing: border-box; flex: 1 1 280px; font-family: Arial, sans-serif; font-size: 14px;" href="https://docs.google.com/spreadsheets/d/1umCqlLTjxMDL98kxj-tQy91Nxzh2b4_f/edit?usp=sharing&amp;ouid=112856488425781925239&amp;rtpof=true&amp;sd=true" target="_blank" rel="noopener noreferrer">
+  <a style="display: flex; align-items: center; justify-content: space-between; width: 100%; min-width: 280px; max-width: 48%; padding: 14px 18px; background-color: #f1f8f4; border: 1px solid #d5e8dd; border-left: 5px solid #2E8B57; border-radius: 8px; box-shadow: 0 2px 5px rgba(0,0,0,0.04); text-decoration: none; box-sizing: border-box; flex: 1 1 280px; font-family: Arial, sans-serif; font-size: 14px;" href="https://docs.google.com/spreadsheets/d/1umCqlLTjxMDL98kxj-tQy91Nxzh2b4_f/edit?usp=sharing&amp;ouid=112856488425781925239&amp;rtpof=true&amp;sd=true" target="_blank" rel="noopener noreferrer">
     <span style="display: flex; align-items: center; gap: 14px; font-family: Arial, sans-serif; font-size: 14px;">
       <span style="display: inline-block; font-family: Arial, sans-serif; font-size: 14px;">
         <span style="display: block; font-family: Arial, sans-serif; font-size: 14px; font-weight: bold; color: #2e8b57; text-transform: uppercase;">CGP</span>
@@ -86,11 +87,11 @@
     <span style="display: inline-block; color: #2e8b57; font-family: Arial, sans-serif; font-size: 14px; font-weight: bold; padding-left: 10px;">➜</span>
   </a>
 
-  <!-- 8. CLT -->
-  <a style="display: flex; align-items: center; justify-content: space-between; width: 100%; min-width: 280px; max-width: 48%; padding: 14px 18px; background-color: #ffffff; border: 1px solid #e0e0e0; border-left: 5px solid #2E8B57; border-radius: 8px; box-shadow: 0 2px 5px rgba(0,0,0,0.04); text-decoration: none; box-sizing: border-box; flex: 1 1 280px; font-family: Arial, sans-serif; font-size: 14px;" href="https://docs.google.com/spreadsheets/d/1wvbUx4nZX3JKSlKarO-l9FH9F1a760q0/edit?usp=sharing&amp;ouid=112856488425781925239&amp;rtpof=true&amp;sd=true" target="_blank" rel="noopener noreferrer">
+  <!-- 8. CLC -->
+  <a style="display: flex; align-items: center; justify-content: space-between; width: 100%; min-width: 280px; max-width: 48%; padding: 14px 18px; background-color: #f1f8f4; border: 1px solid #d5e8dd; border-left: 5px solid #2E8B57; border-radius: 8px; box-shadow: 0 2px 5px rgba(0,0,0,0.04); text-decoration: none; box-sizing: border-box; flex: 1 1 280px; font-family: Arial, sans-serif; font-size: 14px;" href="https://docs.google.com/spreadsheets/d/1wvbUx4nZX3JKSlKarO-l9FH9F1a760q0/edit?usp=sharing&amp;ouid=112856488425781925239&amp;rtpof=true&amp;sd=true" target="_blank" rel="noopener noreferrer">
     <span style="display: flex; align-items: center; gap: 14px; font-family: Arial, sans-serif; font-size: 14px;">
       <span style="display: inline-block; font-family: Arial, sans-serif; font-size: 14px;">
-        <span style="display: block; font-family: Arial, sans-serif; font-size: 14px; font-weight: bold; color: #2e8b57; text-transform: uppercase;">CLT</span>
+        <span style="display: block; font-family: Arial, sans-serif; font-size: 14px; font-weight: bold; color: #2e8b57; text-transform: uppercase;">CLC</span>
         <span style="display: block; font-family: Arial, sans-serif; font-size: 14px; color: #000000; line-height: 1.3;">Coordenadoria de Licitações e Contratos</span>
       </span>
     </span>
@@ -98,7 +99,7 @@
   </a>
 
   <!-- 9. CRA -->
-  <a style="display: flex; align-items: center; justify-content: space-between; width: 100%; min-width: 280px; max-width: 48%; padding: 14px 18px; background-color: #ffffff; border: 1px solid #e0e0e0; border-left: 5px solid #2E8B57; border-radius: 8px; box-shadow: 0 2px 5px rgba(0,0,0,0.04); text-decoration: none; box-sizing: border-box; flex: 1 1 280px; font-family: Arial, sans-serif; font-size: 14px;" href="https://docs.google.com/spreadsheets/d/1CDHPO5AmEyX-BQ9SQQE0sfl8znehgRCK/edit?usp=sharing&amp;ouid=112856488425781925239&amp;rtpof=true&amp;sd=true" target="_blank" rel="noopener noreferrer">
+  <a style="display: flex; align-items: center; justify-content: space-between; width: 100%; min-width: 280px; max-width: 48%; padding: 14px 18px; background-color: #f1f8f4; border: 1px solid #d5e8dd; border-left: 5px solid #2E8B57; border-radius: 8px; box-shadow: 0 2px 5px rgba(0,0,0,0.04); text-decoration: none; box-sizing: border-box; flex: 1 1 280px; font-family: Arial, sans-serif; font-size: 14px;" href="https://docs.google.com/spreadsheets/d/1CDHPO5AmEyX-BQ9SQQE0sfl8znehgRCK/edit?usp=sharing&amp;ouid=112856488425781925239&amp;rtpof=true&amp;sd=true" target="_blank" rel="noopener noreferrer">
     <span style="display: flex; align-items: center; gap: 14px; font-family: Arial, sans-serif; font-size: 14px;">
       <span style="display: inline-block; font-family: Arial, sans-serif; font-size: 14px;">
         <span style="display: block; font-family: Arial, sans-serif; font-size: 14px; font-weight: bold; color: #2e8b57; text-transform: uppercase;">CRA</span>
@@ -109,7 +110,7 @@
   </a>
 
   <!-- 10. CSP -->
-  <a style="display: flex; align-items: center; justify-content: space-between; width: 100%; min-width: 280px; max-width: 48%; padding: 14px 18px; background-color: #ffffff; border: 1px solid #e0e0e0; border-left: 5px solid #2E8B57; border-radius: 8px; box-shadow: 0 2px 5px rgba(0,0,0,0.04); text-decoration: none; box-sizing: border-box; flex: 1 1 280px; font-family: Arial, sans-serif; font-size: 14px;" href="https://docs.google.com/spreadsheets/d/1bjn5NTs5D6G0mkNxELVqRGYuUenXPJ1P/edit?usp=sharing&amp;ouid=112856488425781925239&amp;rtpof=true&amp;sd=true" target="_blank" rel="noopener noreferrer">
+  <a style="display: flex; align-items: center; justify-content: space-between; width: 100%; min-width: 280px; max-width: 48%; padding: 14px 18px; background-color: #f1f8f4; border: 1px solid #d5e8dd; border-left: 5px solid #2E8B57; border-radius: 8px; box-shadow: 0 2px 5px rgba(0,0,0,0.04); text-decoration: none; box-sizing: border-box; flex: 1 1 280px; font-family: Arial, sans-serif; font-size: 14px;" href="https://docs.google.com/spreadsheets/d/1bjn5NTs5D6G0mkNxELVqRGYuUenXPJ1P/edit?usp=sharing&amp;ouid=112856488425781925239&amp;rtpof=true&amp;sd=true" target="_blank" rel="noopener noreferrer">
     <span style="display: flex; align-items: center; gap: 14px; font-family: Arial, sans-serif; font-size: 14px;">
       <span style="display: inline-block; font-family: Arial, sans-serif; font-size: 14px;">
         <span style="display: block; font-family: Arial, sans-serif; font-size: 14px; font-weight: bold; color: #2e8b57; text-transform: uppercase;">CSP</span>
@@ -120,7 +121,7 @@
   </a>
 
   <!-- 11. CTI -->
-  <a style="display: flex; align-items: center; justify-content: space-between; width: 100%; min-width: 280px; max-width: 48%; padding: 14px 18px; background-color: #ffffff; border: 1px solid #e0e0e0; border-left: 5px solid #2E8B57; border-radius: 8px; box-shadow: 0 2px 5px rgba(0,0,0,0.04); text-decoration: none; box-sizing: border-box; flex: 1 1 280px; font-family: Arial, sans-serif; font-size: 14px;" href="https://docs.google.com/spreadsheets/d/1PBoi1uBuE70esAve_oq_QDHaMU68IchV/edit?usp=sharing&amp;ouid=112856488425781925239&amp;rtpof=true&amp;sd=true" target="_blank" rel="noopener noreferrer">
+  <a style="display: flex; align-items: center; justify-content: space-between; width: 100%; min-width: 280px; max-width: 48%; padding: 14px 18px; background-color: #f1f8f4; border: 1px solid #d5e8dd; border-left: 5px solid #2E8B57; border-radius: 8px; box-shadow: 0 2px 5px rgba(0,0,0,0.04); text-decoration: none; box-sizing: border-box; flex: 1 1 280px; font-family: Arial, sans-serif; font-size: 14px;" href="https://docs.google.com/spreadsheets/d/1PBoi1uBuE70esAve_oq_QDHaMU68IchV/edit?usp=sharing&amp;ouid=112856488425781925239&amp;rtpof=true&amp;sd=true" target="_blank" rel="noopener noreferrer">
     <span style="display: flex; align-items: center; gap: 14px; font-family: Arial, sans-serif; font-size: 14px;">
       <span style="display: inline-block; font-family: Arial, sans-serif; font-size: 14px;">
         <span style="display: block; font-family: Arial, sans-serif; font-size: 14px; font-weight: bold; color: #2e8b57; text-transform: uppercase;">CTI</span>
@@ -131,7 +132,7 @@
   </a>
 
   <!-- 12. DAA -->
-  <a style="display: flex; align-items: center; justify-content: space-between; width: 100%; min-width: 280px; max-width: 48%; padding: 14px 18px; background-color: #ffffff; border: 1px solid #e0e0e0; border-left: 5px solid #2E8B57; border-radius: 8px; box-shadow: 0 2px 5px rgba(0,0,0,0.04); text-decoration: none; box-sizing: border-box; flex: 1 1 280px; font-family: Arial, sans-serif; font-size: 14px;" href="https://docs.google.com/spreadsheets/d/1TcBMBRjPCbqqC_iENFmA2wOMGFUhvujc/edit?usp=sharing&amp;ouid=112856488425781925239&amp;rtpof=true&amp;sd=true" target="_blank" rel="noopener noreferrer">
+  <a style="display: flex; align-items: center; justify-content: space-between; width: 100%; min-width: 280px; max-width: 48%; padding: 14px 18px; background-color: #f1f8f4; border: 1px solid #d5e8dd; border-left: 5px solid #2E8B57; border-radius: 8px; box-shadow: 0 2px 5px rgba(0,0,0,0.04); text-decoration: none; box-sizing: border-box; flex: 1 1 280px; font-family: Arial, sans-serif; font-size: 14px;" href="https://docs.google.com/spreadsheets/d/1TcBMBRjPCbqqC_iENFmA2wOMGFUhvujc/edit?usp=sharing&amp;ouid=112856488425781925239&amp;rtpof=true&amp;sd=true" target="_blank" rel="noopener noreferrer">
     <span style="display: flex; align-items: center; gap: 14px; font-family: Arial, sans-serif; font-size: 14px;">
       <span style="display: inline-block; font-family: Arial, sans-serif; font-size: 14px;">
         <span style="display: block; font-family: Arial, sans-serif; font-size: 14px; font-weight: bold; color: #2e8b57; text-transform: uppercase;">DAA</span>
@@ -142,7 +143,7 @@
   </a>
 
   <!-- 13. NAPNE -->
-  <a style="display: flex; align-items: center; justify-content: space-between; width: 100%; min-width: 280px; max-width: 48%; padding: 14px 18px; background-color: #ffffff; border: 1px solid #e0e0e0; border-left: 5px solid #2E8B57; border-radius: 8px; box-shadow: 0 2px 5px rgba(0,0,0,0.04); text-decoration: none; box-sizing: border-box; flex: 1 1 280px; font-family: Arial, sans-serif; font-size: 14px;" href="https://docs.google.com/spreadsheets/d/1kcK3d7TaqAILpDH004t_8g3PcgAKT4Vw/edit?usp=sharing&amp;ouid=112856488425781925239&amp;rtpof=true&amp;sd=true" target="_blank" rel="noopener noreferrer">
+  <a style="display: flex; align-items: center; justify-content: space-between; width: 100%; min-width: 280px; max-width: 48%; padding: 14px 18px; background-color: #f1f8f4; border: 1px solid #d5e8dd; border-left: 5px solid #2E8B57; border-radius: 8px; box-shadow: 0 2px 5px rgba(0,0,0,0.04); text-decoration: none; box-sizing: border-box; flex: 1 1 280px; font-family: Arial, sans-serif; font-size: 14px;" href="https://docs.google.com/spreadsheets/d/1kcK3d7TaqAILpDH004t_8g3PcgAKT4Vw/edit?usp=sharing&amp;ouid=112856488425781925239&amp;rtpof=true&amp;sd=true" target="_blank" rel="noopener noreferrer">
     <span style="display: flex; align-items: center; gap: 14px; font-family: Arial, sans-serif; font-size: 14px;">
       <span style="display: inline-block; font-family: Arial, sans-serif; font-size: 14px;">
         <span style="display: block; font-family: Arial, sans-serif; font-size: 14px; font-weight: bold; color: #2e8b57; text-transform: uppercase;">NAPNE</span>
@@ -151,4 +152,5 @@
     </span>
     <span style="display: inline-block; color: #2e8b57; font-family: Arial, sans-serif; font-size: 14px; font-weight: bold; padding-left: 10px;">➜</span>
   </a>
+
 </div>
